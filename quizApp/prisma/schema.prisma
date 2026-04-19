@@ -1,0 +1,63 @@
+// This is your Prisma schema file.
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "sqlite"
+  url      = "file:./dev.db"
+}
+
+model User {
+  id        Int      @id @default(autoincrement())
+  username  String   @unique
+  isActive  Boolean  @default(true)
+  createdAt DateTime @default(now())
+  
+  progress  UserProgress[]
+}
+
+model SuperTopic {
+  id      Int      @id @default(autoincrement())
+  name    String   @unique
+  topics  Topic[]
+}
+
+model Topic {
+  id            Int         @id @default(autoincrement())
+  name          String      @unique
+  superTopicId  Int
+  superTopic    SuperTopic  @relation(fields: [superTopicId], references: [id])
+  
+  questions     Question[]
+}
+
+model Question {
+  id          Int      @id @default(autoincrement())
+  externalId  String?  @unique
+  text        String
+  answer      String
+  distractors String   // We will store as JSON text array e.g., '["opc1", "opc2"]'
+  difficulty  Int
+  
+  topicId     Int
+  topic       Topic    @relation(fields: [topicId], references: [id])
+  
+  progress    UserProgress[]
+}
+
+model UserProgress {
+  id            Int      @id @default(autoincrement())
+  userId        Int
+  questionId    Int
+  
+  correctCount  Int      @default(0)
+  wrongCount    Int      @default(0)
+  lastAttemptAt DateTime?
+  
+  user          User     @relation(fields: [userId], references: [id])
+  question      Question @relation(fields: [questionId], references: [id])
+
+  @@unique([userId, questionId])
+}

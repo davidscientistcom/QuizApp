@@ -1,0 +1,186 @@
+[
+  {
+    "supertopic": "Sistemas Operativos",
+    "topic": "Comandos Linux",
+    "difficulty": 1,
+    "question": "En un servidor Ubuntu moderno, ¿Qué comando usarías puramente para comprobar de forma rápida toda la configuración y las IPs asignadas a tus interfaces de red?",
+    "answer": "ip a (o ip address)",
+    "distractors": ["ifconfig -all", "net -interfaces", "show ip"]
+  },
+  {
+    "supertopic": "Sistemas Operativos",
+    "topic": "Comandos Linux",
+    "difficulty": 2,
+    "question": "Deseas comprobar exactamente la tabla de enrutamiento estático de tu sistema y cuál es tu 'Gateway' (Puerta de enlace predeterminada) usando la suite 'ip'.",
+    "answer": "ip route",
+    "distractors": ["ip gateway", "route show", "netstat -gateway"]
+  },
+  {
+    "supertopic": "Sistemas Operativos",
+    "topic": "Comandos Linux",
+    "difficulty": 1,
+    "question": "¿Qué comando usarías de forma ininterrumpida para comprobar si hay conectividad básica local con el servidor DNS de Google enviando paquetes ICMP?",
+    "answer": "ping 8.8.8.8",
+    "distractors": ["connect 8.8.8.8", "telnet 8.8.8.8 icmp", "test connect 8.8.8.8"]
+  },
+  {
+    "supertopic": "Sistemas Operativos",
+    "topic": "Comandos Linux",
+    "difficulty": 2,
+    "question": "Al descargar la imagen ISO de Linux 'respaldo.tar.gz' comprimida con Gzip, ¿Mediante qué comando combinado típico realizas la EXTRACCIÓN total del archivo en la consola?",
+    "answer": "tar -xzvf respaldo.tar.gz",
+    "distractors": ["tar -czvf respaldo.tar.gz", "tar -extract respaldo.tar.gz", "unzip respaldo.tar.gz"]
+  },
+  {
+    "supertopic": "Sistemas Operativos",
+    "topic": "Comandos Linux",
+    "difficulty": 2,
+    "question": "¿De qué manera comprimes un directorio llamado 'datos' creando el archivo 'resumen.tar.gz' en un solo paso?",
+    "answer": "tar -czvf resumen.tar.gz datos/",
+    "distractors": ["tar -xzvf resumen.tar.gz datos/", "zip -gzip resumen.tar.gz datos/", "compress -t resumen.tar.gz datos/"]
+  },
+  {
+    "supertopic": "Sistemas Operativos",
+    "topic": "Comandos Linux",
+    "difficulty": 1,
+    "question": "¿Qué atajo de teclado interrumpe forzosamente y de inmediato un proceso interactivo que se quedó colgado lanzando texto al terminal infinito?",
+    "answer": "Ctrl + C (Manda señal SIGINT)",
+    "distractors": ["Ctrl + D (EOF)", "Ctrl + Z (Suspender)", "Alt + F4"]
+  },
+  {
+    "supertopic": "Sistemas Operativos",
+    "topic": "Comandos Linux",
+    "difficulty": 2,
+    "question": "Acabas de suspender una compilación usando el atajo 'Ctrl + Z'. El proceso está paralizado. ¿Qué comando usas para que se reanude y prosiga silenciosamente EN SEGUNDO PLANO?",
+    "answer": "bg",
+    "distractors": ["fg", "run -back", "resume"]
+  },
+  {
+    "supertopic": "Sistemas Operativos",
+    "topic": "Comandos Linux",
+    "difficulty": 2,
+    "question": "Tienes varios procesos en segundo plano invisibles en tu sesión actual limitados al background. ¿Con qué comando muestras una lista con los IDs de esos TAREAS de sesión?",
+    "answer": "jobs",
+    "distractors": ["tasks", "bg --list", "show background"]
+  },
+  {
+    "supertopic": "Sistemas Operativos",
+    "topic": "Comandos Linux",
+    "difficulty": 3,
+    "question": "Un servicio importante ha enloquecido, su PID es 4509. Ya probaste con 'kill 4509' normal (SIGTERM) pero no responde. ¿Cómo lo liquidas FORZOSAMENTE pidiendo al Kernel destruir su hilo?",
+    "answer": "kill -9 4509 (SIGKILL)",
+    "distractors": ["kill --force 4509", "destroy 4509", "kill -1 4509 (SIGHUP)"]
+  },
+  {
+    "supertopic": "Sistemas Operativos",
+    "topic": "Comandos Linux",
+    "difficulty": 2,
+    "question": "¿Cómo finalizas todos los procesos múltiples que casualmente se llamen y compartan el nombre 'firefox' de un plumazo y sin saber su PID?",
+    "answer": "killall firefox",
+    "distractors": ["kill *firefox*", "destroy firefox", "kill --name firefox"]
+  },
+  {
+    "supertopic": "Sistemas Operativos",
+    "topic": "Comandos Linux",
+    "difficulty": 1,
+    "question": "Deseas inspeccionar visual e interactivamente todos los procesos de tu servidor, viendo en tiempo real la memoria RAM y la CPU que consume cada uno. ¿Qué utlilitario famoso cargas?",
+    "answer": "top (o htop si está instalado)",
+    "distractors": ["ps aux", "system-monitor", "view RAM CPU"]
+  },
+  {
+    "supertopic": "Sistemas Operativos",
+    "topic": "Comandos Linux",
+    "difficulty": 2,
+    "question": "Estás administrando con `Systemd`. Instalas el servidor web Apache2 o Nginx pero no arranca tras reiniciar la máquina porque no le has habilitado el arranque automático. ¿Qué tiras?",
+    "answer": "sudo systemctl enable nginx",
+    "distractors": ["sudo systemctl start nginx", "sudo update-rc nginx default", "sudo service nginx auto"]
+  },
+  {
+    "supertopic": "Sistemas Operativos",
+    "topic": "Comandos Linux",
+    "difficulty": 2,
+    "question": "El servicio MySQL ha fallado de repente, quieres examinar exactamente si dice 'Running' o 'Failed' y leer de inmediato las últimas 10 líneas de error de por qué colapsó. ¿Usas?",
+    "answer": "systemctl status mysql",
+    "distractors": ["systemctl logs mysql", "service mysql info", "journalctl mysql show"]
+  },
+  {
+    "supertopic": "Sistemas Operativos",
+    "topic": "Comandos Linux",
+    "difficulty": 3,
+    "question": "Sabiendo que 'Systemd' usa un recolector de logs binarios globales propio, ¿Con qué comando leerías exclusivamente todos los fallos internos o logs persistentes del sistema centralizados (Journal)?",
+    "answer": "journalctl",
+    "distractors": ["syslog view", "systemctl show-logs", "cat /var/log/systemd"]
+  },
+  {
+    "supertopic": "Sistemas Operativos",
+    "topic": "Comandos Linux",
+    "difficulty": 2,
+    "question": "Usando el gestor debian/ubuntu APT. ¿Qué hace explícitamente el subcomando 'apt update' antes de instalar nada?",
+    "answer": "Descarga desde internet de los repositorios la lista fresca de paquetes, versiones y dependencias pero NO instala actualizaciones.",
+    "distractors": ["Actualiza todos los programas del equipo.", "Instala el paquete marcado.", "Repara paquetes rotos del kernel temporalmente."]
+  },
+  {
+    "supertopic": "Sistemas Operativos",
+    "topic": "Comandos Linux",
+    "difficulty": 2,
+    "question": "¿En sistemas tipo deb/ubuntu, qué comando de bajo nivel (no apt) se utiliza típicamente si ya has descargado por tu cuenta a la carpeta un archivo directo en formato `.deb` (Ej. teamviewer.deb)?",
+    "answer": "dpkg -i teamviewer.deb",
+    "distractors": ["apt install teamviewer.deb", "tar -install teamviewer.deb", "setup teamviewer.deb"]
+  },
+  {
+    "supertopic": "Sistemas Operativos",
+    "topic": "Comandos Linux",
+    "difficulty": 2,
+    "question": "¡Urgente, no tienes espacio! Quieres listar todos los directorios que tienes bajo /var y ver visualmente cuánto pesa CADA UNO explícitamente en formato Legible (Human readable, es decir KBs, MBs, GBs).",
+    "answer": "du -sh /var/*",
+    "distractors": ["df -h /var/*", "size -MB /var/*", "ls -l --human /var/*"]
+  },
+  {
+    "supertopic": "Sistemas Operativos",
+    "topic": "Comandos Linux",
+    "difficulty": 3,
+    "question": "Tienes un nuevo disco insertado físicamente en la ranura sata: '/dev/sdb'. ¿Qué invocación usas comúnmente para acceder a la herramienta interactiva de re-particionado base fdisk en éste?",
+    "answer": "sudo fdisk /dev/sdb",
+    "distractors": ["sudo mkfs /dev/sdb", "sudo format /dev/sdb", "sudo part /dev/sdb"]
+  },
+  {
+    "supertopic": "Sistemas Operativos",
+    "topic": "Comandos Linux",
+    "difficulty": 3,
+    "question": "Has creado correctamente una partición primaria en '/dev/sdb1'. Pero Linux no deja guardar cosas aún: Le falta dar Formato de Sistema Ext4 nativo. ¿Cómo formateas en ext4 directamente esa partición?",
+    "answer": "mkfs.ext4 /dev/sdb1",
+    "distractors": ["fdisk -format ext4 /dev/sdb1", "format -fs ext4 /dev/sdb1", "mount -t ext4 /dev/sdb1"]
+  },
+  {
+    "supertopic": "Sistemas Operativos",
+    "topic": "Comandos Linux",
+    "difficulty": 2,
+    "question": "¿Cómo se acopla manualmente una partición secundaria (ej. /dev/sdb1) haciéndola visible en la estructura de carpetas habituales dentro del punto preparado de montaje en '/mnt/datos'?",
+    "answer": "mount /dev/sdb1 /mnt/datos",
+    "distractors": ["plug /dev/sdb1 /mnt/datos", "link /dev/sdb1 /mnt/datos", "bind /dev/sdb1 /mnt/datos"]
+  },
+  {
+    "supertopic": "Sistemas Operativos",
+    "topic": "Comandos Linux",
+    "difficulty": 3,
+    "question": "¿Si el montaje manual anterior funcionó, en qué importantísimo Fichero debes añadir tú su sintaxis para que sobreviva a los reinicios y se monte eternamente de forma automática (Auto Mount) en el sistema?",
+    "answer": "/etc/fstab",
+    "distractors": ["/etc/mount.conf", "/boot/grub/grub.cfg", "/var/mounts"]
+  },
+  {
+    "supertopic": "Sistemas Operativos",
+    "topic": "Comandos Linux",
+    "difficulty": 2,
+    "question": "Estás depurando conexiones y no conoces a quién pertenece la ip local 192.168.1.55. Quieres usar el popular resolutor de registro DNS inverso por consola para que te devuelva el nombre de dominio.",
+    "answer": "nslookup 192.168.1.55 (O dig -x)",
+    "distractors": ["ping -name 192.168.1.55", "dns -find 192.168.1.55", "netstat 192.168.1.55"]
+  },
+  {
+    "supertopic": "Sistemas Operativos",
+    "topic": "Comandos Linux",
+    "difficulty": 3,
+    "question": "Sospechas que tu servidor ha recibido un comando hacker para dejar abiertos puertos sospechosos hacia el exterior en tu servidor. ¿Qué clásico visualiza los sockets y puertos a la escucha global TCP/UDP?",
+    "answer": "ss -tuln (O el clásico netstat -tuln)",
+    "distractors": ["ports -all", "ip tcp show", "nmap -listen"]
+  }
+]

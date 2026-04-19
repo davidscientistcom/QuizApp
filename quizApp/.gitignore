@@ -1,0 +1,76 @@
+# Node.js
+node_modules/
+pnpm-lock.yaml
+yarn.lock
+package-lock.json
+
+# Env files
+.env
+.env.local
+.env.*.local
+
+# Log files
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+lerna-debug.log*
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE files
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.swp
+
+# Build output
+dist/
+build/
+out/
+
+# Vite
+.cache/
+
+# Python
+__pycache__/
+*.py[cod]
+
+# ===========================
+# NeuralBrain — VOLÚMENES
+# ===========================
+# Los datos de Neo4j viven en volumes/ (NO en git, son binarios pesados + DB)
+neuralbrain/volumes/
+
+# Backups JSON del Brain (se gestionan con brain_manager.py, no en git)
+neuralbrain/backups/
+
+# ===========================
+# Archivos pesados
+# ===========================
+# Imágenes grandes (capturas, exports) — no en git
+*.jpeg
+*.png
+*.jpg
+*.gif
+*.bmp
+*.tiff
+*.ico
+
+# Binarios
+*.zip
+*.tar.gz
+*.7z
+*.rar
+
+# Cosas que no hay que subir
+SOM/
+eoi/
+
+# Clones de proyectos externos grandes dentro del workspace
+projects/SAREnv/

@@ -1,0 +1,130 @@
+[
+  {
+    "supertopic": "Sistemas Operativos",
+    "topic": "Comandos Linux",
+    "difficulty": 1,
+    "question": "¿Qué caracter o símbolo se emplea en Linux para crear una 'tubería' (pipe) y mandar la salida de un comando hacia la entrada de otro?",
+    "answer": "La barra vertical |",
+    "distractors": ["El símbolo mayor que >", "El ampersand doble &&", "La barra diagonal /"]
+  },
+  {
+    "supertopic": "Sistemas Operativos",
+    "topic": "Comandos Linux",
+    "difficulty": 2,
+    "question": "Tienes un listado enorme provocado por 'ls -la'. ¿Cómo usarías una tubería para poder ver ese listado paginado poco a poco pulsando enter/espacio?",
+    "answer": "ls -la | less",
+    "distractors": ["ls -la > less", "ls -la | cat", "ls -la >> view"]
+  },
+  {
+    "supertopic": "Sistemas Operativos",
+    "topic": "Comandos Linux",
+    "difficulty": 1,
+    "question": "¿Cuál es la función principal y el propósito del comando 'grep' original en la terminal de Unix?",
+    "answer": "Filtrar y buscar por consola líneas que coincidan con un patrón o texto dentro de un archivo / flujo.",
+    "distractors": ["Remplazar palabras dentro de un documento", "Encontrar archivos perdidos en el disco", "Extraer carpetas comprimidas"]
+  },
+  {
+    "supertopic": "Sistemas Operativos",
+    "topic": "Comandos Linux",
+    "difficulty": 2,
+    "question": "Necesitas buscar la palabra 'error' dentro del archivo `system.log`, pero ignorando si está en mayúsculas o minúsculas (ej. Error, ERROR, eRrOr). ¿Qué flag le pasas a grep?",
+    "answer": "grep -i 'error' system.log",
+    "distractors": ["grep -a 'error' system.log", "grep -c 'error' system.log", "grep --ignore 'error' system.log"]
+  },
+  {
+    "supertopic": "Sistemas Operativos",
+    "topic": "Comandos Linux",
+    "difficulty": 3,
+    "question": "Deseas buscar el texto 'failed' en un log, pero quieres aislar el filtrado para excluir todo de grep e IMPRIMIR las Búsquedas INVERSAS (imprimir todo lo que NO contenga 'failed').",
+    "answer": "grep -v 'failed' log.txt",
+    "distractors": ["grep -x 'failed' log.txt", "grep -inverse 'failed' log.txt", "grep -! 'failed' log.txt"]
+  },
+  {
+    "supertopic": "Sistemas Operativos",
+    "topic": "Comandos Linux",
+    "difficulty": 2,
+    "question": "¿Cómo filtras el archivo `nombres.txt` y le indicas a grep que quieres que además imprima el **número de línea exacto** donde ha ocurrido cada coincidencia del texto 'juan'?",
+    "answer": "grep -n 'juan' nombres.txt",
+    "distractors": ["grep -l 'juan' nombres.txt", "grep -c 'juan' nombres.txt", "grep --line 'juan' nombres.txt"]
+  },
+  {
+    "supertopic": "Sistemas Operativos",
+    "topic": "Comandos Linux",
+    "difficulty": 3,
+    "question": "Tienes 500 archivos dentro de la carpeta /var/log y sus subdirectorios. ¿Qué flag le pasas a grep para que inspeccione recursivamente el contenido de TODOS ellos buscando 'panic'?",
+    "answer": "grep -r 'panic' /var/log",
+    "distractors": ["grep -R 'panic' /var/log", "grep -all 'panic' /var/log", "grep -sub 'panic' /var/log"]
+  },
+  {
+    "supertopic": "Sistemas Operativos",
+    "topic": "Comandos Linux",
+    "difficulty": 2,
+    "question": "¿Qué comando usarías si a ti no te interasa ver los textos en sí, sino saber únicamente la CANTIDAD (el recuento) de veces que aparece la palabra 'root' en un archivo?",
+    "answer": "grep -c 'root' /etc/passwd",
+    "distractors": ["grep -count 'root' /etc/passwd", "grep -n 'root' /etc/passwd", "grep -w 'root' /etc/passwd"]
+  },
+  {
+    "supertopic": "Sistemas Operativos",
+    "topic": "Comandos Linux",
+    "difficulty": 3,
+    "question": "¿Si usas expresión regular básica en grep, cómo indicas que quieres que busque EXACTAMENTE la palabra que EMPIECE la línea con 'bash'?",
+    "answer": "grep '^bash' archivo.txt",
+    "distractors": ["grep '*bash' archivo.txt", "grep '$bash' archivo.txt", "grep '!bash' archivo.txt"]
+  },
+  {
+    "supertopic": "Sistemas Operativos",
+    "topic": "Comandos Linux",
+    "difficulty": 3,
+    "question": "¿Al revés, cómo indicarías con expresiones regulares a grep que busque coincidencias donde el texto 'false' sea explícitamente lo que TERMINA la oración?",
+    "answer": "grep 'false$' archivo.txt",
+    "distractors": ["grep 'false^' archivo.txt", "grep 'false*' archivo.txt", "grep 'end:false' archivo.txt"]
+  },
+  {
+    "supertopic": "Sistemas Operativos",
+    "topic": "Comandos Linux",
+    "difficulty": 2,
+    "question": "¿Cómo lograrías contar cuántos usuarios exactos hay en tu servidor enviando la salida de imprimir todo el /etc/passwd hacia el comando cuenta-líneas mediante una tubería?",
+    "answer": "cat /etc/passwd | wc -l",
+    "distractors": ["cat /etc/passwd > wc -l", "wc -l < /etc/passwd", "wc -c | cat /etc/passwd"]
+  },
+  {
+    "supertopic": "Sistemas Operativos",
+    "topic": "Comandos Linux",
+    "difficulty": 3,
+    "question": "Tienes un script que arroja mucho texto. Quieres quedarte solo con las líneas que contengan 'OK', y de esas, quieres ordenarlas alfabéticamente a la inversa.",
+    "answer": "./script.sh | grep 'OK' | sort -r",
+    "distractors": ["./script.sh > grep 'OK' > sort -reverse", "grep 'OK' ./script.sh > sort -r", "sort -r ./script.sh | grep 'OK'"]
+  },
+  {
+    "supertopic": "Sistemas Operativos",
+    "topic": "Comandos Linux",
+    "difficulty": 3,
+    "question": "¿Te encuentras con la necesidad imperiosa de buscar DOS PATRONES DISTINTOS ('error' o 'warning') al mismo tiempo extendiendo grep. ¿Qué atajo o variante asume sintaxis Regex Extendido?",
+    "answer": "egrep 'error|warning' log.txt (o grep -E)",
+    "distractors": ["grep -2 'error,warning' log.txt", "fgrep 'error, warning' log.txt", "grep 'error' && 'warning' log.txt"]
+  },
+  {
+    "supertopic": "Sistemas Operativos",
+    "topic": "Comandos Linux",
+    "difficulty": 2,
+    "question": "¿Cómo buscas exclusivamente la palabra exacta e íntegra 'sol' evitando que te salte por falso positivo al encontrar palabras mayores como 'solución' o 'soldado'?",
+    "answer": "grep -w 'sol' texto.txt",
+    "distractors": ["grep -x 'sol' texto.txt", "grep -c 'sol' texto.txt", "grep -exact 'sol' texto.txt"]
+  },
+  {
+    "supertopic": "Sistemas Operativos",
+    "topic": "Comandos Linux",
+    "difficulty": 1,
+    "question": "Quieres ver qué procesos de toda la máquina llevan el nombre 'firefox' usando pipes con el comando 'ps'. ¿Cómo se haría comúnmente en Linux?",
+    "answer": "ps aux | grep firefox",
+    "distractors": ["ps -search firefox", "ps aux > grep firefox", "grep firefox | ps aux"]
+  },
+  {
+    "supertopic": "Sistemas Operativos",
+    "topic": "Comandos Linux",
+    "difficulty": 3,
+    "question": "Extra: ¿Cómo usas `tee` junto con una tubería si quieres ver el output de `ls -la` por pantalla interactiva pero AL MISMO TIEMPO guardar una copia en disco en lista.txt?",
+    "answer": "ls -la | tee lista.txt",
+    "distractors": ["ls -la > tee lista.txt", "tee lista.txt | ls -la", "ls -la && tee lista.txt"]
+  }
+]
