@@ -1,0 +1,122 @@
+[
+  {
+    "supertopic": "Gestión de Entrada/Salida",
+    "topic": "Software de E/S",
+    "difficulty": 2,
+    "question": "La gestión de E/S se divide en capas de abstracción. El driver está muy abajo hablando con el hardware. ¿Qué capa del SO asegura que todos los discos duros (sean SSD o HDD) se lean usando la misma función 'read()'?",
+    "answer": "El software de E/S independiente del dispositivo.",
+    "distractors": ["El manejador de interrupciones.", "La biblioteca C del espacio de usuario.", "El subsistema de memoria virtual."]
+  },
+  {
+    "supertopic": "Gestión de Entrada/Salida",
+    "topic": "Linux y Dispositivos",
+    "difficulty": 2,
+    "question": "En sistemas Linux, la filosofía dicta que 'todo es un archivo'. ¿En qué directorio especial del sistema se guardan los archivos virtuales que representan a los dispositivos de E/S (como sda o tty)?",
+    "answer": "/dev",
+    "distractors": ["/etc", "/var", "/sys"]
+  },
+  {
+    "supertopic": "Gestión de Entrada/Salida",
+    "topic": "Linux y Dispositivos",
+    "difficulty": 3,
+    "question": "Si envías la salida de un comando (ej. 'echo error > ...') al archivo de dispositivo '/dev/null', ¿qué ocurre con esos datos?",
+    "answer": "Se descartan inmediatamente y desaparecen (es como un 'agujero negro' de datos).",
+    "distractors": ["Se imprimen en la pantalla con color rojo.", "Se guardan permanentemente en el disco de recuperación.", "Se envían al administrador por correo electrónico."]
+  },
+  {
+    "supertopic": "Gestión de Entrada/Salida",
+    "topic": "Programación de E/S",
+    "difficulty": 3,
+    "question": "Si una aplicación pide leer un archivo y la función no devuelve el control al programa hasta que los datos están cargados desde el disco, ¿qué tipo de E/S se está realizando?",
+    "answer": "E/S Síncrona (Bloqueante).",
+    "distractors": ["E/S Asíncrona (No bloqueante).", "E/S Mapeada en memoria.", "E/S Vectorizada."]
+  },
+  {
+    "supertopic": "Gestión de Entrada/Salida",
+    "topic": "Planificación de Discos",
+    "difficulty": 2,
+    "question": "En un disco duro mecánico (HDD), el tiempo que tarda el brazo en mover las cabezas lectoras hasta el cilindro correcto se denomina...",
+    "answer": "Tiempo de búsqueda (Seek Time).",
+    "distractors": ["Latencia rotacional.", "Tiempo de transferencia.", "Tiempo de ráfaga (Burst Time)."]
+  },
+  {
+    "supertopic": "Gestión de Entrada/Salida",
+    "topic": "Planificación de Discos",
+    "difficulty": 1,
+    "question": "Si el Sistema Operativo procesa las peticiones de lectura del disco duro estrictamente en el mismo orden en que fueron llegando, ¿qué algoritmo de planificación está usando?",
+    "answer": "FCFS (First-Come, First-Served / El primero en llegar es el primero en ser servido).",
+    "distractors": ["SSTF (El de menor tiempo de búsqueda).", "SCAN (Ascensor).", "C-SCAN (Ascensor circular)."]
+  },
+  {
+    "supertopic": "Gestión de Entrada/Salida",
+    "topic": "Planificación de Discos",
+    "difficulty": 3,
+    "question": "El algoritmo de disco SSTF (Shortest Seek Time First) atiende primero la petición que está más cerca de la cabeza lectora. ¿Qué grave problema puede generar esto?",
+    "answer": "Inanición (Starvation): las peticiones en los extremos del disco pueden no ser atendidas nunca si siguen llegando peticiones al centro.",
+    "distractors": ["Fragmentación extrema del disco duro.", "Kernel Panic por sobrecalentamiento del brazo.", "Que los datos se sobrescriban y se corrompan."]
+  },
+  {
+    "supertopic": "Gestión de Entrada/Salida",
+    "topic": "Planificación de Discos",
+    "difficulty": 3,
+    "question": "¿Qué algoritmo de disco mueve el brazo lector en una sola dirección atendiendo peticiones hasta llegar al extremo, y luego invierte la dirección (como si recogiera pasajeros)?",
+    "answer": "El algoritmo SCAN (Algoritmo del Ascensor).",
+    "distractors": ["Algoritmo SSTF.", "Algoritmo Round Robin.", "Algoritmo C-SCAN."]
+  },
+  {
+    "supertopic": "Gestión de Entrada/Salida",
+    "topic": "Planificación de Discos",
+    "difficulty": 3,
+    "question": "En el algoritmo C-SCAN (Circular SCAN), cuando el brazo llega al final del disco, ¿qué hace inmediatamente después?",
+    "answer": "Vuelve rápidamente al principio del disco (cilindro 0) sin atender ninguna petición en el viaje de vuelta, y vuelve a barrer hacia arriba.",
+    "distractors": ["Invierte la dirección y atiende peticiones en bajada.", "Aparca las cabezas y entra en modo de suspensión.", "Pide permiso a la CPU para volver a empezar."]
+  },
+  {
+    "supertopic": "Gestión de Entrada/Salida",
+    "topic": "Caché de Discos",
+    "difficulty": 2,
+    "question": "Tanto los Sistemas Operativos como los propios discos duros usan una porción de RAM para acelerar escrituras repetitivas y lecturas futuras. ¿Cómo se denomina este espacio?",
+    "answer": "Caché de disco (Disk Cache).",
+    "distractors": ["Partición Swap.", "Memoria ROM.", "Registro MBR."]
+  },
+  {
+    "supertopic": "Gestión de Entrada/Salida",
+    "topic": "Linux y Dispositivos",
+    "difficulty": 3,
+    "question": "En Linux moderno, ¿qué demonio del sistema se encarga de escuchar los eventos del núcleo cuando conectas un USB y crea automáticamente los nodos de dispositivo en /dev?",
+    "answer": "udev (userspace /dev).",
+    "distractors": ["systemd-journald.", "cron.", "GRUB."]
+  },
+  {
+    "supertopic": "Gestión de Entrada/Salida",
+    "topic": "Gestión de Red",
+    "difficulty": 2,
+    "question": "A nivel de E/S en sistemas operativos como Windows o Linux, ¿cómo se tratan abstractamente las conexiones de red (Internet) para las aplicaciones?",
+    "answer": "Como un tipo de archivo especial de E/S llamado 'Socket'.",
+    "distractors": ["Como particiones de disco montadas en red.", "Como llamadas al sistema de interrupción directa.", "Como dispositivos de bloque tradicionales."]
+  },
+  {
+    "supertopic": "Gestión de Entrada/Salida",
+    "topic": "Hardware Avanzado",
+    "difficulty": 2,
+    "question": "Las tarjetas gráficas modernas (GPUs) realizan E/S copiando información directamente en una zona específica de la RAM que el monitor 'dibuja' continuamente. ¿Cómo se llama esta técnica?",
+    "answer": "E/S mapeada en memoria (Memory-mapped I/O).",
+    "distractors": ["Polling asíncrono.", "Spooling gráfico.", "Paginación dinámica."]
+  },
+  {
+    "supertopic": "Gestión de Entrada/Salida",
+    "topic": "Energía y Dispositivos",
+    "difficulty": 2,
+    "question": "El software de E/S moderno no solo lee y escribe datos. Cuando cierras la tapa del portátil, el SO apaga la pantalla y frena el disco. ¿Cómo se llama este estándar de gestión energética?",
+    "answer": "ACPI (Advanced Configuration and Power Interface).",
+    "distractors": ["BIOS Legacy.", "UEFI Secure Boot.", "S.M.A.R.T."]
+  },
+  {
+    "supertopic": "Gestión de Entrada/Salida",
+    "topic": "Drivers Genéricos",
+    "difficulty": 1,
+    "question": "Si conectas un pendrive cualquiera en Windows, funciona sin instalar nada manualmente gracias a que pertenece a un estándar genérico de almacenamiento soportado nativamente. ¿Cómo se llama?",
+    "answer": "Clase de dispositivo de almacenamiento masivo USB (USB Mass Storage Class).",
+    "distractors": ["DirectX Drive.", "Kernel Module Loader.", "Universal Serial Bus Type-C."]
+  }
+]

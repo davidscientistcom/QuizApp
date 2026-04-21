@@ -1,0 +1,138 @@
+[
+  {
+    "supertopic": "Fundamentos de Sistemas Operativos",
+    "topic": "Gestión de Procesos",
+    "difficulty": 2,
+    "question": "Cuando un proceso está esperando a que ocurra un evento externo, como la lectura de un disco o la pulsación de una tecla, ¿en qué estado se encuentra?",
+    "answer": "Bloqueado (o en Espera)",
+    "distractors": ["Listo (Ready)", "En ejecución (Running)", "Terminado (Zombie)"]
+  },
+  {
+    "supertopic": "Fundamentos de Sistemas Operativos",
+    "topic": "Gestión de Procesos",
+    "difficulty": 3,
+    "question": "¿Cuál es la principal diferencia entre un 'Proceso' y un 'Hilo' (Thread) en un sistema operativo moderno?",
+    "answer": "Los hilos de un mismo proceso comparten el mismo espacio de memoria, mientras que procesos distintos tienen espacios de memoria aislados.",
+    "distractors": ["Los procesos solo pueden ejecutarse en un núcleo, los hilos en varios.", "Los hilos no pueden ser bloqueados por el SO, los procesos sí.", "No hay diferencia real, son sinónimos en la arquitectura de Linux."]
+  },
+  {
+    "supertopic": "Fundamentos de Sistemas Operativos",
+    "topic": "Gestión de Procesos",
+    "difficulty": 3,
+    "question": "En la planificación de procesos, ¿cómo se llama el algoritmo que asigna un tiempo máximo de ejecución fijo (Quantum) a cada proceso de forma cíclica?",
+    "answer": "Round Robin (RR)",
+    "distractors": ["First-Come, First-Served (FCFS)", "Shortest Job First (SJF)", "Planificación por Prioridades"]
+  },
+  {
+    "supertopic": "Fundamentos de Sistemas Operativos",
+    "topic": "Gestión de Procesos",
+    "difficulty": 3,
+    "question": "¿Qué es un 'Deadlock' o interbloqueo en el contexto de sistemas operativos?",
+    "answer": "Una situación donde dos o más procesos se quedan esperando indefinidamente por recursos que tienen retenidos entre sí.",
+    "distractors": ["Un fallo grave del kernel (Kernel Panic) que reinicia la máquina.", "El agotamiento total de la memoria RAM disponible.", "Cuando un proceso hijo se queda huérfano y consume el 100% de la CPU."]
+  },
+  {
+    "supertopic": "Fundamentos de Sistemas Operativos",
+    "topic": "Gestión de Memoria",
+    "difficulty": 2,
+    "question": "¿Qué componente de hardware trabaja junto al SO para traducir las direcciones virtuales de memoria a direcciones físicas reales en la RAM?",
+    "answer": "MMU (Memory Management Unit)",
+    "distractors": ["ALU (Arithmetic Logic Unit)", "DMA (Direct Memory Access)", "FPU (Floating Point Unit)"]
+  },
+  {
+    "supertopic": "Fundamentos de Sistemas Operativos",
+    "topic": "Gestión de Memoria",
+    "difficulty": 3,
+    "question": "Con el paso del tiempo, el SO carga y descarga programas dejando 'huecos' libres de memoria RAM dispersos que no son contiguos. ¿Cómo se llama este problema?",
+    "answer": "Fragmentación externa",
+    "distractors": ["Fragmentación interna", "Paginación defectuosa", "Fuga de memoria (Memory Leak)"]
+  },
+  {
+    "supertopic": "Fundamentos de Sistemas Operativos",
+    "topic": "Sistemas de Archivos",
+    "difficulty": 2,
+    "question": "En los sistemas de archivos tipo UNIX (ext4, XFS), ¿qué estructura de datos almacena los metadatos de un archivo (permisos, propietario, fechas) pero NO su nombre ni su contenido?",
+    "answer": "El inodo (index-node)",
+    "distractors": ["El bloque de datos", "El superbloque", "El directorio raíz"]
+  },
+  {
+    "supertopic": "Fundamentos de Sistemas Operativos",
+    "topic": "Sistemas de Archivos",
+    "difficulty": 1,
+    "question": "¿Cuál es una limitación crítica y muy conocida del sistema de archivos FAT32 utilizado tradicionalmente en pendrives?",
+    "answer": "No puede almacenar archivos individuales de tamaño superior a 4 GB.",
+    "distractors": ["No soporta nombres de archivo de más de 8 caracteres.", "Solo es compatible con sistemas operativos Windows.", "No soporta estructuración en carpetas o directorios."]
+  },
+  {
+    "supertopic": "Fundamentos de Sistemas Operativos",
+    "topic": "Sistemas de Archivos",
+    "difficulty": 2,
+    "question": "¿Qué característica de sistemas de archivos modernos como NTFS o ext4 permite mantener un registro de cambios antes de aplicarlos para evitar corrupción en cortes de luz?",
+    "answer": "Journaling (Transacciones)",
+    "distractors": ["Desfragmentación automática", "Paginación de archivos", "Cifrado a nivel de bloque (BitLocker)"]
+  },
+  {
+    "supertopic": "Fundamentos de Sistemas Operativos",
+    "topic": "Arranque del Sistema",
+    "difficulty": 1,
+    "question": "Al encender el ordenador, ¿qué pequeño programa alojado en el primer sector del disco se encarga de cargar el kernel del Sistema Operativo en la RAM?",
+    "answer": "El Gestor de Arranque (Bootloader, ej: GRUB)",
+    "distractors": ["La BIOS / UEFI", "El servicio Init / Systemd", "La partición Swap"]
+  },
+  {
+    "supertopic": "Fundamentos de Sistemas Operativos",
+    "topic": "Arranque del Sistema",
+    "difficulty": 2,
+    "question": "Antes de que el SO inicie, el firmware de la placa base comprueba que la CPU, la RAM y los dispositivos esenciales funcionan correctamente. ¿Cómo se llama este test?",
+    "answer": "POST (Power-On Self-Test)",
+    "distractors": ["Boot Sequence", "MBR Check", "Kernel Initialization"]
+  },
+  {
+    "supertopic": "Fundamentos de Sistemas Operativos",
+    "topic": "Historia e Hitos",
+    "difficulty": 1,
+    "question": "¿El sistema operativo móvil Android está construido utilizando el núcleo de qué sistema operativo subyacente?",
+    "answer": "Linux",
+    "distractors": ["UNIX (FreeBSD)", "Windows CE", "Un núcleo propio de Google (Fuchsia)"]
+  },
+  {
+    "supertopic": "Fundamentos de Sistemas Operativos",
+    "topic": "Historia e Hitos",
+    "difficulty": 2,
+    "question": "¿Qué sistema operativo moderno tiene un núcleo basado en tecnología UNIX (específicamente Darwin/BSD) y cuenta con certificación oficial UNIX 03?",
+    "answer": "macOS",
+    "distractors": ["Windows 11", "Ubuntu Linux", "Android"]
+  },
+  {
+    "supertopic": "Fundamentos de Sistemas Operativos",
+    "topic": "Virtualización",
+    "difficulty": 2,
+    "question": "Un software que permite ejecutar varias máquinas virtuales, pero que se instala directamente sobre el hardware ('bare-metal') sin un SO anfitrión clásico por debajo, se denomina...",
+    "answer": "Hipervisor de Tipo 1",
+    "distractors": ["Hipervisor de Tipo 2", "Contenedor (Docker)", "Emulador de hardware"]
+  },
+  {
+    "supertopic": "Fundamentos de Sistemas Operativos",
+    "topic": "Virtualización",
+    "difficulty": 3,
+    "question": "¿Cuál es la diferencia técnica clave entre la virtualización tradicional (Máquinas Virtuales) y la 'containerización' (Contenedores como Docker)?",
+    "answer": "Las Máquinas Virtuales emulan el hardware y tienen su propio SO completo, mientras que los contenedores comparten el kernel del SO anfitrión.",
+    "distractors": ["Los contenedores consumen más memoria RAM porque emulan la BIOS.", "Las máquinas virtuales solo pueden ejecutar Linux, los contenedores cualquier SO.", "No hay diferencia a nivel de núcleo, solo cambia el formato del archivo."]
+  },
+  {
+    "supertopic": "Fundamentos de Sistemas Operativos",
+    "topic": "Gestión de E/S",
+    "difficulty": 2,
+    "question": "¿Cómo se denomina la técnica del SO que almacena los trabajos de impresión de varios usuarios en disco para ir mandándolos a la impresora poco a poco según quede libre?",
+    "answer": "Spooling (Simultaneous Peripheral Operations On-line)",
+    "distractors": ["Buffering", "Paginación (Paging)", "Direct Memory Access (DMA)"]
+  },
+  {
+    "supertopic": "Fundamentos de Sistemas Operativos",
+    "topic": "Licencias e Implementación",
+    "difficulty": 1,
+    "question": "¿Qué tipo de licencia, fundamental en la historia de Linux, garantiza que el código fuente debe ser público y cualquier modificación distribuida debe mantener esa misma libertad?",
+    "answer": "GPL (General Public License)",
+    "distractors": ["EULA (End-User License Agreement)", "Licencia MIT", "Copyright Privativo"]
+  }
+]

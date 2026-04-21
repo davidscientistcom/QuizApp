@@ -1,0 +1,710 @@
+[
+  {
+    "supertopic": "Comandos de Propósito General",
+    "topic": "Salida de texto",
+    "difficulty": 1,
+    "question": "¿Qué comando utilizas para mostrar una cadena de caracteres por la salida estándar (pantalla)?",
+    "answer": "echo",
+    "distractors": [
+      "print",
+      "show",
+      "display"
+    ]
+  },
+  {
+    "supertopic": "Comandos de Propósito General",
+    "topic": "Salida de texto",
+    "difficulty": 2,
+    "question": "¿Cómo imprimirías el valor de la variable de entorno $USER usando el comando adecuado?",
+    "answer": "echo $USER",
+    "distractors": [
+      "print $USER",
+      "show USER",
+      "cat $USER"
+    ]
+  },
+  {
+    "supertopic": "Comandos de Propósito General",
+    "topic": "Ayuda y Manuales",
+    "difficulty": 1,
+    "question": "¿Qué comando abre el manual oficial del sistema para consultar cómo funciona otro comando?",
+    "answer": "man",
+    "distractors": [
+      "help",
+      "info",
+      "guide"
+    ]
+  },
+  {
+    "supertopic": "Comandos de Propósito General",
+    "topic": "Ayuda y Manuales",
+    "difficulty": 2,
+    "question": "Si necesitas ver el manual del comando 'ls', ¿qué debes escribir en la terminal?",
+    "answer": "man ls",
+    "distractors": [
+      "ls --man",
+      "help ls",
+      "?ls"
+    ]
+  },
+  {
+    "supertopic": "Comandos de Propósito General",
+    "topic": "Visualización de texto",
+    "difficulty": 1,
+    "question": "¿Qué comando te permite ver el contenido de un texto largo paginándolo poco a poco?",
+    "answer": "more",
+    "distractors": [
+      "less",
+      "cat",
+      "page"
+    ]
+  },
+  {
+    "supertopic": "Comandos de Propósito General",
+    "topic": "Privilegios de Administrador",
+    "difficulty": 1,
+    "question": "¿Qué comando antepones a otro para ejecutarlo con permisos de superusuario (root)?",
+    "answer": "sudo",
+    "distractors": [
+      "su",
+      "admin",
+      "root"
+    ]
+  },
+  {
+    "supertopic": "Comandos de Propósito General",
+    "topic": "Privilegios de Administrador",
+    "difficulty": 2,
+    "question": "¿Cómo ejecutarías el comando 'apt update' si el sistema te dice que necesitas ser root?",
+    "answer": "sudo apt update",
+    "distractors": [
+      "su apt update",
+      "root apt update",
+      "admin apt update"
+    ]
+  },
+  {
+    "supertopic": "Gestión de Ficheros y Carpetas",
+    "topic": "Visualización de Ficheros",
+    "difficulty": 1,
+    "question": "¿Qué comando muestra todo el contenido de un fichero de texto de una sola vez en la pantalla?",
+    "answer": "cat",
+    "distractors": [
+      "show",
+      "read",
+      "view"
+    ]
+  },
+  {
+    "supertopic": "Gestión de Ficheros y Carpetas",
+    "topic": "Navegación de Directorios",
+    "difficulty": 1,
+    "question": "¿Qué comando se utiliza para cambiar el directorio actual de trabajo a otro especificado?",
+    "answer": "cd",
+    "distractors": [
+      "dir",
+      "move",
+      "go"
+    ]
+  },
+  {
+    "supertopic": "Gestión de Ficheros y Carpetas",
+    "topic": "Navegación de Directorios",
+    "difficulty": 2,
+    "question": "¿Cómo vuelves exactamente un directorio hacia atrás (al directorio padre) desde tu ubicación actual?",
+    "answer": "cd ..",
+    "distractors": [
+      "cd -",
+      "cd /",
+      "cd ."
+    ]
+  },
+  {
+    "supertopic": "Gestión de Ficheros y Carpetas",
+    "topic": "Permisos y Propiedad",
+    "difficulty": 1,
+    "question": "¿Qué comando cambia los permisos de lectura, escritura y ejecución de ficheros y directorios?",
+    "answer": "chmod",
+    "distractors": [
+      "chown",
+      "chgrp",
+      "perm"
+    ]
+  },
+  {
+    "supertopic": "Gestión de Ficheros y Carpetas",
+    "topic": "Permisos y Propiedad",
+    "difficulty": 3,
+    "question": "¿Qué comando usarías para dar todos los permisos (lectura, escritura, ejecución) al propietario, grupo y otros sobre 'archivo.txt' usando modo octal?",
+    "answer": "chmod 777 archivo.txt",
+    "distractors": [
+      "chmod a+rwx archivo.txt",
+      "chmod 666 archivo.txt",
+      "chmod all archivo.txt"
+    ]
+  },
+  {
+    "supertopic": "Gestión de Ficheros y Carpetas",
+    "topic": "Permisos y Propiedad",
+    "difficulty": 1,
+    "question": "¿Qué comando permite cambiar el usuario propietario de un fichero o directorio?",
+    "answer": "chown",
+    "distractors": [
+      "chmod",
+      "chuser",
+      "chgrp"
+    ]
+  },
+  {
+    "supertopic": "Gestión de Ficheros y Carpetas",
+    "topic": "Permisos y Propiedad",
+    "difficulty": 2,
+    "question": "¿Cómo cambiarías simultáneamente el usuario a 'pepe' y el grupo a 'admin' del archivo 'datos.txt'?",
+    "answer": "chown pepe:admin datos.txt",
+    "distractors": [
+      "chmod pepe admin datos.txt",
+      "chown pepe -g admin datos.txt",
+      "chgrp admin pepe datos.txt"
+    ]
+  },
+  {
+    "supertopic": "Gestión de Ficheros y Carpetas",
+    "topic": "Permisos y Propiedad",
+    "difficulty": 1,
+    "question": "¿Qué comando cambia exclusivamente el grupo al que pertenece un fichero o directorio?",
+    "answer": "chgrp",
+    "distractors": [
+      "chown",
+      "groupmod",
+      "setgrp"
+    ]
+  },
+  {
+    "supertopic": "Gestión de Ficheros y Carpetas",
+    "topic": "Copia de Ficheros",
+    "difficulty": 1,
+    "question": "¿Qué comando utilizas para copiar ficheros y/o directorios de un lugar a otro?",
+    "answer": "cp",
+    "distractors": [
+      "copy",
+      "mv",
+      "dup"
+    ]
+  },
+  {
+    "supertopic": "Gestión de Ficheros y Carpetas",
+    "topic": "Copia de Ficheros",
+    "difficulty": 2,
+    "question": "Para copiar un directorio entero con todo su contenido dentro a otra ubicación, ¿qué flag debes usar con 'cp'?",
+    "answer": "cp -r",
+    "distractors": [
+      "cp -a",
+      "cp -f",
+      "cp -d"
+    ]
+  },
+  {
+    "supertopic": "Gestión de Ficheros y Carpetas",
+    "topic": "Manipulación de Texto",
+    "difficulty": 2,
+    "question": "¿Qué comando te permite extraer o mostrar solo ciertas columnas verticales de un fichero de texto?",
+    "answer": "cut",
+    "distractors": [
+      "split",
+      "awk",
+      "sed"
+    ]
+  },
+  {
+    "supertopic": "Gestión de Ficheros y Carpetas",
+    "topic": "Búsqueda de Ficheros",
+    "difficulty": 1,
+    "question": "¿Qué comando sirve para buscar ficheros o directorios dentro de la jerarquía del sistema según diferentes criterios?",
+    "answer": "find",
+    "distractors": [
+      "search",
+      "locate",
+      "grep"
+    ]
+  },
+  {
+    "supertopic": "Gestión de Ficheros y Carpetas",
+    "topic": "Búsqueda de Ficheros",
+    "difficulty": 2,
+    "question": "¿Cómo buscarías todos los ficheros que terminen en '.txt' en el directorio actual y sus subdirectorios?",
+    "answer": "find . -name \"*.txt\"",
+    "distractors": [
+      "find \"*.txt\"",
+      "search . *.txt",
+      "ls -R *.txt"
+    ]
+  },
+  {
+    "supertopic": "Gestión de Ficheros y Carpetas",
+    "topic": "Búsqueda de Contenido",
+    "difficulty": 1,
+    "question": "¿Qué comando realiza búsquedas de una palabra o patrón específico dentro de cada línea de un fichero de texto?",
+    "answer": "grep",
+    "distractors": [
+      "find",
+      "search",
+      "match"
+    ]
+  },
+  {
+    "supertopic": "Gestión de Ficheros y Carpetas",
+    "topic": "Búsqueda de Contenido",
+    "difficulty": 2,
+    "question": "Si quieres buscar la palabra 'error' en un log sin importar si está en mayúsculas o minúsculas, ¿qué parámetro usas con grep?",
+    "answer": "grep -i",
+    "distractors": [
+      "grep -a",
+      "grep -v",
+      "grep -c"
+    ]
+  },
+  {
+    "supertopic": "Gestión de Ficheros y Carpetas",
+    "topic": "Listado de Directorios",
+    "difficulty": 1,
+    "question": "¿Cuál es el comando básico para listar los contenidos (ficheros y carpetas) de un directorio?",
+    "answer": "ls",
+    "distractors": [
+      "dir",
+      "list",
+      "show"
+    ]
+  },
+  {
+    "supertopic": "Gestión de Ficheros y Carpetas",
+    "topic": "Listado de Directorios",
+    "difficulty": 2,
+    "question": "¿Qué parámetros utilizas con 'ls' para ver un listado detallado (permisos, propietario, tamaño) incluyendo ficheros ocultos?",
+    "answer": "ls -la",
+    "distractors": [
+      "ls -lh",
+      "ls -all",
+      "ls -d"
+    ]
+  },
+  {
+    "supertopic": "Gestión de Ficheros y Carpetas",
+    "topic": "Movimiento y Renombrado",
+    "difficulty": 1,
+    "question": "¿Qué comando permite mover ficheros de un lugar a otro, y también se usa para renombrarlos?",
+    "answer": "mv",
+    "distractors": [
+      "move",
+      "ren",
+      "cp"
+    ]
+  },
+  {
+    "supertopic": "Gestión de Ficheros y Carpetas",
+    "topic": "Creación de Directorios",
+    "difficulty": 1,
+    "question": "¿Qué comando ejecutas para crear un nuevo directorio vacío?",
+    "answer": "mkdir",
+    "distractors": [
+      "md",
+      "createdir",
+      "newdir"
+    ]
+  },
+  {
+    "supertopic": "Gestión de Ficheros y Carpetas",
+    "topic": "Rutas y Ubicación",
+    "difficulty": 1,
+    "question": "¿Qué comando te muestra por pantalla la ruta absoluta del directorio en el que te encuentras trabajando actualmente?",
+    "answer": "pwd",
+    "distractors": [
+      "path",
+      "cd",
+      "whereami"
+    ]
+  },
+  {
+    "supertopic": "Gestión de Ficheros y Carpetas",
+    "topic": "Eliminación de Ficheros",
+    "difficulty": 1,
+    "question": "¿Qué comando usas para borrar ficheros y/o directorios?",
+    "answer": "rm",
+    "distractors": [
+      "del",
+      "remove",
+      "erase"
+    ]
+  },
+  {
+    "supertopic": "Gestión de Ficheros y Carpetas",
+    "topic": "Eliminación de Ficheros",
+    "difficulty": 3,
+    "question": "¿Cómo fuerzas el borrado de un directorio que contiene archivos en su interior sin que el sistema te pida confirmación para cada uno?",
+    "answer": "rm -rf",
+    "distractors": [
+      "rm -d",
+      "rmdir -f",
+      "del -tree"
+    ]
+  },
+  {
+    "supertopic": "Gestión de Ficheros y Carpetas",
+    "topic": "Eliminación de Directorios",
+    "difficulty": 2,
+    "question": "¿Qué comando está diseñado específicamente para eliminar directorios, pero SOLAMENTE si están vacíos?",
+    "answer": "rmdir",
+    "distractors": [
+      "rm -d",
+      "deldir",
+      "cleardir"
+    ]
+  },
+  {
+    "supertopic": "Gestión de Ficheros y Carpetas",
+    "topic": "Ordenación de Ficheros",
+    "difficulty": 1,
+    "question": "¿Qué comando toma las líneas de un fichero de texto y las muestra ordenadas alfabéticamente?",
+    "answer": "sort",
+    "distractors": [
+      "order",
+      "arrange",
+      "list"
+    ]
+  },
+  {
+    "supertopic": "Gestión de Ficheros y Carpetas",
+    "topic": "Creación y Fechas",
+    "difficulty": 1,
+    "question": "¿Qué comando se usa para actualizar la fecha de acceso de un fichero, o para crearlo vacío si no existe?",
+    "answer": "touch",
+    "distractors": [
+      "create",
+      "new",
+      "make"
+    ]
+  },
+  {
+    "supertopic": "Gestión de Usuarios y Grupos",
+    "topic": "Creación de Grupos",
+    "difficulty": 1,
+    "question": "¿Qué comando crea o añade un nuevo grupo al sistema?",
+    "answer": "addgroup",
+    "distractors": [
+      "groupadd",
+      "newgroup",
+      "creategroup"
+    ]
+  },
+  {
+    "supertopic": "Gestión de Usuarios y Grupos",
+    "topic": "Creación de Usuarios",
+    "difficulty": 1,
+    "question": "¿Qué comando interactivo o directo se utiliza para añadir (crear) un nuevo usuario en el sistema?",
+    "answer": "adduser",
+    "distractors": [
+      "useradd",
+      "newuser",
+      "createuser"
+    ]
+  },
+  {
+    "supertopic": "Gestión de Usuarios y Grupos",
+    "topic": "Modificación de Usuarios",
+    "difficulty": 2,
+    "question": "¿Qué comando nos permite modificar la información personal de un usuario (como su nombre completo, habitación, teléfono)?",
+    "answer": "chfn",
+    "distractors": [
+      "usermod",
+      "chinfo",
+      "finger"
+    ]
+  },
+  {
+    "supertopic": "Gestión de Usuarios y Grupos",
+    "topic": "Modificación de Usuarios",
+    "difficulty": 2,
+    "question": "¿Con qué comando puedes modificar la shell predeterminada por defecto que usará un usuario al iniciar sesión (por ejemplo, cambiar de bash a zsh)?",
+    "answer": "chsh",
+    "distractors": [
+      "shellmod",
+      "setshell",
+      "usermod -s"
+    ]
+  },
+  {
+    "supertopic": "Gestión de Usuarios y Grupos",
+    "topic": "Eliminación",
+    "difficulty": 1,
+    "question": "¿Qué comando se encarga de eliminar un grupo del sistema?",
+    "answer": "delgroup",
+    "distractors": [
+      "groupdel",
+      "rmgroup",
+      "removegroup"
+    ]
+  },
+  {
+    "supertopic": "Gestión de Usuarios y Grupos",
+    "topic": "Eliminación",
+    "difficulty": 1,
+    "question": "¿Con qué comando borras a un usuario del sistema operativo?",
+    "answer": "deluser",
+    "distractors": [
+      "userdel",
+      "rmuser",
+      "removeuser"
+    ]
+  },
+  {
+    "supertopic": "Gestión de Usuarios y Grupos",
+    "topic": "Gestión de Grupos",
+    "difficulty": 2,
+    "question": "¿Qué comando se utiliza comúnmente para administrar el archivo /etc/group, permitiendo añadir o eliminar usuarios de los grupos?",
+    "answer": "gpasswd",
+    "distractors": [
+      "groupmod",
+      "chgrp",
+      "usermod"
+    ]
+  },
+  {
+    "supertopic": "Gestión de Usuarios y Grupos",
+    "topic": "Información de Grupos",
+    "difficulty": 1,
+    "question": "¿Qué comando te indica rápidamente a qué grupos pertenece actualmente un usuario específico?",
+    "answer": "groups",
+    "distractors": [
+      "id",
+      "whoami",
+      "showgroups"
+    ]
+  },
+  {
+    "supertopic": "Gestión de Usuarios y Grupos",
+    "topic": "Contraseñas",
+    "difficulty": 1,
+    "question": "¿Qué comando nos permite establecer o cambiar la contraseña de un usuario?",
+    "answer": "passwd",
+    "distractors": [
+      "password",
+      "chpass",
+      "setpass"
+    ]
+  },
+  {
+    "supertopic": "Gestión de Usuarios y Grupos",
+    "topic": "Cambio de Usuario",
+    "difficulty": 1,
+    "question": "¿Qué comando te permite 'sustituir' tu sesión actual y cambiar a la de otro usuario (Switch User)?",
+    "answer": "su",
+    "distractors": [
+      "switch",
+      "login",
+      "sudo"
+    ]
+  },
+  {
+    "supertopic": "Gestión de Usuarios y Grupos",
+    "topic": "Permisos por defecto",
+    "difficulty": 3,
+    "question": "¿Qué comando establece la máscara de permisos por defecto que tendrán los nuevos archivos que sean creados por el usuario?",
+    "answer": "umask",
+    "distractors": [
+      "chmod",
+      "setperm",
+      "defaultmod"
+    ]
+  },
+  {
+    "supertopic": "Gestión de Usuarios y Grupos",
+    "topic": "Modificación de Usuarios",
+    "difficulty": 2,
+    "question": "¿Qué comando avanzado se usa para modificar propiedades clave de un usuario existente, como su directorio home o su shell, desde la administración?",
+    "answer": "usermod",
+    "distractors": [
+      "chuser",
+      "moduser",
+      "adduser"
+    ]
+  },
+  {
+    "supertopic": "Comandos de Procesos",
+    "topic": "Programación de Tareas",
+    "difficulty": 2,
+    "question": "¿Qué comando permite programar una tarea o script para que se ejecute una sola vez en una fecha y hora determinadas?",
+    "answer": "at",
+    "distractors": [
+      "cron",
+      "schedule",
+      "time"
+    ]
+  },
+  {
+    "supertopic": "Comandos de Procesos",
+    "topic": "Programación de Tareas",
+    "difficulty": 2,
+    "question": "¿Con qué comando puedes ver la cola de trabajos que han sido programados mediante el comando 'at'?",
+    "answer": "atq",
+    "distractors": [
+      "atl",
+      "jobs",
+      "atlist"
+    ]
+  },
+  {
+    "supertopic": "Comandos de Procesos",
+    "topic": "Programación de Tareas",
+    "difficulty": 2,
+    "question": "Si te has equivocado al programar una tarea con 'at', ¿qué comando elimina un trabajo de su cola de espera?",
+    "answer": "atrm",
+    "distractors": [
+      "rmat",
+      "atdel",
+      "cancel"
+    ]
+  },
+  {
+    "supertopic": "Comandos de Procesos",
+    "topic": "Planificación",
+    "difficulty": 2,
+    "question": "¿Qué comando se usa para gestionar y programar tareas que deben ejecutarse periódicamente (por ejemplo, todos los días a las 3 AM)?",
+    "answer": "crontab",
+    "distractors": [
+      "at",
+      "schedule",
+      "periodic"
+    ]
+  },
+  {
+    "supertopic": "Comandos de Procesos",
+    "topic": "Control de Trabajos",
+    "difficulty": 2,
+    "question": "Si has pausado un proceso interactivo con Ctrl+Z, ¿con qué comando lo envías a que siga ejecutándose en segundo plano (background)?",
+    "answer": "bg",
+    "distractors": [
+      "back",
+      "hide",
+      "&"
+    ]
+  },
+  {
+    "supertopic": "Comandos de Procesos",
+    "topic": "Control de Trabajos",
+    "difficulty": 2,
+    "question": "¿Qué comando devuelve a primer plano (foreground) un proceso que estaba ejecutándose oculto en segundo plano?",
+    "answer": "fg",
+    "distractors": [
+      "front",
+      "show",
+      "up"
+    ]
+  },
+  {
+    "supertopic": "Comandos de Procesos",
+    "topic": "Monitorización de Sistema",
+    "difficulty": 1,
+    "question": "¿Qué comando te muestra información instantánea sobre el estado de la memoria RAM (física) y la memoria swap del sistema?",
+    "answer": "free",
+    "distractors": [
+      "mem",
+      "ram",
+      "top"
+    ]
+  },
+  {
+    "supertopic": "Comandos de Procesos",
+    "topic": "Monitorización de Sistema",
+    "difficulty": 2,
+    "question": "Al usar 'free' para ver la memoria, ¿qué flag usas para que te muestre los datos en formato legible para humanos (MB, GB)?",
+    "answer": "free -h",
+    "distractors": [
+      "free -m",
+      "free --human",
+      "free -l"
+    ]
+  },
+  {
+    "supertopic": "Comandos de Procesos",
+    "topic": "Control de Procesos",
+    "difficulty": 1,
+    "question": "¿Qué comando envía señales a un proceso, siendo utilizado habitualmente para forzar el cierre o 'matar' un programa atascado?",
+    "answer": "kill",
+    "distractors": [
+      "stop",
+      "end",
+      "close"
+    ]
+  },
+  {
+    "supertopic": "Comandos de Procesos",
+    "topic": "Control de Procesos",
+    "difficulty": 3,
+    "question": "¿Qué señal se envía con el comando kill (por ejemplo kill -9) para aniquilar un proceso inmediatamente sin dejar que se cierre limpiamente?",
+    "answer": "SIGKILL",
+    "distractors": [
+      "SIGTERM",
+      "SIGINT",
+      "SIGSTOP"
+    ]
+  },
+  {
+    "supertopic": "Comandos de Procesos",
+    "topic": "Listado de Procesos",
+    "difficulty": 1,
+    "question": "¿Qué comando clásico se utiliza para mostrar una foto estática de los procesos que se están ejecutando en el sistema en ese preciso instante?",
+    "answer": "ps",
+    "distractors": [
+      "top",
+      "jobs",
+      "listproc"
+    ]
+  },
+  {
+    "supertopic": "Comandos de Procesos",
+    "topic": "Listado de Procesos",
+    "difficulty": 2,
+    "question": "¿Qué comando visualiza los procesos alojados en la memoria mostrando una estructura de árbol para ver sus jerarquías (padres e hijos)?",
+    "answer": "pstree",
+    "distractors": [
+      "tree",
+      "ps -tree",
+      "proctree"
+    ]
+  },
+  {
+    "supertopic": "Comandos de Procesos",
+    "topic": "Monitorización en Tiempo Real",
+    "difficulty": 1,
+    "question": "¿Qué herramienta interactiva muestra en tiempo real un listado dinámico de los procesos que más CPU y memoria están consumiendo?",
+    "answer": "top",
+    "distractors": [
+      "htop",
+      "ps",
+      "monitor"
+    ]
+  },
+  {
+    "supertopic": "Comandos de Procesos",
+    "topic": "Ejecución Periódica",
+    "difficulty": 2,
+    "question": "¿Qué comando ejecuta de forma periódica otro comando (cada 2 segundos por defecto) y muestra la salida en tiempo real en la pantalla?",
+    "answer": "watch",
+    "distractors": [
+      "loop",
+      "repeat",
+      "cron"
+    ]
+  },
+  {
+    "supertopic": "Comandos de Procesos",
+    "topic": "Ejecución Periódica",
+    "difficulty": 3,
+    "question": "¿Cómo usarías 'watch' para monitorizar los cambios del comando 'ls -l' cada 5 segundos exactos?",
+    "answer": "watch -n 5 ls -l",
+    "distractors": [
+      "watch -t 5 ls -l",
+      "watch 5 ls -l",
+      "watch --time 5 ls -l"
+    ]
+  }
+]

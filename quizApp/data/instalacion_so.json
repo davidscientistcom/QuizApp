@@ -1,0 +1,162 @@
+[
+  {
+    "supertopic": "Instalación y Configuración del SO",
+    "topic": "BIOS y UEFI",
+    "difficulty": 1,
+    "question": "¿Qué es la BIOS y cuál es su función principal al encender el ordenador?",
+    "answer": "Es el firmware de la placa base que realiza el POST (Power-On Self Test), detecta el hardware y transfiere el control al gestor de arranque del sistema operativo.",
+    "distractors": ["Es un programa antivirus que escanea el sistema antes de arrancar.", "Es el kernel del sistema operativo cargado en la ROM.", "Es el gestor de arranque que permite elegir entre varios sistemas operativos."]
+  },
+  {
+    "supertopic": "Instalación y Configuración del SO",
+    "topic": "BIOS y UEFI",
+    "difficulty": 2,
+    "question": "¿Cuál es la diferencia principal entre BIOS tradicional y UEFI?",
+    "answer": "UEFI es el sucesor moderno de la BIOS: admite discos GPT de más de 2 TB, tiene interfaz gráfica, arranque seguro (Secure Boot) y tiempos de inicio más rápidos.",
+    "distractors": ["UEFI solo funciona en sistemas Linux y BIOS solo en Windows.", "BIOS es más rápida que UEFI porque no tiene interfaz gráfica.", "No hay diferencia real, son términos sinónimos usados según el fabricante."]
+  },
+  {
+    "supertopic": "Instalación y Configuración del SO",
+    "topic": "BIOS y UEFI",
+    "difficulty": 2,
+    "question": "¿Qué es el POST en el proceso de arranque?",
+    "answer": "Power-On Self Test: una secuencia de comprobaciones automáticas que realiza el firmware (BIOS/UEFI) al encender el equipo para verificar que el hardware básico (RAM, CPU, teclado) funciona correctamente.",
+    "distractors": ["Es el primer proceso que lanza el kernel de Linux al iniciar.", "Es un protocolo de red para sincronizar la hora del sistema.", "Es el gestor de particiones integrado en la placa base."]
+  },
+  {
+    "supertopic": "Instalación y Configuración del SO",
+    "topic": "BIOS y UEFI",
+    "difficulty": 3,
+    "question": "¿Qué es el Secure Boot y qué problema resuelve?",
+    "answer": "Es una característica de UEFI que solo permite arrancar software firmado digitalmente por una autoridad reconocida, evitando que malware o bootkits se carguen antes que el sistema operativo.",
+    "distractors": ["Es un mecanismo para cifrar el disco duro completo durante el arranque.", "Es una contraseña obligatoria que hay que introducir antes de entrar al sistema operativo.", "Es un protocolo para actualizar automáticamente los drivers de la placa base."]
+  },
+  {
+    "supertopic": "Instalación y Configuración del SO",
+    "topic": "Esquemas de Particionado",
+    "difficulty": 1,
+    "question": "¿Qué es una partición de disco?",
+    "answer": "Una división lógica del disco duro que el sistema operativo trata como una unidad de almacenamiento independiente, permitiendo organizar el espacio y albergar diferentes sistemas de archivos o sistemas operativos.",
+    "distractors": ["Un programa que gestiona la velocidad de giro del disco duro.", "Un sector del disco que almacena exclusivamente el gestor de arranque.", "Una copia de seguridad automática que el SO crea en el disco."]
+  },
+  {
+    "supertopic": "Instalación y Configuración del SO",
+    "topic": "Esquemas de Particionado",
+    "difficulty": 2,
+    "question": "¿Cuál es la diferencia entre el esquema de particionado MBR y GPT?",
+    "answer": "MBR (Master Boot Record) es el esquema clásico: máximo 4 particiones primarias y discos hasta 2 TB. GPT (GUID Partition Table) admite hasta 128 particiones y discos de varios petabytes, y es necesario para UEFI.",
+    "distractors": ["MBR es exclusivo de Linux y GPT es exclusivo de Windows.", "GPT usa sectores de 512 bytes y MBR usa sectores de 4096 bytes.", "No hay diferencia funcional, MBR es simplemente la versión antigua del nombre GPT."]
+  },
+  {
+    "supertopic": "Instalación y Configuración del SO",
+    "topic": "Esquemas de Particionado",
+    "difficulty": 2,
+    "question": "En el esquema MBR, ¿cómo se supera el límite de 4 particiones primarias?",
+    "answer": "Creando una partición extendida (que ocupa uno de los 4 slots primarios) dentro de la cual se pueden definir múltiples unidades lógicas.",
+    "distractors": ["Usando una herramienta especial de Microsoft llamada PartitionExtend.", "Formateando el disco con el sistema de archivos NTFS en vez de FAT32.", "No es posible superar ese límite en MBR bajo ninguna circunstancia."]
+  },
+  {
+    "supertopic": "Instalación y Configuración del SO",
+    "topic": "Esquemas de Particionado",
+    "difficulty": 3,
+    "question": "Al instalar Linux junto a Windows en un sistema UEFI, ¿qué partición especial es obligatoria y por qué?",
+    "answer": "La partición ESP (EFI System Partition), formateada en FAT32, donde UEFI busca y almacena los gestores de arranque de todos los sistemas operativos instalados.",
+    "distractors": ["Una partición swap de al menos 8 GB para que UEFI pueda hibernar el sistema.", "Una partición de recuperación NTFS que Windows crea automáticamente al instalarse.", "Una partición MBR de 1 MB al inicio del disco reservada para el código de arranque de Linux."]
+  },
+  {
+    "supertopic": "Instalación y Configuración del SO",
+    "topic": "Gestor de Arranque GRUB",
+    "difficulty": 1,
+    "question": "¿Qué es GRUB y para qué sirve?",
+    "answer": "GRUB (GRand Unified Bootloader) es el gestor de arranque más usado en Linux. Se ejecuta justo después del firmware (BIOS/UEFI) y permite al usuario elegir qué sistema operativo o kernel cargar.",
+    "distractors": ["Es una herramienta de línea de comandos para gestionar particiones en Linux.", "Es el protocolo de red que permite arrancar un ordenador desde la red local.", "Es el nombre del kernel de Linux que se instala junto con Ubuntu."]
+  },
+  {
+    "supertopic": "Instalación y Configuración del SO",
+    "topic": "Gestor de Arranque GRUB",
+    "difficulty": 2,
+    "question": "¿Dónde se encuentra el archivo de configuración principal de GRUB2 en sistemas Debian/Ubuntu?",
+    "answer": "/boot/grub/grub.cfg",
+    "distractors": ["/etc/grub/config.ini", "/boot/loader/entries/grub.conf", "/usr/share/grub/default.cfg"]
+  },
+  {
+    "supertopic": "Instalación y Configuración del SO",
+    "topic": "Gestor de Arranque GRUB",
+    "difficulty": 2,
+    "question": "¿Qué comando regenera el archivo grub.cfg tras modificar la configuración en /etc/default/grub?",
+    "answer": "update-grub (equivalente a grub-mkconfig -o /boot/grub/grub.cfg)",
+    "distractors": ["grub-reload", "grub-install /dev/sda", "systemctl restart grub"]
+  },
+  {
+    "supertopic": "Instalación y Configuración del SO",
+    "topic": "Gestor de Arranque GRUB",
+    "difficulty": 3,
+    "question": "En el siguiente escenario: tienes un sistema con Windows 10 y quieres instalar Ubuntu sin borrar Windows. ¿Cuál es el orden correcto de pasos?",
+    "answer": "1) Reducir partición de Windows desde su gestor de disco, 2) Arrancar desde el instalador de Ubuntu, 3) Instalar Ubuntu en el espacio libre, 4) GRUB se instala y detecta Windows automáticamente, 5) Al reiniciar GRUB muestra ambos SO.",
+    "distractors": ["1) Instalar Ubuntu primero, 2) Reinstalar GRUB manualmente para que detecte Windows, 3) Configurar el MBR con fixmbr.", "1) Formatear el disco completo, 2) Instalar Ubuntu, 3) Recuperar Windows desde la copia de seguridad.", "1) Instalar GRUB desde el repositorio de Windows, 2) Reducir partición desde Linux, 3) Instalar Ubuntu."]
+  },
+  {
+    "supertopic": "Instalación y Configuración del SO",
+    "topic": "Proceso de Instalación",
+    "difficulty": 1,
+    "question": "¿Qué es una imagen ISO en el contexto de la instalación de un sistema operativo?",
+    "answer": "Un archivo que contiene una copia exacta bit a bit del contenido de un disco óptico (CD/DVD), utilizado para crear medios de instalación (USB, DVD) o montar virtualmente.",
+    "distractors": ["Un formato de compresión exclusivo de imágenes fotográficas del sistema.", "Un certificado digital que valida la autenticidad del instalador del SO.", "Una partición especial del disco duro que contiene el instalador del sistema operativo."]
+  },
+  {
+    "supertopic": "Instalación y Configuración del SO",
+    "topic": "Proceso de Instalación",
+    "difficulty": 2,
+    "question": "¿Qué herramienta de línea de comandos en Linux se usa habitualmente para crear un USB bootable desde una imagen ISO?",
+    "answer": "dd (ej: dd if=ubuntu.iso of=/dev/sdX bs=4M status=progress)",
+    "distractors": ["fdisk", "mkfs.fat", "tar -xzf"]
+  },
+  {
+    "supertopic": "Instalación y Configuración del SO",
+    "topic": "Proceso de Instalación",
+    "difficulty": 2,
+    "question": "Durante la instalación de Linux, si eliges la opción 'Cifrado de disco completo' con LVM, ¿qué contraseña se te pedirá en cada arranque?",
+    "answer": "La contraseña de cifrado LUKS (Linux Unified Key Setup) para desbloquear el disco antes de que el sistema operativo pueda montarlo.",
+    "distractors": ["La contraseña de superusuario (root) del sistema.", "La contraseña de la red WiFi para verificar la licencia.", "La contraseña de la cuenta de usuario principal creada durante la instalación."]
+  },
+  {
+    "supertopic": "Instalación y Configuración del SO",
+    "topic": "Proceso de Instalación",
+    "difficulty": 3,
+    "question": "¿Qué es LVM (Logical Volume Manager) y qué ventaja principal ofrece respecto a las particiones tradicionales?",
+    "answer": "LVM es una capa de abstracción sobre las particiones físicas que permite redimensionar volúmenes lógicos en caliente, mover datos entre discos y crear snapshots, sin las restricciones del particionado fijo tradicional.",
+    "distractors": ["LVM es un sistema de archivos como ext4 pero más eficiente para discos SSD.", "LVM es el nombre del RAID por software integrado en el kernel de Linux.", "LVM es una herramienta de desfragmentación para discos duros mecánicos."]
+  },
+  {
+    "supertopic": "Instalación y Configuración del SO",
+    "topic": "Actualización y Mantenimiento",
+    "difficulty": 1,
+    "question": "En Debian/Ubuntu, ¿qué comando descarga la lista actualizada de paquetes disponibles desde los repositorios sin instalar nada?",
+    "answer": "sudo apt update",
+    "distractors": ["sudo apt upgrade", "sudo apt install --refresh", "sudo apt-get fetch"]
+  },
+  {
+    "supertopic": "Instalación y Configuración del SO",
+    "topic": "Actualización y Mantenimiento",
+    "difficulty": 2,
+    "question": "¿Cuál es la diferencia entre 'apt upgrade' y 'apt full-upgrade' (antiguamente dist-upgrade)?",
+    "answer": "'apt upgrade' actualiza paquetes pero nunca elimina los instalados ni instala nuevas dependencias conflictivas. 'apt full-upgrade' puede instalar nuevas dependencias y eliminar paquetes obsoletos para resolver conflictos.",
+    "distractors": ["'apt upgrade' solo actualiza el kernel y 'apt full-upgrade' actualiza todas las aplicaciones.", "'apt upgrade' requiere reiniciar y 'apt full-upgrade' no necesita reinicio.", "No hay diferencia, son alias del mismo comando."]
+  },
+  {
+    "supertopic": "Instalación y Configuración del SO",
+    "topic": "Actualización y Mantenimiento",
+    "difficulty": 2,
+    "question": "¿Para qué sirve el archivo /etc/apt/sources.list en sistemas Debian/Ubuntu?",
+    "answer": "Define los repositorios de paquetes (dirección, distribución y componentes) desde los que APT descarga e instala software.",
+    "distractors": ["Almacena la lista de todos los paquetes actualmente instalados en el sistema.", "Contiene la configuración de red necesaria para que apt acceda a internet.", "Es la lista negra de paquetes que nunca deben instalarse por razones de seguridad."]
+  },
+  {
+    "supertopic": "Instalación y Configuración del SO",
+    "topic": "Actualización y Mantenimiento",
+    "difficulty": 3,
+    "question": "¿Qué hace el comando 'apt autoremove' y cuándo es recomendable usarlo?",
+    "answer": "Elimina paquetes instalados automáticamente como dependencias que ya no son necesarios porque el paquete que los requería ha sido desinstalado. Es recomendable usarlo después de eliminar aplicaciones para liberar espacio.",
+    "distractors": ["Elimina completamente todos los paquetes del sistema dejándolo limpio para reinstalar.", "Deshace la última instalación de paquetes realizada con apt install.", "Revierte el sistema al estado anterior al último apt upgrade."]
+  }
+]

@@ -1,0 +1,494 @@
+[
+  {
+    "supertopic": "Comandos de Propósito General",
+    "topic": "Salida de texto",
+    "difficulty": 2,
+    "question": "¿Cómo usarías el comando 'echo' para escribir 'Hola' dentro de un archivo llamado 'saludo.txt', sobrescribiendo su contenido previo?",
+    "answer": "echo \"Hola\" > saludo.txt",
+    "distractors": [
+      "echo \"Hola\" >> saludo.txt",
+      "echo \"Hola\" | saludo.txt",
+      "echo \"Hola\" < saludo.txt"
+    ]
+  },
+  {
+    "supertopic": "Comandos de Propósito General",
+    "topic": "Salida de texto",
+    "difficulty": 2,
+    "question": "¿Qué ocurre si utilizas 'echo' seguido de un asterisco (echo *) en un directorio con archivos?",
+    "answer": "Muestra un listado de los archivos del directorio actual",
+    "distractors": [
+      "Imprime un asterisco literal",
+      "Da un error de sintaxis",
+      "Borra los archivos del directorio"
+    ]
+  },
+  {
+    "supertopic": "Comandos de Propósito General",
+    "topic": "Ayuda y Manuales",
+    "difficulty": 2,
+    "question": "Estando dentro de la vista de un manual abierto con 'man', ¿qué tecla pulsas para buscar una palabra específica dentro del texto?",
+    "answer": "/",
+    "distractors": [
+      "f",
+      "s",
+      "Ctrl+F"
+    ]
+  },
+  {
+    "supertopic": "Comandos de Propósito General",
+    "topic": "Visualización de texto",
+    "difficulty": 2,
+    "question": "Cuando estás visualizando un archivo largo con 'more', ¿cómo avanzas una página entera de golpe?",
+    "answer": "Pulsando la barra espaciadora",
+    "distractors": [
+      "Pulsando la tecla Enter",
+      "Pulsando la flecha abajo",
+      "Pulsando la tecla P"
+    ]
+  },
+  {
+    "supertopic": "Comandos de Propósito General",
+    "topic": "Privilegios de Administrador",
+    "difficulty": 3,
+    "question": "¿Qué comando usarías para abrir una shell interactiva completa como usuario root, cargando sus variables de entorno?",
+    "answer": "sudo -i",
+    "distractors": [
+      "sudo -s",
+      "sudo bash",
+      "sudo root"
+    ]
+  },
+  {
+    "supertopic": "Gestión de Ficheros y Carpetas",
+    "topic": "Visualización de Ficheros",
+    "difficulty": 2,
+    "question": "¿Qué parámetro le pasas a 'cat' para que numere todas las líneas del archivo al mostrarlo por pantalla?",
+    "answer": "cat -n",
+    "distractors": [
+      "cat -l",
+      "cat --numbers",
+      "cat -num"
+    ]
+  },
+  {
+    "supertopic": "Gestión de Ficheros y Carpetas",
+    "topic": "Navegación de Directorios",
+    "difficulty": 2,
+    "question": "¿Qué comando te lleva directa e inmediatamente a tu directorio personal (home) sin importar dónde estés?",
+    "answer": "cd ~",
+    "distractors": [
+      "cd /home",
+      "cd -",
+      "cd .."
+    ]
+  },
+  {
+    "supertopic": "Gestión de Ficheros y Carpetas",
+    "topic": "Permisos y Propiedad",
+    "difficulty": 2,
+    "question": "Usando el modo simbólico (letras), ¿cómo le añades permisos de ejecución al propietario de un archivo (user) con 'chmod'?",
+    "answer": "chmod u+x archivo",
+    "distractors": [
+      "chmod o+x archivo",
+      "chmod +e archivo",
+      "chmod a+X archivo"
+    ]
+  },
+  {
+    "supertopic": "Gestión de Ficheros y Carpetas",
+    "topic": "Permisos y Propiedad",
+    "difficulty": 3,
+    "question": "¿Qué permisos exactos otorga el comando 'chmod 644' a un archivo?",
+    "answer": "Lectura/escritura al propietario, y solo lectura al grupo y otros",
+    "distractors": [
+      "Lectura/ejecución a todos",
+      "Control total al propietario, nada a los demás",
+      "Lectura/escritura al grupo, lectura a otros"
+    ]
+  },
+  {
+    "supertopic": "Gestión de Ficheros y Carpetas",
+    "topic": "Permisos y Propiedad",
+    "difficulty": 3,
+    "question": "¿Qué parámetro debes añadir a 'chown' para cambiar el propietario de un directorio y de todos los archivos y subdirectorios que contiene?",
+    "answer": "chown -R",
+    "distractors": [
+      "chown -r",
+      "chown -a",
+      "chown --all"
+    ]
+  },
+  {
+    "supertopic": "Gestión de Ficheros y Carpetas",
+    "topic": "Copia de Ficheros",
+    "difficulty": 3,
+    "question": "¿Qué parámetro usarías con 'cp' para preservar los atributos originales del archivo (propietario, grupo, permisos y fechas)?",
+    "answer": "cp -p",
+    "distractors": [
+      "cp -a",
+      "cp -k",
+      "cp -o"
+    ]
+  },
+  {
+    "supertopic": "Gestión de Ficheros y Carpetas",
+    "topic": "Manipulación de Texto",
+    "difficulty": 3,
+    "question": "Si tienes un archivo CSV separado por comas, ¿qué parámetros de 'cut' usarías para extraer solo la primera columna?",
+    "answer": "cut -d',' -f1",
+    "distractors": [
+      "cut -c ',' -n1",
+      "cut -s',' -col 1",
+      "cut -t',' -p1"
+    ]
+  },
+  {
+    "supertopic": "Gestión de Ficheros y Carpetas",
+    "topic": "Búsqueda de Ficheros",
+    "difficulty": 3,
+    "question": "¿Cómo buscas con 'find' todos los archivos que midan exactamente más de 10 Megabytes en el directorio actual?",
+    "answer": "find . -size +10M",
+    "distractors": [
+      "find . -s >10M",
+      "find . -weight +10m",
+      "find . --size > 10MB"
+    ]
+  },
+  {
+    "supertopic": "Gestión de Ficheros y Carpetas",
+    "topic": "Búsqueda de Contenido",
+    "difficulty": 2,
+    "question": "Si quieres mostrar todas las líneas de un archivo que NO contengan la palabra 'error', ¿qué flag de grep utilizas?",
+    "answer": "grep -v",
+    "distractors": [
+      "grep -n",
+      "grep -x",
+      "grep -e"
+    ]
+  },
+  {
+    "supertopic": "Gestión de Ficheros y Carpetas",
+    "topic": "Búsqueda de Contenido",
+    "difficulty": 3,
+    "question": "¿Qué parámetro de grep sirve para buscar una cadena de texto de forma recursiva en todos los archivos de un directorio?",
+    "answer": "grep -r",
+    "distractors": [
+      "grep -R",
+      "grep -d",
+      "grep -all"
+    ]
+  },
+  {
+    "supertopic": "Gestión de Ficheros y Carpetas",
+    "topic": "Listado de Directorios",
+    "difficulty": 2,
+    "question": "Usando 'ls', ¿qué flag te ordena los resultados por fecha de modificación, mostrando los más recientes primero?",
+    "answer": "ls -t",
+    "distractors": [
+      "ls -d",
+      "ls -m",
+      "ls -o"
+    ]
+  },
+  {
+    "supertopic": "Gestión de Ficheros y Carpetas",
+    "topic": "Listado de Directorios",
+    "difficulty": 2,
+    "question": "Para que 'ls -l' muestre el tamaño de los archivos en un formato legible (KB, MB, GB), ¿qué letra añades?",
+    "answer": "ls -lh",
+    "distractors": [
+      "ls -ls",
+      "ls -lk",
+      "ls -lm"
+    ]
+  },
+  {
+    "supertopic": "Gestión de Ficheros y Carpetas",
+    "topic": "Movimiento y Renombrado",
+    "difficulty": 2,
+    "question": "¿Qué parámetro añades a 'mv' para que te pida confirmación antes de sobrescribir un archivo existente en el destino?",
+    "answer": "mv -i",
+    "distractors": [
+      "mv -c",
+      "mv -w",
+      "mv -p"
+    ]
+  },
+  {
+    "supertopic": "Gestión de Ficheros y Carpetas",
+    "topic": "Creación de Directorios",
+    "difficulty": 2,
+    "question": "¿Cómo creas una estructura de directorios anidada completa (ej. dir1/dir2/dir3) con un solo comando 'mkdir'?",
+    "answer": "mkdir -p dir1/dir2/dir3",
+    "distractors": [
+      "mkdir -r dir1/dir2/dir3",
+      "mkdir -a dir1/dir2/dir3",
+      "mkdir --tree dir1/dir2/dir3"
+    ]
+  },
+  {
+    "supertopic": "Gestión de Ficheros y Carpetas",
+    "topic": "Eliminación de Ficheros",
+    "difficulty": 2,
+    "question": "¿Qué ocurre si ejecutas 'rm -i archivo.txt'?",
+    "answer": "El sistema te preguntará si estás seguro de querer borrar el archivo",
+    "distractors": [
+      "Se borra ignorando advertencias",
+      "Borra el archivo y su inodo de forma segura",
+      "Envía el archivo a la papelera"
+    ]
+  },
+  {
+    "supertopic": "Gestión de Ficheros y Carpetas",
+    "topic": "Ordenación de Ficheros",
+    "difficulty": 2,
+    "question": "Si tienes un archivo con números y usas el comando 'sort' sin parámetros, ¿cómo se ordenarán por defecto?",
+    "answer": "Alfabéticamente, tratándolos como texto (ej. 1, 10, 2)",
+    "distractors": [
+      "Numéricamente de menor a mayor",
+      "Dará un error por no ser texto",
+      "Se mantendrán en el orden original"
+    ]
+  },
+  {
+    "supertopic": "Gestión de Ficheros y Carpetas",
+    "topic": "Ordenación de Ficheros",
+    "difficulty": 3,
+    "question": "¿Qué parámetro le pasas a 'sort' para que interprete los valores numéricamente y ordene de mayor a menor (reverso)?",
+    "answer": "sort -nr",
+    "distractors": [
+      "sort -v",
+      "sort -d -r",
+      "sort -num -rev"
+    ]
+  },
+  {
+    "supertopic": "Gestión de Ficheros y Carpetas",
+    "topic": "Creación y Fechas",
+    "difficulty": 3,
+    "question": "Con el comando 'touch', ¿qué parámetro se usa para modificar exclusivamente la fecha de modificación (mtime) sin alterar la de acceso?",
+    "answer": "touch -m",
+    "distractors": [
+      "touch -d",
+      "touch -t",
+      "touch -c"
+    ]
+  },
+  {
+    "supertopic": "Gestión de Usuarios y Grupos",
+    "topic": "Modificación de Usuarios",
+    "difficulty": 2,
+    "question": "Al usar 'chsh' para cambiar la shell del usuario, ¿qué archivo del sistema se modifica internamente con este cambio?",
+    "answer": "/etc/passwd",
+    "distractors": [
+      "/etc/shadow",
+      "/etc/shells",
+      "/etc/profile"
+    ]
+  },
+  {
+    "supertopic": "Gestión de Usuarios y Grupos",
+    "topic": "Eliminación",
+    "difficulty": 3,
+    "question": "¿Qué flag de 'deluser' asegura que también se elimine el directorio home del usuario y sus archivos al borrar la cuenta?",
+    "answer": "deluser --remove-home",
+    "distractors": [
+      "deluser -r",
+      "deluser --clean",
+      "deluser -f"
+    ]
+  },
+  {
+    "supertopic": "Gestión de Usuarios y Grupos",
+    "topic": "Gestión de Grupos",
+    "difficulty": 2,
+    "question": "¿Qué comando exacto usarías con 'gpasswd' para añadir al usuario 'ana' al grupo 'desarrolladores'?",
+    "answer": "gpasswd -a ana desarrolladores",
+    "distractors": [
+      "gpasswd +ana desarrolladores",
+      "gpasswd ana -> desarrolladores",
+      "gpasswd add ana desarrolladores"
+    ]
+  },
+  {
+    "supertopic": "Gestión de Usuarios y Grupos",
+    "topic": "Contraseñas",
+    "difficulty": 3,
+    "question": "¿Qué parámetro de 'passwd' permite a un administrador bloquear temporalmente la cuenta de un usuario para que no pueda iniciar sesión?",
+    "answer": "passwd -l",
+    "distractors": [
+      "passwd -b",
+      "passwd --lockout",
+      "passwd -x"
+    ]
+  },
+  {
+    "supertopic": "Gestión de Usuarios y Grupos",
+    "topic": "Cambio de Usuario",
+    "difficulty": 3,
+    "question": "¿Cuál es la diferencia principal entre ejecutar 'su root' y ejecutar 'su - root'?",
+    "answer": "'su -' carga el entorno completo de root como si hubiera hecho un login real",
+    "distractors": [
+      "'su -' no pide contraseña",
+      "'su -' no cambia el directorio actual",
+      "Ninguna, son exactamente lo mismo"
+    ]
+  },
+  {
+    "supertopic": "Gestión de Usuarios y Grupos",
+    "topic": "Permisos por defecto",
+    "difficulty": 3,
+    "question": "Si el umask es 0022, ¿qué permisos octales tendrán por defecto los directorios nuevos creados por ese usuario?",
+    "answer": "755",
+    "distractors": [
+      "644",
+      "777",
+      "666"
+    ]
+  },
+  {
+    "supertopic": "Gestión de Usuarios y Grupos",
+    "topic": "Modificación de Usuarios",
+    "difficulty": 3,
+    "question": "¿Qué combinación de parámetros de 'usermod' añade un usuario a un grupo secundario sin quitarlo de los grupos a los que ya pertenece?",
+    "answer": "usermod -aG",
+    "distractors": [
+      "usermod -g",
+      "usermod -add",
+      "usermod -p"
+    ]
+  },
+  {
+    "supertopic": "Comandos de Procesos",
+    "topic": "Programación de Tareas",
+    "difficulty": 2,
+    "question": "¿Cómo le indicas al comando 'at' que quieres ejecutar un script dentro de exactamente una hora a partir de ahora?",
+    "answer": "at now + 1 hour",
+    "distractors": [
+      "at +1h",
+      "at 1 hour",
+      "at next hour"
+    ]
+  },
+  {
+    "supertopic": "Comandos de Procesos",
+    "topic": "Planificación",
+    "difficulty": 2,
+    "question": "¿Qué comando ejecutas para abrir y editar tu propio archivo de tareas programadas de cron?",
+    "answer": "crontab -e",
+    "distractors": [
+      "cron edit",
+      "crontab -l",
+      "nano /etc/cron"
+    ]
+  },
+  {
+    "supertopic": "Comandos de Procesos",
+    "topic": "Planificación",
+    "difficulty": 2,
+    "question": "Si quieres ver qué tareas tienes programadas en cron sin editarlas, ¿qué comando usas?",
+    "answer": "crontab -l",
+    "distractors": [
+      "crontab -v",
+      "crontab -s",
+      "show cron"
+    ]
+  },
+  {
+    "supertopic": "Comandos de Procesos",
+    "topic": "Control de Trabajos",
+    "difficulty": 3,
+    "question": "Si tienes varios procesos en segundo plano, ¿cómo traes al primer plano específicamente el trabajo número 2 usando 'fg'?",
+    "answer": "fg %2",
+    "distractors": [
+      "fg -2",
+      "fg job2",
+      "fg PID2"
+    ]
+  },
+  {
+    "supertopic": "Comandos de Procesos",
+    "topic": "Monitorización de Sistema",
+    "difficulty": 2,
+    "question": "¿Qué unidad de medida usa por defecto el comando 'free' si no le pasas ningún parámetro de formateo?",
+    "answer": "Kibibytes (KB)",
+    "distractors": [
+      "Bytes (B)",
+      "Mebibytes (MB)",
+      "Páginas de memoria"
+    ]
+  },
+  {
+    "supertopic": "Comandos de Procesos",
+    "topic": "Control de Procesos",
+    "difficulty": 2,
+    "question": "Al usar 'kill' sin especificar ninguna señal (ej. kill 1234), ¿qué señal se envía por defecto para pedir un cierre ordenado?",
+    "answer": "SIGTERM (15)",
+    "distractors": [
+      "SIGKILL (9)",
+      "SIGINT (2)",
+      "SIGSTOP (19)"
+    ]
+  },
+  {
+    "supertopic": "Comandos de Procesos",
+    "topic": "Listado de Procesos",
+    "difficulty": 2,
+    "question": "¿Qué combinación estándar de 'ps' (sintaxis BSD) se suele usar para listar todos los procesos del sistema con información detallada de CPU y RAM?",
+    "answer": "ps aux",
+    "distractors": [
+      "ps -all",
+      "ps -sys",
+      "ps full"
+    ]
+  },
+  {
+    "supertopic": "Comandos de Procesos",
+    "topic": "Listado de Procesos",
+    "difficulty": 3,
+    "question": "¿Qué flag le pasas a 'pstree' para que además de la jerarquía en árbol te muestre los PID (identificadores) de cada proceso?",
+    "answer": "pstree -p",
+    "distractors": [
+      "pstree -id",
+      "pstree -n",
+      "pstree --show-pid"
+    ]
+  },
+  {
+    "supertopic": "Comandos de Procesos",
+    "topic": "Monitorización en Tiempo Real",
+    "difficulty": 2,
+    "question": "Estando dentro de 'top', ¿qué tecla presionas si quieres enviar una señal a un proceso (como matarlo) introduciendo su PID?",
+    "answer": "k (kill)",
+    "distractors": [
+      "d (delete)",
+      "q (quit)",
+      "x (exit)"
+    ]
+  },
+  {
+    "supertopic": "Comandos de Procesos",
+    "topic": "Monitorización en Tiempo Real",
+    "difficulty": 3,
+    "question": "Dentro del comando 'top', ¿cómo ordenas rápidamente la lista de procesos para ver arriba los que más memoria RAM consumen?",
+    "answer": "Shift + M",
+    "distractors": [
+      "Shift + P",
+      "Shift + R",
+      "m (minúscula)"
+    ]
+  },
+  {
+    "supertopic": "Comandos de Procesos",
+    "topic": "Ejecución Periódica",
+    "difficulty": 3,
+    "question": "Usando el comando 'watch', ¿qué parámetro se utiliza para resaltar en pantalla los cambios que se producen entre una actualización y otra?",
+    "answer": "watch -d",
+    "distractors": [
+      "watch -h",
+      "watch --color",
+      "watch -c"
+    ]
+  }
+]

@@ -34,8 +34,24 @@ export async function getSessionUser() {
 
 export async function getTopicsTree() {
   return await prisma.superTopic.findMany({
-    include: { topics: true },
+    include: {
+      topics: {
+        include: {
+          _count: { select: { questions: true } },
+        },
+        orderBy: { name: 'asc' },
+      },
+    },
+    orderBy: { name: 'asc' },
   });
+}
+
+export async function getTopicIdsBySupertopic(supertopicId: number): Promise<number[]> {
+  const topics = await prisma.topic.findMany({
+    where: { superTopicId: supertopicId },
+    select: { id: true },
+  });
+  return topics.map((t) => t.id);
 }
 
 // Spaced repetition & Weighted random selection

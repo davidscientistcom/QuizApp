@@ -1,0 +1,242 @@
+[
+  {
+    "supertopic": "Gestión de Memoria",
+    "topic": "Jerarquía de Memoria",
+    "difficulty": 1,
+    "question": "En la jerarquía de memoria de un ordenador, ¿cuál es el tipo de memoria más rápida, pero también la de menor capacidad y más cara?",
+    "answer": "Los registros del procesador",
+    "distractors": ["La memoria Caché L1", "La memoria RAM", "El disco de estado sólido (SSD)"]
+  },
+  {
+    "supertopic": "Gestión de Memoria",
+    "topic": "Jerarquía de Memoria",
+    "difficulty": 2,
+    "question": "¿Qué función cumple la memoria Caché en un sistema informático?",
+    "answer": "Almacenar temporalmente los datos y las instrucciones a los que la CPU accede con más frecuencia para acelerar su procesamiento.",
+    "distractors": ["Guardar permanentemente el sistema operativo para un arranque rápido.", "Ampliar la capacidad del disco duro comprimiendo los archivos.", "Traducir el código fuente a código máquina antes de ejecutarlo."]
+  },
+  {
+    "supertopic": "Gestión de Memoria",
+    "topic": "Conceptos Básicos",
+    "difficulty": 2,
+    "question": "Cuando un programa compila y se ejecuta, el sistema operativo le asigna direcciones de memoria. ¿Cómo se denominan las direcciones que el programa 'cree' que está usando?",
+    "answer": "Direcciones lógicas (o virtuales)",
+    "distractors": ["Direcciones físicas", "Direcciones relativas", "Direcciones de hardware"]
+  },
+  {
+    "supertopic": "Gestión de Memoria",
+    "topic": "Hardware de Memoria",
+    "difficulty": 2,
+    "question": "¿Qué chip de hardware se encarga de traducir en tiempo real las direcciones lógicas generadas por la CPU a direcciones físicas reales en la RAM?",
+    "answer": "MMU (Memory Management Unit)",
+    "distractors": ["ALU (Arithmetic Logic Unit)", "DMA (Direct Memory Access)", "FPU (Floating Point Unit)"]
+  },
+  {
+    "supertopic": "Gestión de Memoria",
+    "topic": "Asignación Contigua",
+    "difficulty": 1,
+    "question": "En los primeros sistemas operativos, la RAM se dividía en bloques de un tamaño estricto y no modificable. ¿Cómo se denomina este método?",
+    "answer": "Particionamiento fijo (o estático)",
+    "distractors": ["Particionamiento dinámico", "Paginación", "Segmentación"]
+  },
+  {
+    "supertopic": "Gestión de Memoria",
+    "topic": "Fragmentación",
+    "difficulty": 2,
+    "question": "Si el SO asigna una partición de memoria de 10 MB a un proceso que solo necesita 3 MB, los 7 MB restantes se desperdician dentro del bloque. ¿Cómo se llama este problema?",
+    "answer": "Fragmentación interna",
+    "distractors": ["Fragmentación externa", "Fallo de página", "Desbordamiento de búfer (Buffer Overflow)"]
+  },
+  {
+    "supertopic": "Gestión de Memoria",
+    "topic": "Fragmentación",
+    "difficulty": 2,
+    "question": "A medida que los procesos entran y salen de la RAM, van quedando pequeños huecos libres dispersos que no son lo suficientemente grandes para nuevos procesos. ¿Cómo se llama este fenómeno?",
+    "answer": "Fragmentación externa",
+    "distractors": ["Fragmentación interna", "Hiperpaginación (Thrashing)", "Segmentación defectuosa"]
+  },
+  {
+    "supertopic": "Gestión de Memoria",
+    "topic": "Asignación Contigua",
+    "difficulty": 3,
+    "question": "¿Cuál es la técnica que utiliza el Sistema Operativo para solucionar la fragmentación externa desplazando los procesos en memoria para juntar todos los huecos libres en uno solo?",
+    "answer": "Compactación",
+    "distractors": ["Paginación", "Intercambio (Swapping)", "Desfragmentación de disco"]
+  },
+  {
+    "supertopic": "Gestión de Memoria",
+    "topic": "Paginación",
+    "difficulty": 2,
+    "question": "En la técnica de Paginación, la memoria lógica de un proceso se divide en bloques del mismo tamaño. ¿Cómo se llaman estos bloques lógicos?",
+    "answer": "Páginas",
+    "distractors": ["Marcos (Frames)", "Segmentos", "Sectores"]
+  },
+  {
+    "supertopic": "Gestión de Memoria",
+    "topic": "Paginación",
+    "difficulty": 2,
+    "question": "En la técnica de Paginación, la memoria física (RAM) se divide en bloques de un tamaño fijo idéntico al de las páginas lógicas. ¿Cómo se llaman estos bloques físicos?",
+    "answer": "Marcos de página (Frames)",
+    "distractors": ["Páginas", "Clústeres", "Bloques de memoria"]
+  },
+  {
+    "supertopic": "Gestión de Memoria",
+    "topic": "Paginación",
+    "difficulty": 3,
+    "question": "¿Qué estructura de datos mantiene el SO en memoria para saber en qué marco físico exacto está cargada la página lógica número 'X' de un proceso?",
+    "answer": "Tabla de páginas",
+    "distractors": ["Tabla de asignación de archivos (FAT)", "Registro base-límite", "Tabla de descriptores de segmento"]
+  },
+  {
+    "supertopic": "Gestión de Memoria",
+    "topic": "Paginación",
+    "difficulty": 3,
+    "question": "¿Qué tipo de fragmentación sufre intrínsecamente la técnica de Paginación pura?",
+    "answer": "Fragmentación interna (en la última página del proceso)",
+    "distractors": ["Fragmentación externa", "Ambas (interna y externa)", "Ninguna, la paginación elimina toda fragmentación"]
+  },
+  {
+    "supertopic": "Gestión de Memoria",
+    "topic": "Segmentación",
+    "difficulty": 2,
+    "question": "¿Cómo se llama la técnica de gestión de memoria que divide los programas en bloques de tamaño variable que tienen sentido lógico para el programador (código, datos, pila)?",
+    "answer": "Segmentación",
+    "distractors": ["Paginación", "Particionamiento fijo", "Swapping"]
+  },
+  {
+    "supertopic": "Gestión de Memoria",
+    "topic": "Segmentación",
+    "difficulty": 3,
+    "question": "¿Qué par de valores se necesitan para definir un bloque en la técnica de Segmentación pura?",
+    "answer": "Dirección base (inicio) y Límite (tamaño del segmento)",
+    "distractors": ["Número de página y Desplazamiento (Offset)", "Cilindro y Sector", "Identificador de proceso (PID) y Prioridad"]
+  },
+  {
+    "supertopic": "Gestión de Memoria",
+    "topic": "Memoria Virtual",
+    "difficulty": 1,
+    "question": "¿Qué técnica permite ejecutar programas cuyo tamaño total es mayor que la cantidad de memoria RAM física instalada en el ordenador?",
+    "answer": "Memoria Virtual",
+    "distractors": ["Memoria Caché", "Acceso Directo a Memoria (DMA)", "Overclocking"]
+  },
+  {
+    "supertopic": "Gestión de Memoria",
+    "topic": "Memoria Virtual",
+    "difficulty": 2,
+    "question": "En el contexto de la memoria virtual, ¿cómo se denomina el proceso de mover páginas de la RAM al disco duro (y viceversa) cuando la memoria principal se llena?",
+    "answer": "Intercambio (Swapping)",
+    "distractors": ["Pipelining", "Spooling", "Multitasking"]
+  },
+  {
+    "supertopic": "Gestión de Memoria",
+    "topic": "Memoria Virtual",
+    "difficulty": 2,
+    "question": "En sistemas operativos Windows, ¿cómo se llama el archivo oculto en el disco duro que el sistema utiliza por defecto para almacenar la memoria virtual (swapping)?",
+    "answer": "pagefile.sys",
+    "distractors": ["swapfile.img", "virtualram.sys", "vmem.dat"]
+  },
+  {
+    "supertopic": "Gestión de Memoria",
+    "topic": "Memoria Virtual",
+    "difficulty": 1,
+    "question": "En sistemas operativos Linux clásicos, ¿qué elemento se reserva durante la instalación específicamente para que el sistema realice las operaciones de memoria virtual?",
+    "answer": "Una partición dedicada llamada 'Swap'",
+    "distractors": ["Un archivo llamado hiberfil.sys", "El directorio /var/tmp", "El registro del sistema (Systemd)"]
+  },
+  {
+    "supertopic": "Gestión de Memoria",
+    "topic": "Rendimiento y Fallos",
+    "difficulty": 2,
+    "question": "¿Qué ocurre exactamente cuando la CPU intenta acceder a una instrucción o dato de un proceso, pero se da cuenta de que esa página no está en la RAM, sino en el disco duro?",
+    "answer": "Se produce un Fallo de página (Page Fault)",
+    "distractors": ["Un Kernel Panic", "Un error de Segmentación (Segfault)", "Una Interrupción de Reloj"]
+  },
+  {
+    "supertopic": "Gestión de Memoria",
+    "topic": "Rendimiento y Fallos",
+    "difficulty": 3,
+    "question": "Si el SO no tiene suficiente RAM y pasa más tiempo intercambiando páginas con el disco duro que ejecutando instrucciones reales, el sistema se congela o va extremadamente lento. ¿Cómo se llama este estado crítico?",
+    "answer": "Hiperpaginación (Thrashing)",
+    "distractors": ["Interbloqueo (Deadlock)", "Cuello de botella de E/S", "Fragmentación severa"]
+  },
+  {
+    "supertopic": "Gestión de Memoria",
+    "topic": "Algoritmos de Reemplazo",
+    "difficulty": 2,
+    "question": "Cuando la RAM está llena y ocurre un fallo de página, el SO debe elegir una página para echarla al disco duro. Si usa el algoritmo FIFO, ¿qué página expulsará?",
+    "answer": "La página que lleva más tiempo cargada en la memoria RAM (la más antigua).",
+    "distractors": ["La página que hace más tiempo que no se utiliza.", "La página que ocupa más espacio.", "La página del proceso con menor prioridad."]
+  },
+  {
+    "supertopic": "Gestión de Memoria",
+    "topic": "Algoritmos de Reemplazo",
+    "difficulty": 3,
+    "question": "En los algoritmos de reemplazo de páginas, ¿qué significa que el SO utilice el algoritmo LRU (Least Recently Used)?",
+    "answer": "Que expulsa la página que hace más tiempo que NO ha sido referenciada o usada por la CPU.",
+    "distractors": ["Que expulsa la página que entró la primera en la memoria.", "Que expulsa la página que se ha modificado menos veces.", "Que elige una página al azar para acelerar el proceso."]
+  },
+  {
+    "supertopic": "Gestión de Memoria",
+    "topic": "Protección y Compartición",
+    "difficulty": 2,
+    "question": "¿Cómo evita el Sistema Operativo moderno que un proceso 'A' (por ejemplo, un navegador) lea contraseñas de la memoria de un proceso 'B' (un gestor de claves)?",
+    "answer": "Mediante protección de memoria, asegurando que cada proceso tenga su propio espacio de direcciones virtuales aislado.",
+    "distractors": ["Cifrando constantemente toda la memoria RAM con AES-256.", "Pausando el proceso B mientras el A se está ejecutando.", "Almacenando las contraseñas en el disco duro en lugar de la RAM."]
+  },
+  {
+    "supertopic": "Gestión de Memoria",
+    "topic": "Protección y Compartición",
+    "difficulty": 3,
+    "question": "Si la memoria está estrictamente aislada por protección, ¿cómo pueden dos procesos cooperar y pasarse datos grandes de forma extremadamente rápida?",
+    "answer": "Solicitando al SO un área de Memoria Compartida (Shared Memory) que ambos puedan leer y escribir.",
+    "distractors": ["Mediante el envío de señales (Signals).", "Escribiendo y leyendo en un archivo de texto en el disco duro.", "Usando exclusivamente comandos de la Shell."]
+  },
+  {
+    "supertopic": "Gestión de Memoria",
+    "topic": "Fallos de Programación",
+    "difficulty": 2,
+    "question": "¿Cómo se llama el problema que ocurre cuando un programa mal programado solicita memoria RAM al SO, pero luego 'olvida' liberarla cuando ya no la necesita, agotando poco a poco los recursos del sistema?",
+    "answer": "Fuga de memoria (Memory Leak)",
+    "distractors": ["Desbordamiento de búfer (Buffer Overflow)", "Condición de carrera (Race Condition)", "Dangling Pointer (Puntero colgante)"]
+  },
+  {
+    "supertopic": "Gestión de Memoria",
+    "topic": "Gestión de Memoria",
+    "difficulty": 3,
+    "question": "Durante el swapping, si una página que se va a expulsar de la RAM al disco duro NO ha sido modificada desde que se leyó, ¿qué hace el SO para optimizar el proceso?",
+    "answer": "Simplemente la borra de la RAM sin escribirla en el disco, ya que la copia exacta ya existe en el archivo original.",
+    "distractors": ["La comprime en la caché L3.", "La escribe de todos modos para asegurar la integridad.", "Bloquea el proceso hasta que la página se modifique."]
+  },
+  {
+    "supertopic": "Gestión de Memoria",
+    "topic": "Memoria Caché",
+    "difficulty": 2,
+    "question": "Cuando la CPU busca un dato en la memoria Caché y lo encuentra rápidamente sin tener que ir a la RAM, decimos que se ha producido un...",
+    "answer": "Acierto de caché (Cache Hit)",
+    "distractors": ["Fallo de caché (Cache Miss)", "Interrupción de hardware", "Ciclo de espera (Wait State)"]
+  },
+  {
+    "supertopic": "Gestión de Memoria",
+    "topic": "Hardware de Memoria",
+    "difficulty": 2,
+    "question": "¿Qué componente o métrica es la que define la máxima cantidad de memoria RAM física que un procesador puede direccionar (por ejemplo, el salto histórico de los 4 GB)?",
+    "answer": "El tamaño del bus de direcciones (ej: 32 bits vs 64 bits)",
+    "distractors": ["La velocidad del reloj del procesador en GHz", "El número de núcleos del procesador", "El tamaño de la memoria Caché L1"]
+  },
+  {
+    "supertopic": "Gestión de Memoria",
+    "topic": "Algoritmos de Reemplazo",
+    "difficulty": 3,
+    "question": "Existe un algoritmo de reemplazo de páginas teórico que expulsaría la página que tardará más tiempo en volver a ser usada en el futuro. Es imposible de implementar, pero se usa como referencia ideal. ¿Cómo se llama?",
+    "answer": "Algoritmo Óptimo (OPT / MIN)",
+    "distractors": ["Algoritmo LRU", "Algoritmo FIFO", "Algoritmo del Reloj (Clock Algorithm)"]
+  },
+  {
+    "supertopic": "Gestión de Memoria",
+    "topic": "Asignación Dinámica",
+    "difficulty": 3,
+    "question": "En la gestión de particiones dinámicas, ¿cómo funciona la estrategia de asignación 'Mejor Ajuste' (Best Fit) cuando un proceso pide memoria?",
+    "answer": "Busca en toda la memoria y asigna el hueco libre más pequeño que sea suficientemente grande para el proceso, dejando el sobrante más pequeño posible.",
+    "distractors": ["Asigna el primer hueco libre que encuentre que sea suficientemente grande.", "Asigna el hueco libre más grande de todos para evitar fragmentar los pequeños.", "Divide siempre la memoria en dos mitades hasta que encaje (Buddy System)."]
+  }
+]

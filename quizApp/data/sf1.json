@@ -1,0 +1,82 @@
+[
+  {
+    "supertopic": "Sistemas de Ficheros",
+    "topic": "Conceptos Básicos",
+    "difficulty": 1,
+    "question": "¿Cuál es la función principal de un Sistema de Archivos en un sistema operativo?",
+    "answer": "Organizar, almacenar y recuperar de forma estructurada los datos (unos y ceros) en un medio de almacenamiento físico.",
+    "distractors": ["Cifrar todos los datos para evitar virus.", "Controlar la memoria RAM asignada a los discos.", "Traducir el código fuente de los programas a binario."]
+  },
+  {
+    "supertopic": "Sistemas de Ficheros",
+    "topic": "Organización Lógica",
+    "difficulty": 2,
+    "question": "A nivel lógico, ¿qué diferencia existe entre la forma en que Windows y Linux organizan la raíz de su sistema de archivos?",
+    "answer": "Windows usa letras de unidad (C:, D:) para cada disco, mientras que Linux unifica todos los discos bajo un único árbol jerárquico que empieza en la raíz (/).",
+    "distractors": ["Windows solo permite un disco duro físico, Linux varios.", "Linux usa letras de la A a la Z, Windows usa números.", "No hay diferencia, ambos usan el estándar POSIX."]
+  },
+  {
+    "supertopic": "Sistemas de Ficheros",
+    "topic": "Rutas y Navegación",
+    "difficulty": 2,
+    "question": "Si estás programando un script y usas la ruta '../imagenes/foto.jpg', ¿qué tipo de ruta estás utilizando?",
+    "answer": "Una ruta relativa, porque su validez depende del directorio actual en el que te encuentres al ejecutar el script.",
+    "distractors": ["Una ruta absoluta, porque indica el archivo exacto.", "Una ruta canónica, porque usa puntos suspensivos.", "Una ruta de red (UNC)."]
+  },
+  {
+    "supertopic": "Sistemas de Ficheros",
+    "topic": "Metadatos e Inodos",
+    "difficulty": 3,
+    "question": "En los sistemas de archivos tipo UNIX (como ext4), ¿qué es exactamente un Inodo?",
+    "answer": "Una estructura de datos que almacena todos los metadatos de un archivo (propietario, permisos, tamaño, fechas) y los punteros a los bloques físicos, pero NO su nombre.",
+    "distractors": ["El primer sector del disco duro donde arranca el SO.", "Una partición oculta reservada para copias de seguridad.", "El bloque de datos que contiene el texto de un archivo."]
+  },
+  {
+    "supertopic": "Sistemas de Ficheros",
+    "topic": "Enlaces",
+    "difficulty": 3,
+    "question": "¿Cuál es la diferencia técnica fundamental entre un Enlace Duro (Hard Link) y un Enlace Simbólico (Soft Link) en Linux?",
+    "answer": "El enlace duro apunta directamente al mismo inodo físico (son el mismo archivo), mientras que el simbólico es un archivo nuevo que contiene la ruta de texto hacia el original.",
+    "distractors": ["El duro solo funciona en carpetas, el simbólico en archivos.", "El duro se puede hacer entre discos distintos, el simbólico no.", "No hay diferencia, son traducciones del mismo comando."]
+  },
+  {
+    "supertopic": "Sistemas de Ficheros",
+    "topic": "Atributos Básicos",
+    "difficulty": 1,
+    "question": "En sistemas operativos Windows, si un usuario marca la casilla 'Oculto' en las propiedades de un archivo, ¿qué está modificando exactamente?",
+    "answer": "Un atributo de archivo (un metadato gestionado por NTFS/FAT) que indica al explorador que no debe mostrarlo por defecto.",
+    "distractors": ["Está encriptando el archivo con BitLocker.", "Está moviendo el archivo a una partición invisible.", "Está borrando el archivo temporalmente."]
+  },
+  {
+    "supertopic": "Sistemas de Ficheros",
+    "topic": "Estructura Física",
+    "difficulty": 2,
+    "question": "En la estructura de un disco duro mecánico clásico (HDD), ¿cómo se llama la unidad mínima física que se puede leer o escribir (tradicionalmente de 512 bytes)?",
+    "answer": "Sector.",
+    "distractors": ["Clúster.", "Pista.", "Cilindro."]
+  },
+  {
+    "supertopic": "Sistemas de Ficheros",
+    "topic": "Unidad de Asignación",
+    "difficulty": 2,
+    "question": "¿Qué es un Clúster (o Unidad de Asignación) creado al formatear un disco?",
+    "answer": "La agrupación lógica de varios sectores físicos. Es el tamaño mínimo que ocupará cualquier archivo, aunque sea más pequeño.",
+    "distractors": ["Un grupo de discos duros trabajando en paralelo.", "La memoria caché que lleva integrada el disco.", "Un sector dañado que el sistema ha marcado para no usar."]
+  },
+  {
+    "supertopic": "Sistemas de Ficheros",
+    "topic": "Fragmentación Interna",
+    "difficulty": 3,
+    "question": "Si formateas un disco con un tamaño de clúster muy grande (ej. 64 KB) y guardas miles de archivos de texto pequeños (ej. 1 KB), ¿qué problema grave vas a sufrir?",
+    "answer": "Fragmentación interna masiva: estarás desperdiciando 63 KB de espacio inútil por cada archivo pequeño que guardes.",
+    "distractors": ["Fragmentación externa: los archivos se dividirán en mil pedazos.", "El disco irá mucho más rápido porque lee bloques grandes.", "No pasa nada, el SO agrupa varios archivos en un solo clúster."]
+  },
+  {
+    "supertopic": "Sistemas de Ficheros",
+    "topic": "Operaciones Básicas",
+    "difficulty": 1,
+    "question": "A nivel del sistema operativo, ¿qué hace realmente la operación de 'formatear' (formateo de alto nivel) una partición?",
+    "answer": "Crea las estructuras lógicas del sistema de archivos elegido (tabla de inodos/MFT, directorio raíz, tamaño de clúster) para que el SO sepa cómo guardar datos ahí.",
+    "distractors": ["Borra físicamente cada uno de los sectores escribiendo ceros.", "Reinstala el sistema operativo desde cero.", "Comprueba físicamente el motor del disco duro."]
+  }
+]

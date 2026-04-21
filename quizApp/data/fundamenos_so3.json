@@ -1,0 +1,122 @@
+[
+  {
+    "supertopic": "Fundamentos de Sistemas Operativos",
+    "topic": "Tipos de Sistemas Operativos",
+    "difficulty": 2,
+    "question": "¿Cómo se denomina al tipo de sistema operativo diseñado específicamente para funcionar dentro de dispositivos dedicados como un cajero automático o el router de tu casa?",
+    "answer": "Sistema Operativo Integrado o Empotrado (Embedded)",
+    "distractors": ["Sistema Operativo de Mainframe", "Sistema Operativo de Tiempo Real (RTOS)", "Sistema Operativo de Red (NOS)"]
+  },
+  {
+    "supertopic": "Fundamentos de Sistemas Operativos",
+    "topic": "Tipos de Sistemas Operativos",
+    "difficulty": 3,
+    "question": "Un sistema operativo que garantiza un tiempo de respuesta máximo predecible y estricto (vital en robótica industrial o controles de vuelo) se clasifica como...",
+    "answer": "Sistema Operativo de Tiempo Real (RTOS)",
+    "distractors": ["Sistema Operativo de Tiempo Compartido", "Sistema Operativo Monotarea estricto", "Sistema Operativo Distribuido"]
+  },
+  {
+    "supertopic": "Fundamentos de Sistemas Operativos",
+    "topic": "Arquitectura y Estructura",
+    "difficulty": 2,
+    "question": "¿Cuál es el mecanismo a través del cual un programa de usuario solicita un servicio privilegiado directamente al núcleo del Sistema Operativo?",
+    "answer": "Llamada al sistema (System Call)",
+    "distractors": ["Interrupción de hardware", "Paginación de memoria", "Acceso Directo a Memoria (DMA)"]
+  },
+  {
+    "supertopic": "Fundamentos de Sistemas Operativos",
+    "topic": "Arquitectura y Estructura",
+    "difficulty": 2,
+    "question": "Para proteger el sistema, los procesadores modernos tienen al menos dos niveles de privilegios. ¿Cómo se llama el modo en el que se ejecutan las aplicaciones normales?",
+    "answer": "Modo Usuario (User Mode)",
+    "distractors": ["Modo Kernel (Kernel Mode)", "Modo Seguro (Safe Mode)", "Modo Real (Real Mode)"]
+  },
+  {
+    "supertopic": "Fundamentos de Sistemas Operativos",
+    "topic": "Estructura de Almacenamiento",
+    "difficulty": 2,
+    "question": "En el esquema de particionado tradicional MBR (Master Boot Record), ¿cuál es el número máximo de particiones primarias que se pueden crear en un disco duro?",
+    "answer": "4",
+    "distractors": ["3", "128", "Ilimitadas"]
+  },
+  {
+    "supertopic": "Fundamentos de Sistemas Operativos",
+    "topic": "Estructura de Almacenamiento",
+    "difficulty": 1,
+    "question": "¿Qué estándar de tabla de particiones moderno sustituye al MBR y permite discos de más de 2 TB y hasta 128 particiones primarias en Windows?",
+    "answer": "GPT (GUID Partition Table)",
+    "distractors": ["NTFS", "UEFI", "LVM (Logical Volume Manager)"]
+  },
+  {
+    "supertopic": "Fundamentos de Sistemas Operativos",
+    "topic": "Gestión de Procesos",
+    "difficulty": 3,
+    "question": "¿Qué estructura de datos utiliza el SO para guardar toda la información vital de un proceso (su estado, PID, registros de CPU, memoria asignada) mientras está pausado?",
+    "answer": "PCB (Process Control Block)",
+    "distractors": ["Tabla de Inodos", "Registro MBR", "Tabla de Páginas"]
+  },
+  {
+    "supertopic": "Fundamentos de Sistemas Operativos",
+    "topic": "Gestión de Procesos",
+    "difficulty": 3,
+    "question": "¿Cómo se llama el proceso de guardar el estado de un proceso que se está ejecutando y cargar el estado de un nuevo proceso para cederle la CPU?",
+    "answer": "Cambio de contexto (Context Switch)",
+    "distractors": ["Paginación por demanda", "Interrupción de reloj", "Multithreading"]
+  },
+  {
+    "supertopic": "Fundamentos de Sistemas Operativos",
+    "topic": "Gestión de Memoria",
+    "difficulty": 3,
+    "question": "¿Cuál es la diferencia principal entre las técnicas de gestión de memoria de Paginación y Segmentación?",
+    "answer": "La paginación divide la memoria en bloques físicos de tamaño fijo, mientras que la segmentación la divide en bloques lógicos de tamaño variable según el programa.",
+    "distractors": ["La paginación solo usa RAM, la segmentación usa disco duro.", "La segmentación no sufre de fragmentación externa, la paginación sí.", "No hay diferencia, son dos nombres para el mismo algoritmo."]
+  },
+  {
+    "supertopic": "Fundamentos de Sistemas Operativos",
+    "topic": "Gestión de Memoria",
+    "difficulty": 2,
+    "question": "Cuando la memoria RAM está llena, el SO mueve partes inactivas de la RAM a una zona del disco duro temporalmente. ¿Cómo se conoce genéricamente a esta acción?",
+    "answer": "Swapping (Intercambio)",
+    "distractors": ["Spooling", "Buffering", "Journaling"]
+  },
+  {
+    "supertopic": "Fundamentos de Sistemas Operativos",
+    "topic": "Gestión de E/S",
+    "difficulty": 3,
+    "question": "¿Qué tecnología permite a ciertos periféricos de hardware (como tarjetas de red o discos) transferir datos directamente a la RAM sin usar ciclos del procesador central?",
+    "answer": "DMA (Direct Memory Access)",
+    "distractors": ["Polling (Sondeo)", "Interrupciones vectorizadas", "Plug and Play"]
+  },
+  {
+    "supertopic": "Fundamentos de Sistemas Operativos",
+    "topic": "Sistemas de Archivos",
+    "difficulty": 1,
+    "question": "Con el tiempo, al escribir y borrar en discos mecánicos (HDD), las partes de un archivo quedan desperdigadas en el plato físico, ralentizando su lectura. ¿Cómo se llama este fenómeno?",
+    "answer": "Fragmentación de disco",
+    "distractors": ["Fragmentación interna de memoria", "Corrupción de Inodos", "Sectores defectuosos"]
+  },
+  {
+    "supertopic": "Fundamentos de Sistemas Operativos",
+    "topic": "Sistemas de Archivos",
+    "difficulty": 3,
+    "question": "Más allá de los permisos clásicos rwx, ¿qué mecanismo avanzado permite definir permisos de archivos granulares para usuarios específicos que no son el propietario original?",
+    "answer": "ACL (Listas de Control de Acceso)",
+    "distractors": ["Atributos extendidos", "Sudoers", "Umask"]
+  },
+  {
+    "supertopic": "Fundamentos de Sistemas Operativos",
+    "topic": "Licencias de Software",
+    "difficulty": 2,
+    "question": "¿Cuál es la principal diferencia entre el software clasificado como 'Freeware' y el 'Software Libre'?",
+    "answer": "El Freeware es gratuito pero su código fuente suele estar cerrado, mientras que el Software Libre garantiza el acceso y modificación del código fuente.",
+    "distractors": ["El Freeware siempre es de código abierto.", "El Software Libre siempre cuesta dinero, el Freeware no.", "Son exactamente lo mismo según la Free Software Foundation."]
+  },
+  {
+    "supertopic": "Fundamentos de Sistemas Operativos",
+    "topic": "Historia e Hitos",
+    "difficulty": 1,
+    "question": "¿Qué estudiante finlandés publicó en 1991 la primera versión del núcleo monolítico que más tarde se convertiría en el corazón de miles de distribuciones y servidores mundiales?",
+    "answer": "Linus Torvalds",
+    "distractors": ["Richard Stallman", "Dennis Ritchie", "Ken Thompson"]
+  }
+]

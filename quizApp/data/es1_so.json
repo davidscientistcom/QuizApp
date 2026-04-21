@@ -1,0 +1,122 @@
+[
+  {
+    "supertopic": "Gestión de Entrada/Salida",
+    "topic": "Conceptos Básicos",
+    "difficulty": 1,
+    "question": "¿Qué es un dispositivo periférico en el contexto de la E/S?",
+    "answer": "Cualquier componente de hardware físico que se conecta al ordenador para introducir, extraer o almacenar información.",
+    "distractors": ["Un programa de software que simula un disco duro.", "El núcleo central del procesador encargado de la lógica matemática.", "Una partición de la memoria RAM reservada por el sistema."]
+  },
+  {
+    "supertopic": "Gestión de Entrada/Salida",
+    "topic": "Tipos de Dispositivos",
+    "difficulty": 2,
+    "question": "Los dispositivos de E/S se dividen clásicamente en dos grandes categorías. Un disco duro es un dispositivo de 'bloque'. ¿Qué es un teclado o un ratón?",
+    "answer": "Un dispositivo de carácter.",
+    "distractors": ["Un dispositivo de flujo.", "Un dispositivo de red secuencial.", "Un dispositivo de sector cerrado."]
+  },
+  {
+    "supertopic": "Gestión de Entrada/Salida",
+    "topic": "Tipos de Dispositivos",
+    "difficulty": 3,
+    "question": "¿Cuál es la diferencia técnica fundamental entre un dispositivo de bloque y uno de carácter para el Sistema Operativo?",
+    "answer": "Los de bloque permiten acceso aleatorio leyendo/escribiendo datos en trozos de tamaño fijo, mientras que los de carácter envían un flujo continuo de bytes sin direcciones.",
+    "distractors": ["Los de bloque son siempre de solo lectura, los de carácter son de lectura y escritura.", "Los de bloque se conectan por USB, los de carácter por puerto serie.", "No hay diferencia, el SO los trata exactamente con el mismo controlador universal."]
+  },
+  {
+    "supertopic": "Gestión de Entrada/Salida",
+    "topic": "Drivers / Controladores",
+    "difficulty": 1,
+    "question": "¿Qué es un 'Driver' o Controlador de dispositivo?",
+    "answer": "Un pequeño programa de software que enseña al Sistema Operativo cómo comunicarse y dar órdenes a una pieza de hardware específica.",
+    "distractors": ["Un chip integrado en la placa base que da energía al dispositivo.", "Un cable adaptador para conectar periféricos antiguos.", "Un antivirus que protege los puertos USB del ordenador."]
+  },
+  {
+    "supertopic": "Gestión de Entrada/Salida",
+    "topic": "Técnicas de E/S",
+    "difficulty": 2,
+    "question": "Si la CPU tiene que estar preguntando continuamente a un periférico '¿has terminado ya?' desperdiciando ciclos de reloj, ¿qué técnica ineficiente se está usando?",
+    "answer": "Sondeo (Polling) o E/S Programada.",
+    "distractors": ["Interrupciones de hardware.", "Acceso Directo a Memoria (DMA).", "Spooling."]
+  },
+  {
+    "supertopic": "Gestión de Entrada/Salida",
+    "topic": "Técnicas de E/S",
+    "difficulty": 2,
+    "question": "Para evitar la ineficiencia del Sondeo (Polling), ¿qué mecanismo envía una señal de hardware a la CPU avisando de que el periférico requiere atención inmediata?",
+    "answer": "Interrupción (Interrupt).",
+    "distractors": ["Señal de reloj (Clock Tick).", "Paginación (Paging).", "Llamada al sistema (System Call)."]
+  },
+  {
+    "supertopic": "Gestión de Entrada/Salida",
+    "topic": "Técnicas de E/S",
+    "difficulty": 3,
+    "question": "Incluso usando interrupciones, copiar un archivo grande byte a byte desde el disco hasta la RAM satura a la CPU. ¿Qué chip de hardware soluciona esto encargándose él mismo de la copia masiva?",
+    "answer": "El controlador DMA (Direct Memory Access).",
+    "distractors": ["La MMU (Memory Management Unit).", "La ALU (Arithmetic Logic Unit).", "El Puente Norte (Northbridge)."]
+  },
+  {
+    "supertopic": "Gestión de Entrada/Salida",
+    "topic": "Técnicas de E/S",
+    "difficulty": 3,
+    "question": "Cuando el controlador DMA está transfiriendo datos a la RAM y la CPU necesita acceder a la memoria al mismo tiempo, el DMA frena a la CPU durante un ciclo. ¿Cómo se llama esta acción?",
+    "answer": "Robo de ciclo (Cycle Stealing).",
+    "distractors": ["Interbloqueo de bus (Bus Deadlock).", "Interrupción enmascarada.", "Cuello de botella (Bottleneck)."]
+  },
+  {
+    "supertopic": "Gestión de Entrada/Salida",
+    "topic": "Optimización",
+    "difficulty": 2,
+    "question": "Para solucionar la diferencia de velocidad abismal entre la RAM y un disco lento, el SO lee datos extra por adelantado y los guarda temporalmente en memoria. ¿Cómo se llama esta técnica?",
+    "answer": "Uso de Búferes (Buffering).",
+    "distractors": ["Spooling.", "Paginación bajo demanda.", "Memoria Virtual."]
+  },
+  {
+    "supertopic": "Gestión de Entrada/Salida",
+    "topic": "Optimización",
+    "difficulty": 2,
+    "question": "Imagina que 10 usuarios envían a la vez un PDF a una impresora. Para que no se mezclen las páginas, el SO guarda los trabajos en disco y los manda uno a uno. ¿Cómo se llama esta técnica?",
+    "answer": "Spooling (Simultaneous Peripheral Operations On-line).",
+    "distractors": ["Direct Memory Access (DMA).", "Polling de impresión.", "Multiplexación por división de tiempo."]
+  },
+  {
+    "supertopic": "Gestión de Entrada/Salida",
+    "topic": "Hardware de E/S",
+    "difficulty": 2,
+    "question": "A nivel electrónico, cuando la CPU quiere enviar un dato a una tarjeta gráfica, no habla con el monitor, sino con unos registros físicos específicos en el chip del dispositivo. ¿Cómo se llaman?",
+    "answer": "Puertos de E/S (I/O Ports).",
+    "distractors": ["Inodos de hardware.", "Sectores de arranque.", "Punteros colgantes."]
+  },
+  {
+    "supertopic": "Gestión de Entrada/Salida",
+    "topic": "Configuración",
+    "difficulty": 1,
+    "question": "¿Qué tecnología estándar introducida en los años 90 permite al Sistema Operativo detectar hardware nuevo, instalar el driver y configurarlo sin que el usuario intervenga manualmente?",
+    "answer": "Plug and Play (PnP).",
+    "distractors": ["Hot Swapping.", "DirectX.", "UEFI Secure Boot."]
+  },
+  {
+    "supertopic": "Gestión de Entrada/Salida",
+    "topic": "Configuración",
+    "difficulty": 2,
+    "question": "¿Cómo se llama la capacidad de conectar o desconectar un periférico de E/S (como un pendrive USB) mientras el ordenador está encendido y funcionando sin causar errores graves?",
+    "answer": "Hot Swapping (Intercambio en caliente).",
+    "distractors": ["Cold Booting.", "Overclocking.", "Polling asíncrono."]
+  },
+  {
+    "supertopic": "Gestión de Entrada/Salida",
+    "topic": "Gestión de Errores",
+    "difficulty": 3,
+    "question": "Si hay un sector defectuoso en el disco duro durante una lectura, ¿qué componente del software de E/S se encarga habitualmente de detectar el error y hacer reintentos transparentes antes de avisar al usuario?",
+    "answer": "El driver o controlador del dispositivo.",
+    "distractors": ["La aplicación de usuario (ej. Microsoft Word).", "El planificador de la CPU.", "El Gestor de Ventanas (GUI)."]
+  },
+  {
+    "supertopic": "Gestión de Entrada/Salida",
+    "topic": "Drivers / Controladores",
+    "difficulty": 2,
+    "question": "En un sistema moderno como Linux o Windows 10, ¿en qué modo de la CPU se ejecutan normalmente los drivers de los dispositivos para poder interactuar directamente con el hardware?",
+    "answer": "En Modo Kernel (Modo Privilegiado).",
+    "distractors": ["En Modo Usuario.", "En Modo Seguro.", "En una Máquina Virtual aislada."]
+  }
+]

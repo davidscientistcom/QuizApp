@@ -1,0 +1,82 @@
+[
+  {
+    "supertopic": "Sistemas de Ficheros",
+    "topic": "Montaje en Linux",
+    "difficulty": 2,
+    "question": "¿En qué consiste la operación de 'montar' (mount) un sistema de archivos en Linux?",
+    "answer": "En asociar lógicamente un dispositivo físico (como una partición o un pendrive) a un directorio vacío del árbol del sistema (Punto de Montaje) para poder acceder a sus datos.",
+    "distractors": ["En formatear el disco con ext4.", "En encender físicamente el motor del disco duro.", "En cifrar la partición con una clave."]
+  },
+  {
+    "supertopic": "Sistemas de Ficheros",
+    "topic": "Configuración de Montaje",
+    "difficulty": 3,
+    "question": "¿Qué fichero de configuración vital de Linux lee el sistema operativo durante el arranque para saber qué particiones debe montar automáticamente y en qué directorios?",
+    "answer": "/etc/fstab",
+    "distractors": ["/etc/mounts", "/boot/grub", "/etc/partitions"]
+  },
+  {
+    "supertopic": "Sistemas de Ficheros",
+    "topic": "LVM (Logical Volume Manager)",
+    "difficulty": 3,
+    "question": "En la administración avanzada de servidores Linux, ¿qué ventaja crítica aporta utilizar LVM sobre el uso de particiones tradicionales fijas?",
+    "answer": "Permite redimensionar, unir o reducir particiones 'en caliente' de forma elástica, agrupando varios discos físicos en uno solo lógico sin necesidad de apagar el sistema.",
+    "distractors": ["Protege el servidor contra ataques de ransomware.", "Aumenta la velocidad de red de la máquina.", "Permite ejecutar programas de Windows en Linux."]
+  },
+  {
+    "supertopic": "Sistemas de Ficheros",
+    "topic": "RAID y Tolerancia a Fallos",
+    "difficulty": 2,
+    "question": "¿Qué configuración RAID (Redundant Array of Independent Disks) se utiliza habitualmente para clonar exactamente los mismos datos en dos discos (espejo) y asegurar que no se pierda nada si uno se rompe?",
+    "answer": "RAID 1.",
+    "distractors": ["RAID 0.", "RAID 5.", "JBOD."]
+  },
+  {
+    "supertopic": "Sistemas de Ficheros",
+    "topic": "RAID y Tolerancia a Fallos",
+    "difficulty": 2,
+    "question": "¿Por qué un RAID 0 (Striping) es considerado muy peligroso para los datos críticos, a pesar de ser la configuración más rápida?",
+    "answer": "Porque reparte los datos alternativamente entre los discos, por lo que si falla UNO SOLO de los discos, se pierde el 100% de la información de todo el conjunto.",
+    "distractors": ["Porque requiere usar discos de la misma marca obligatoriamente.", "Porque es ilegal en entornos empresariales.", "Porque quema el motor de los discos HDD mecánicos."]
+  },
+  {
+    "supertopic": "Sistemas de Ficheros",
+    "topic": "Cuotas de Disco",
+    "difficulty": 2,
+    "question": "En un entorno multiusuario (como un servidor para un instituto), ¿qué mecanismo usas para evitar que un alumno llene todo el disco duro guardando películas?",
+    "answer": "Aplicando Cuotas de disco (Disk Quotas), que limitan los GB o el número de inodos que puede usar cada usuario.",
+    "distractors": ["Borrando sus archivos manualmente cada viernes.", "Instalando un disco duro para cada alumno.", "Cambiando los permisos NTFS a 'Solo Lectura' en su perfil."]
+  },
+  {
+    "supertopic": "Sistemas de Ficheros",
+    "topic": "Fragmentación",
+    "difficulty": 2,
+    "question": "¿Por qué la 'fragmentación de disco' afecta negativamente al rendimiento de los discos mecánicos (HDD) pero no importa (e incluso es mejor no desfragmentar) en los SSDs?",
+    "answer": "Porque en un HDD la cabeza mecánica pierde mucho tiempo moviéndose para leer pedazos dispersos. En un SSD, la lectura es electrónica e instantánea; desfragmentar solo gasta su vida útil.",
+    "distractors": ["Porque los SSD tienen un motor más rápido.", "Porque Linux no sufre fragmentación pero Windows sí.", "Porque los SSD formatean los datos por la noche solos."]
+  },
+  {
+    "supertopic": "Sistemas de Ficheros",
+    "topic": "Comprobación y Reparación",
+    "difficulty": 2,
+    "question": "¿Qué herramienta nativa se ejecuta en la consola de Linux para buscar y reparar errores lógicos o inodos huérfanos en un sistema de archivos tipo ext4?",
+    "answer": "fsck (File System Consistency Check).",
+    "distractors": ["chkdsk", "defrag", "format"]
+  },
+  {
+    "supertopic": "Sistemas de Ficheros",
+    "topic": "Comprobación y Reparación",
+    "difficulty": 1,
+    "question": "En sistemas operativos Windows, ¿cuál es el equivalente clásico (heredado de MS-DOS) para comprobar errores en el sistema de archivos del disco?",
+    "answer": "chkdsk (Check Disk).",
+    "distractors": ["fsck", "sfc /scannow", "diskpart"]
+  },
+  {
+    "supertopic": "Sistemas de Ficheros",
+    "topic": "Recuperación de Datos",
+    "difficulty": 3,
+    "question": "Cuando haces Shift+Suprimir en Windows y borras un archivo permanentemente de la papelera, un software forense a menudo puede recuperarlo. ¿A nivel de sistema de archivos, por qué ocurre esto?",
+    "answer": "Porque el SO solo borra la entrada en la tabla maestra (MFT) y marca los clústeres como 'libres', pero no destruye los datos binarios reales hasta que otro archivo los sobrescribe.",
+    "distractors": ["Porque Microsoft guarda una copia en un servidor remoto de seguridad.", "Porque el disco duro guarda los archivos borrados en la caché L3.", "Porque el archivo se comprime en un formato oculto."]
+  }
+]

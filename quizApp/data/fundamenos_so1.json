@@ -1,0 +1,146 @@
+[
+  {
+    "supertopic": "Fundamentos de Sistemas Operativos",
+    "topic": "Conceptos Básicos",
+    "difficulty": 1,
+    "question": "¿Cuál es el propósito fundamental y principal de un Sistema Operativo?",
+    "answer": "Actuar como intermediario entre el usuario/aplicaciones y el hardware del ordenador.",
+    "distractors": ["Proteger el ordenador contra virus informáticos", "Crear documentos y hojas de cálculo", "Acelerar la velocidad física del procesador"]
+  },
+  {
+    "supertopic": "Fundamentos de Sistemas Operativos",
+    "topic": "Conceptos Básicos",
+    "difficulty": 2,
+    "question": "¿Cuál es la diferencia principal entre el núcleo Linux (OS) y una Distribución (como Ubuntu o Debian)?",
+    "answer": "La distribución añade al núcleo aplicaciones de usuario, entorno gráfico y gestor de paquetes.",
+    "distractors": ["Linux es privativo y las distribuciones son libres", "El núcleo solo sirve para servidores y las distribuciones para escritorio", "No hay diferencia, son términos sinónimos"]
+  },
+  {
+    "supertopic": "Fundamentos de Sistemas Operativos",
+    "topic": "Historia e Hitos",
+    "difficulty": 2,
+    "question": "¿Qué sistema operativo de finales de los años 60 y principios de los 70, reescrito en lenguaje C, sentó las bases y la filosofía de los sistemas modernos?",
+    "answer": "UNIX",
+    "distractors": ["MS-DOS", "Windows 95", "OS/2"]
+  },
+  {
+    "supertopic": "Fundamentos de Sistemas Operativos",
+    "topic": "Historia e Hitos",
+    "difficulty": 1,
+    "question": "¿Qué sistema operativo de Microsoft popularizó el uso de las interfaces gráficas (GUI) en los hogares durante los años 90?",
+    "answer": "Windows 95",
+    "distractors": ["MS-DOS", "Windows XP", "Windows NT"]
+  },
+  {
+    "supertopic": "Fundamentos de Sistemas Operativos",
+    "topic": "Clasificación",
+    "difficulty": 1,
+    "question": "Según el número de usuarios que pueden trabajar simultáneamente e independientemente, ¿cómo se clasifica un SO moderno como Linux?",
+    "answer": "Multiusuario",
+    "distractors": ["Monousuario", "Multitarea", "Multiprocesador"]
+  },
+  {
+    "supertopic": "Fundamentos de Sistemas Operativos",
+    "topic": "Clasificación",
+    "difficulty": 1,
+    "question": "MS-DOS es un ejemplo clásico de un sistema operativo que solo podía ejecutar un programa a la vez. ¿Cómo se denomina esta característica?",
+    "answer": "Monotarea",
+    "distractors": ["Monousuario", "Secuencial", "Multitarea"]
+  },
+  {
+    "supertopic": "Fundamentos de Sistemas Operativos",
+    "topic": "Clasificación",
+    "difficulty": 2,
+    "question": "Si un Sistema Operativo es capaz de gestionar y aprovechar varios núcleos o CPUs físicas al mismo tiempo, decimos que es...",
+    "answer": "Multiprocesador (o Simétrico/SMP)",
+    "distractors": ["Multitarea", "Multihilo (Multithreading)", "Multiusuario"]
+  },
+  {
+    "supertopic": "Fundamentos de Sistemas Operativos",
+    "topic": "Arquitectura y Estructura",
+    "difficulty": 2,
+    "question": "¿Qué tipo de arquitectura de SO agrupa todas las funciones básicas y el núcleo en un solo gran bloque de código sin separación estricta?",
+    "answer": "Monolítica",
+    "distractors": ["Por capas", "Microkernel", "Cliente-Servidor"]
+  },
+  {
+    "supertopic": "Fundamentos de Sistemas Operativos",
+    "topic": "Arquitectura y Estructura",
+    "difficulty": 3,
+    "question": "¿Cómo se llama la arquitectura en la que el SO se divide en niveles jerárquicos, donde cada nivel solo usa los servicios del nivel inmediatamente inferior?",
+    "answer": "Por capas (Jerárquica)",
+    "distractors": ["Monolítica", "Microkernel", "Máquina Virtual"]
+  },
+  {
+    "supertopic": "Fundamentos de Sistemas Operativos",
+    "topic": "Arquitectura y Estructura",
+    "difficulty": 3,
+    "question": "¿Qué arquitectura de SO mantiene un núcleo mínimo (solo con funciones vitales de CPU y memoria) y ejecuta el resto de servicios como procesos de usuario?",
+    "answer": "Microkernel",
+    "distractors": ["Monolítica", "Por capas", "Modular"]
+  },
+  {
+    "supertopic": "Fundamentos de Sistemas Operativos",
+    "topic": "Componentes del SO",
+    "difficulty": 1,
+    "question": "¿Qué componente del Sistema Operativo es el núcleo central que interactúa directamente con el hardware de la máquina?",
+    "answer": "El Kernel",
+    "distractors": ["La Shell", "El Gestor de Ventanas", "El Sistema de Archivos"]
+  },
+  {
+    "supertopic": "Fundamentos de Sistemas Operativos",
+    "topic": "Componentes del SO",
+    "difficulty": 1,
+    "question": "¿Qué parte del SO actúa como intérprete o interfaz (ya sea gráfica o de texto) para que el usuario pueda enviar comandos al sistema?",
+    "answer": "La Shell (o Interfaz de Usuario)",
+    "distractors": ["El Kernel", "El Bootloader", "El Firmware"]
+  },
+  {
+    "supertopic": "Fundamentos de Sistemas Operativos",
+    "topic": "Componentes del SO",
+    "difficulty": 2,
+    "question": "¿Qué módulo del SO se encarga de organizar, guardar, nombrar y recuperar los datos en los discos duros o SSDs?",
+    "answer": "El Sistema de Archivos (File System)",
+    "distractors": ["El Gestor de Memoria", "El Planificador (Scheduler)", "El Gestor de Dispositivos"]
+  },
+  {
+    "supertopic": "Fundamentos de Sistemas Operativos",
+    "topic": "Funciones del SO",
+    "difficulty": 2,
+    "question": "¿Qué función del SO decide qué programa en ejecución pasa a usar el procesador, en qué momento y durante cuánto tiempo?",
+    "answer": "Gestión de Procesos (Planificación/Scheduling)",
+    "distractors": ["Gestión de Memoria", "Gestión de Interrupciones", "Gestión de E/S"]
+  },
+  {
+    "supertopic": "Fundamentos de Sistemas Operativos",
+    "topic": "Funciones del SO",
+    "difficulty": 2,
+    "question": "¿Qué función del SO asegura que un proceso no pueda leer ni escribir en el espacio de RAM que pertenece a otro proceso?",
+    "answer": "Gestión de Memoria (Protección)",
+    "distractors": ["Gestión de Procesos", "Sistema de Archivos", "Gestión de Usuarios"]
+  },
+  {
+    "supertopic": "Fundamentos de Sistemas Operativos",
+    "topic": "Funciones del SO",
+    "difficulty": 3,
+    "question": "¿Qué mecanismo utiliza la Gestión de Memoria del SO para hacer creer a las aplicaciones que tienen más memoria RAM de la que físicamente existe?",
+    "answer": "Memoria Virtual (Paginación/Swap)",
+    "distractors": ["Memoria Caché", "Memoria ROM", "Direct Memory Access (DMA)"]
+  },
+  {
+    "supertopic": "Fundamentos de Sistemas Operativos",
+    "topic": "Funciones del SO",
+    "difficulty": 2,
+    "question": "¿Cómo maneja el SO la comunicación con hardware periférico muy diverso (impresoras, gráficas, ratones)?",
+    "answer": "A través de la Gestión de E/S usando controladores o Drivers.",
+    "distractors": ["Usando únicamente la memoria ROM", "Conectando los periféricos directamente al procesador", "Mediante el sistema de archivos de red"]
+  },
+  {
+    "supertopic": "Fundamentos de Sistemas Operativos",
+    "topic": "Conceptos Básicos",
+    "difficulty": 3,
+    "question": "¿Qué es una interrupción (interrupt) en el contexto de un Sistema Operativo?",
+    "answer": "Una señal enviada por el hardware o software al procesador para detener temporalmente lo que está haciendo y atender un evento urgente.",
+    "distractors": ["Un fallo que provoca un pantallazo azul", "El proceso de apagar la máquina", "Un bucle infinito en la ejecución de un proceso"]
+  }
+]

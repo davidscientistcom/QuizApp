@@ -11,7 +11,7 @@ interface QuestionContext {
   difficulty: number;
 }
 
-export default function PracticeClient({ topicId, isAll }: { topicId?: number; isAll?: boolean }) {
+export default function PracticeClient({ topicIds }: { topicIds?: number[] }) {
   const [question, setQuestion] = useState<QuestionContext | null>(null);
   const [loading, setLoading] = useState(true);
   const [selectedOption, setSelectedOption] = useState<string | null>(null);
@@ -23,7 +23,7 @@ export default function PracticeClient({ topicId, isAll }: { topicId?: number; i
     setSelectedOption(null);
     setShowFeedback(null);
     try {
-      const q = await getNextQuestion(isAll ? undefined : topicId ? [topicId] : undefined);
+      const q = await getNextQuestion(topicIds);
       if (!q) {
         alert('No hay preguntas en este tópico.');
         router.push('/dashboard');
@@ -41,7 +41,7 @@ export default function PracticeClient({ topicId, isAll }: { topicId?: number; i
   useEffect(() => {
     loadQuestion();
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [topicId, isAll]);
+  }, [JSON.stringify(topicIds)]);
 
   const handleOptionClick = async (option: string) => {
     if (showFeedback || !question) return; // Prevent double click

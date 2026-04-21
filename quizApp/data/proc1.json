@@ -1,0 +1,170 @@
+[
+  {
+    "supertopic": "Gestión de Procesos",
+    "topic": "Conceptos Básicos",
+    "difficulty": 1,
+    "question": "¿Cuál es la diferencia fundamental entre un 'programa' y un 'proceso'?",
+    "answer": "Un programa es un archivo pasivo en el disco; un proceso es ese programa cargado en memoria y en ejecución activa.",
+    "distractors": [
+      "Un programa usa hilos, un proceso no.",
+      "Un proceso es escrito por el usuario, un programa viene con el SO.",
+      "Son sinónimos exactos en arquitectura de computadores."
+    ]
+  },
+  {
+    "supertopic": "Gestión de Procesos",
+    "topic": "Estados de un Proceso",
+    "difficulty": 1,
+    "question": "En el modelo básico de estados de un proceso, ¿qué estado indica que un proceso tiene todo lo que necesita para ejecutarse y solo está esperando a que le asignen la CPU?",
+    "answer": "Listo (Ready)",
+    "distractors": [
+      "Bloqueado (Blocked)",
+      "En Ejecución (Running)",
+      "Nuevo (New)"
+    ]
+  },
+  {
+    "supertopic": "Gestión de Procesos",
+    "topic": "Estados de un Proceso",
+    "difficulty": 2,
+    "question": "Si un proceso que se está ejecutando realiza una llamada al sistema para leer un archivo del disco duro, ¿a qué estado pasa inmediatamente?",
+    "answer": "A Bloqueado (o en Espera), porque la CPU no puede quedarse ociosa esperando al disco.",
+    "distractors": [
+      "Pasa a estado Listo (Ready).",
+      "Se mantiene en Ejecución pero más lento.",
+      "Pasa a estado Terminado (Zombie)."
+    ]
+  },
+  {
+    "supertopic": "Gestión de Procesos",
+    "topic": "Estados de un Proceso",
+    "difficulty": 2,
+    "question": "Cuando un proceso bloqueado termina su operación de E/S (ej. el usuario pulsa una tecla), ¿a qué estado pasa?",
+    "answer": "A Listo (Ready), para volver a competir por la CPU.",
+    "distractors": [
+      "Directamente a Ejecución (Running), interrumpiendo a todos.",
+      "A Nuevo (New).",
+      "Pasa a un estado de Suspensión profunda."
+    ]
+  },
+  {
+    "supertopic": "Gestión de Procesos",
+    "topic": "Estructuras de Datos",
+    "difficulty": 3,
+    "question": "¿Qué estructura de datos del núcleo del Sistema Operativo almacena toda la información vital de un proceso (su estado, PID, registros de la CPU, puntero de pila, etc.)?",
+    "answer": "Bloque de Control de Proceso (PCB - Process Control Block).",
+    "distractors": [
+      "Tabla de Inodos.",
+      "Registro de Instrucción (IR).",
+      "Tabla de Páginas Virtuales."
+    ]
+  },
+  {
+    "supertopic": "Gestión de Procesos",
+    "topic": "Cambio de Contexto",
+    "difficulty": 3,
+    "question": "¿Qué es un 'Cambio de Contexto' (Context Switch)?",
+    "answer": "El proceso de guardar el estado (PCB) del proceso actual que sale de la CPU y restaurar el estado del nuevo proceso que entra a ejecutarse.",
+    "distractors": [
+      "Cambiar de Modo Usuario a Modo Kernel.",
+      "Mover un proceso de la memoria RAM al disco duro.",
+      "Crear un hilo nuevo dentro del mismo proceso."
+    ]
+  },
+  {
+    "supertopic": "Gestión de Procesos",
+    "topic": "Cambio de Contexto",
+    "difficulty": 2,
+    "question": "¿Por qué los Sistemas Operativos intentan minimizar la cantidad de Cambios de Contexto por segundo?",
+    "answer": "Porque es una sobrecarga (overhead) pura: el sistema gasta tiempo de CPU administrando procesos en lugar de ejecutar código útil de usuario.",
+    "distractors": [
+      "Porque desgastan físicamente los transistores del procesador.",
+      "Porque llenan el disco duro con archivos temporales.",
+      "Porque provocan fugas de memoria RAM (Memory Leaks)."
+    ]
+  },
+  {
+    "supertopic": "Gestión de Procesos",
+    "topic": "Hilos (Threads)",
+    "difficulty": 2,
+    "question": "¿Cuál es la principal diferencia a nivel de recursos entre dos procesos distintos y dos hilos (threads) dentro del mismo proceso?",
+    "answer": "Los procesos tienen espacios de memoria aislados; los hilos comparten el mismo espacio de memoria, código y archivos abiertos del proceso padre.",
+    "distractors": [
+      "Los hilos no pueden ejecutarse en paralelo, los procesos sí.",
+      "Los procesos son más rápidos de crear que los hilos.",
+      "Los hilos solo se usan en sistemas operativos monolíticos."
+    ]
+  },
+  {
+    "supertopic": "Gestión de Procesos",
+    "topic": "Hilos (Threads)",
+    "difficulty": 3,
+    "question": "En la implementación clásica de hilos de usuario (User-level threads), ¿qué ocurre si un hilo realiza una llamada bloqueante al sistema (ej. lectura de disco)?",
+    "answer": "Todo el proceso se bloquea, ya que el kernel del SO no sabe que existen esos hilos y bloquea al proceso entero.",
+    "distractors": [
+      "Solo se bloquea ese hilo, el resto sigue ejecutándose.",
+      "El SO aborta el hilo automáticamente.",
+      "Se genera un Kernel Panic."
+    ]
+  },
+  {
+    "supertopic": "Gestión de Procesos",
+    "topic": "Jerarquía y Creación",
+    "difficulty": 2,
+    "question": "En sistemas tipo UNIX/Linux, ¿qué llamada al sistema se utiliza clásicamente para crear un proceso nuevo duplicando exactamente al proceso padre?",
+    "answer": "fork()",
+    "distractors": [
+      "exec()",
+      "spawn()",
+      "CreateProcess()"
+    ]
+  },
+  {
+    "supertopic": "Gestión de Procesos",
+    "topic": "Jerarquía y Creación",
+    "difficulty": 2,
+    "question": "¿Qué ocurre cuando un proceso hijo en UNIX termina su ejecución pero su proceso padre aún no ha leído su estado de salida (exit status)?",
+    "answer": "Se convierte en un proceso Zombi: no consume CPU ni memoria, pero sigue ocupando una entrada en la tabla de procesos.",
+    "distractors": [
+      "Se convierte en un proceso Huérfano y es adoptado por init.",
+      "Se reinicia automáticamente.",
+      "Provoca un interbloqueo y cuelga el sistema."
+    ]
+  },
+  {
+    "supertopic": "Gestión de Procesos",
+    "topic": "Jerarquía y Creación",
+    "difficulty": 1,
+    "question": "En Linux, todos los procesos forman un árbol jerárquico. ¿Cuál es el proceso padre o abuelo de todos los demás procesos del sistema, cuyo PID siempre es el 1?",
+    "answer": "El proceso 'init' (o 'systemd' en distribuciones modernas).",
+    "distractors": [
+      "El proceso 'kernel'",
+      "El proceso 'root'",
+      "El proceso 'bash'"
+    ]
+  },
+  {
+    "supertopic": "Gestión de Procesos",
+    "topic": "Procesamiento paralelo",
+    "difficulty": 2,
+    "question": "¿Cómo se llama la tecnología de hardware de Intel que permite que un solo núcleo físico actúe como dos núcleos lógicos manejando dos hilos de ejecución simultáneos?",
+    "answer": "Hyper-Threading (SMT - Simultaneous Multithreading).",
+    "distractors": [
+      "Overclocking.",
+      "Multicore Processing.",
+      "Turbo Boost."
+    ]
+  },
+  {
+    "supertopic": "Gestión de Procesos",
+    "topic": "Multiprogramación",
+    "difficulty": 2,
+    "question": "¿Cuál era el objetivo principal histórico de la 'multiprogramación' al cargar varios procesos en memoria a la vez?",
+    "answer": "Maximizar el uso de la CPU: cuando un proceso hacía E/S, la CPU se le daba inmediatamente a otro proceso en lugar de quedarse ociosa.",
+    "distractors": [
+      "Permitir a los usuarios tener ventanas gráficas superpuestas.",
+      "Ahorrar memoria RAM comprimiendo procesos inactivos.",
+      "Acelerar la velocidad física de giro de los discos duros."
+    ]
+  }
+]

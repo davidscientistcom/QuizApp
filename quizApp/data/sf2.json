@@ -1,0 +1,98 @@
+[
+  {
+    "supertopic": "Sistemas de Ficheros",
+    "topic": "Tablas de Particiones (MBR)",
+    "difficulty": 2,
+    "question": "El MBR (Master Boot Record) ha sido el estándar de particionado durante décadas. ¿Cuáles son sus dos limitaciones técnicas más famosas e importantes?",
+    "answer": "Solo permite un máximo de 4 particiones primarias y no puede direccionar discos de más de 2 Terabytes (TB).",
+    "distractors": ["Solo permite 2 particiones y no soporta SSDs.", "Solo funciona en Linux y no soporta particiones mayores de 4 GB.", "No tiene límites de tamaño, pero solo admite formato FAT32."]
+  },
+  {
+    "supertopic": "Sistemas de Ficheros",
+    "topic": "Tipos de Particiones (MBR)",
+    "difficulty": 2,
+    "question": "Para saltarse el límite de las 4 particiones en MBR, se creó un esquema específico. ¿Cómo se llama la partición que actúa como 'contenedor' de otras subdivisiones?",
+    "answer": "Partición Extendida.",
+    "distractors": ["Partición Primaria.", "Partición Virtual.", "Partición Lógica."]
+  },
+  {
+    "supertopic": "Sistemas de Ficheros",
+    "topic": "Tipos de Particiones (MBR)",
+    "difficulty": 2,
+    "question": "¿Cómo se llaman las particiones (las 'subdivisiones' formateables) que se crean obligatoriamente DENTRO de una Partición Extendida?",
+    "answer": "Particiones Lógicas.",
+    "distractors": ["Particiones Primarias.", "Volúmenes Dinámicos.", "Unidades de Asignación."]
+  },
+  {
+    "supertopic": "Sistemas de Ficheros",
+    "topic": "Tablas de Particiones (GPT)",
+    "difficulty": 2,
+    "question": "¿Qué estándar moderno de tabla de particiones se utiliza obligatoriamente en sistemas con UEFI, permitiendo discos enormes y hasta 128 particiones primarias?",
+    "answer": "GPT (GUID Partition Table).",
+    "distractors": ["MBR2.", "LVM.", "NTFS."]
+  },
+  {
+    "supertopic": "Sistemas de Ficheros",
+    "topic": "Tipos: FAT32",
+    "difficulty": 1,
+    "question": "FAT32 es un sistema de archivos muy antiguo pero que se sigue usando hoy en día en muchos pendrives. ¿Cuál es su ventaja principal?",
+    "answer": "Su compatibilidad universal: funciona en Windows, macOS, Linux, televisores, radios de coche y consolas.",
+    "distractors": ["Su extrema seguridad con cifrado militar.", "Que no tiene ningún límite de tamaño de archivo.", "Que es el sistema nativo de Windows 11."]
+  },
+  {
+    "supertopic": "Sistemas de Ficheros",
+    "topic": "Tipos: FAT32",
+    "difficulty": 2,
+    "question": "A pesar de su compatibilidad, si intentas copiar una película en 4K (que pesa 6 GB) a un pendrive en FAT32 que tiene 16 GB libres, dará error. ¿Por qué?",
+    "answer": "Porque FAT32 tiene un límite estructural que le impide almacenar archivos individuales que superen los 4 GB de peso.",
+    "distractors": ["Porque la película tiene copyright y FAT32 lo bloquea.", "Porque FAT32 solo admite archivos de texto e imágenes pequeñas.", "Porque el sistema necesita 8 GB libres para la caché."]
+  },
+  {
+    "supertopic": "Sistemas de Ficheros",
+    "topic": "Tipos: exFAT",
+    "difficulty": 2,
+    "question": "Para solucionar el problema de FAT32 en memorias USB modernas, Microsoft creó exFAT. ¿Qué soluciona exactamente respecto a FAT32?",
+    "answer": "Elimina el límite de 4 GB por archivo manteniendo una compatibilidad muy alta en memorias flash (pendrives, tarjetas SD).",
+    "distractors": ["Añade permisos de usuario complejos (ACLs).", "Añade la característica de Journaling.", "Permite instalar Windows en el pendrive."]
+  },
+  {
+    "supertopic": "Sistemas de Ficheros",
+    "topic": "Tipos: NTFS",
+    "difficulty": 1,
+    "question": "¿Cuál es el sistema de archivos principal, estándar y propietario que utiliza la familia de sistemas operativos Windows NT (incluyendo Windows 10 y 11)?",
+    "answer": "NTFS (New Technology File System).",
+    "distractors": ["FAT32.", "ext4.", "APFS."]
+  },
+  {
+    "supertopic": "Sistemas de Ficheros",
+    "topic": "Tipos: NTFS vs FAT32",
+    "difficulty": 3,
+    "question": "A nivel de administración de sistemas, ¿por qué es obligatorio usar NTFS en lugar de FAT32 o exFAT en un disco duro interno de Windows (por ejemplo, en entornos empresariales)?",
+    "answer": "Porque NTFS soporta permisos de seguridad a nivel de archivo/carpeta (ACLs) y cuotas de disco, mientras que la familia FAT no tiene concepto de permisos de usuario.",
+    "distractors": ["Porque NTFS es el único que permite crear carpetas.", "Porque FAT32 es de código abierto y Microsoft lo prohíbe.", "Porque NTFS lee los discos mecánicos más rápido."]
+  },
+  {
+    "supertopic": "Sistemas de Ficheros",
+    "topic": "Concepto: Journaling",
+    "difficulty": 3,
+    "question": "Sistemas como NTFS o ext4 incluyen una característica llamada 'Journaling' (Sistema de bitácora/transacciones). ¿Para qué sirve específicamente?",
+    "answer": "Para registrar los cambios que se van a hacer en el disco antes de ejecutarlos. Si se va la luz en medio de la escritura, el sistema lee el journal y evita la corrupción del sistema de archivos.",
+    "distractors": ["Para llevar un historial de qué usuario abrió cada archivo.", "Para desfragmentar el disco duro en segundo plano.", "Para comprimir los archivos viejos automáticamente."]
+  },
+  {
+    "supertopic": "Sistemas de Ficheros",
+    "topic": "Tipos: Linux (ext4)",
+    "difficulty": 2,
+    "question": "¿Cuál es la familia de sistemas de archivos nativa y más estándar en el mundo Linux, siendo su cuarta versión la más utilizada por defecto (ej. en Ubuntu o Debian)?",
+    "answer": "ext (Extended File System) -> ext4.",
+    "distractors": ["ZFS.", "Btrfs.", "NTFS-3G."]
+  },
+  {
+    "supertopic": "Sistemas de Ficheros",
+    "topic": "Formateo y Tablas MFT",
+    "difficulty": 3,
+    "question": "Así como Linux usa inodos, ¿cómo se llama el archivo crítico, oculto e indispensable de NTFS que actúa como un índice maestro donde se guardan los registros de TODOS los archivos del disco?",
+    "answer": "MFT (Master File Table).",
+    "distractors": ["FAT (File Allocation Table).", "GPT (GUID Partition Table).", "Bootmgr."]
+  }
+]

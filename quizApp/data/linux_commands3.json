@@ -1,0 +1,278 @@
+[
+  {
+    "supertopic": "Comandos de Propósito General",
+    "topic": "Salida de texto",
+    "difficulty": 3,
+    "question": "¿Qué parámetro debes añadir al comando 'echo' para que interprete correctamente caracteres de escape como '\\n' (salto de línea)?",
+    "answer": "echo -e",
+    "distractors": [
+      "echo -n",
+      "echo -x",
+      "echo --escape"
+    ]
+  },
+  {
+    "supertopic": "Comandos de Propósito General",
+    "topic": "Ayuda y Manuales",
+    "difficulty": 1,
+    "question": "Una vez que estás leyendo un manual con el comando 'man', ¿qué tecla debes pulsar para salir y volver a la terminal normal?",
+    "answer": "q",
+    "distractors": [
+      "Esc",
+      "Ctrl+C",
+      "x"
+    ]
+  },
+  {
+    "supertopic": "Comandos de Propósito General",
+    "topic": "Privilegios de Administrador",
+    "difficulty": 2,
+    "question": "¿Qué combinación se usa comúnmente para escalar privilegios y quedarse con una sesión de superusuario (root) activa indefinidamente?",
+    "answer": "sudo su",
+    "distractors": [
+      "sudo login",
+      "sudo root",
+      "su sudo"
+    ]
+  },
+  {
+    "supertopic": "Gestión de Ficheros y Carpetas",
+    "topic": "Visualización de Ficheros",
+    "difficulty": 2,
+    "question": "¿Cómo utilizarías 'cat' para unir (concatenar) el contenido de 'archivo1.txt' y 'archivo2.txt' guardando el resultado en 'final.txt'?",
+    "answer": "cat archivo1.txt archivo2.txt > final.txt",
+    "distractors": [
+      "cat archivo1.txt + archivo2.txt = final.txt",
+      "cat archivo1.txt > archivo2.txt > final.txt",
+      "cat final.txt < archivo1.txt archivo2.txt"
+    ]
+  },
+  {
+    "supertopic": "Gestión de Ficheros y Carpetas",
+    "topic": "Navegación de Directorios",
+    "difficulty": 2,
+    "question": "¿Qué atajo de 'cd' te permite volver exactamente al último directorio en el que estabas antes del cambio más reciente?",
+    "answer": "cd -",
+    "distractors": [
+      "cd ..",
+      "cd ~",
+      "cd back"
+    ]
+  },
+  {
+    "supertopic": "Gestión de Ficheros y Carpetas",
+    "topic": "Permisos y Propiedad",
+    "difficulty": 2,
+    "question": "Usando la notación simbólica, ¿cómo le quitas el permiso de ejecución a TODOS los usuarios (propietario, grupo y otros) sobre un script?",
+    "answer": "chmod a-x script.sh",
+    "distractors": [
+      "chmod ugo-e script.sh",
+      "chmod -x all script.sh",
+      "chmod 0-x script.sh"
+    ]
+  },
+  {
+    "supertopic": "Gestión de Ficheros y Carpetas",
+    "topic": "Permisos y Propiedad",
+    "difficulty": 1,
+    "question": "¿Cómo cambias al mismo tiempo el propietario a 'root' y el grupo a 'root' del archivo 'config.conf'?",
+    "answer": "chown root:root config.conf",
+    "distractors": [
+      "chown root.root config.conf",
+      "chown root root config.conf",
+      "chown all=root config.conf"
+    ]
+  },
+  {
+    "supertopic": "Gestión de Ficheros y Carpetas",
+    "topic": "Copia de Ficheros",
+    "difficulty": 2,
+    "question": "¿Qué parámetro debes usar con 'cp' para que te pregunte interactivamente si deseas sobrescribir un archivo en caso de que ya exista en el destino?",
+    "answer": "cp -i",
+    "distractors": [
+      "cp -p",
+      "cp -w",
+      "cp -ask"
+    ]
+  },
+  {
+    "supertopic": "Gestión de Ficheros y Carpetas",
+    "topic": "Manipulación de Texto",
+    "difficulty": 3,
+    "question": "Si ejecutas el comando 'cut -f2 archivo.txt' sin especificar ningún delimitador (-d), ¿qué carácter asume 'cut' por defecto para separar las columnas?",
+    "answer": "El tabulador (Tab)",
+    "distractors": [
+      "El espacio en blanco",
+      "La coma (,)",
+      "El punto y coma (;)"
+    ]
+  },
+  {
+    "supertopic": "Gestión de Ficheros y Carpetas",
+    "topic": "Búsqueda de Ficheros",
+    "difficulty": 3,
+    "question": "¿Cómo buscas con 'find' todos los archivos dentro del directorio '/var' que pertenezcan exclusivamente al usuario 'www-data'?",
+    "answer": "find /var -user www-data",
+    "distractors": [
+      "find /var -owner www-data",
+      "find /var --u www-data",
+      "find /var | grep www-data"
+    ]
+  },
+  {
+    "supertopic": "Gestión de Ficheros y Carpetas",
+    "topic": "Búsqueda de Contenido",
+    "difficulty": 2,
+    "question": "En lugar de mostrar las líneas que coinciden, ¿qué parámetro de 'grep' se utiliza para mostrar únicamente un recuento (el número total) de líneas que contienen la palabra buscada?",
+    "answer": "grep -c",
+    "distractors": [
+      "grep -n",
+      "grep -count",
+      "grep -sum"
+    ]
+  },
+  {
+    "supertopic": "Gestión de Ficheros y Carpetas",
+    "topic": "Listado de Directorios",
+    "difficulty": 2,
+    "question": "¿Qué parámetro de 'ls' despliega el contenido del directorio actual y, de forma recursiva, el contenido de todas las subcarpetas que haya dentro?",
+    "answer": "ls -R",
+    "distractors": [
+      "ls -r",
+      "ls -all",
+      "ls -tree"
+    ]
+  },
+  {
+    "supertopic": "Gestión de Ficheros y Carpetas",
+    "topic": "Movimiento y Renombrado",
+    "difficulty": 2,
+    "question": "Tienes varios archivos '.jpg'. ¿Cómo los mueves todos de golpe a una carpeta llamada 'fotos' ubicada en el mismo directorio?",
+    "answer": "mv *.jpg fotos/",
+    "distractors": [
+      "mv fotos/ *.jpg",
+      "mv all.jpg fotos/",
+      "move *.jpg > fotos/"
+    ]
+  },
+  {
+    "supertopic": "Gestión de Ficheros y Carpetas",
+    "topic": "Ordenación de Ficheros",
+    "difficulty": 3,
+    "question": "¿Qué parámetro de 'sort' ordena las líneas pero elimina automáticamente las que están duplicadas, dejando solo valores únicos?",
+    "answer": "sort -u",
+    "distractors": [
+      "sort -d",
+      "sort -single",
+      "sort -n"
+    ]
+  },
+  {
+    "supertopic": "Gestión de Ficheros y Carpetas",
+    "topic": "Creación y Fechas",
+    "difficulty": 1,
+    "question": "¿Es posible crear múltiples archivos vacíos a la vez con un solo comando 'touch'? ¿Cómo?",
+    "answer": "Sí: touch archivo1.txt archivo2.txt archivo3.txt",
+    "distractors": [
+      "Sí: touch archivo1.txt, archivo2.txt",
+      "Sí: touch -m archivo1 archivo2",
+      "No, hay que ejecutar touch una vez por archivo"
+    ]
+  },
+  {
+    "supertopic": "Gestión de Usuarios y Grupos",
+    "topic": "Información de Grupos",
+    "difficulty": 1,
+    "question": "Si ejecutas el comando 'groups' sin pasarle el nombre de ningún usuario por parámetro, ¿qué ocurre?",
+    "answer": "Muestra los grupos a los que pertenece el usuario con el que tienes sesión iniciada actualmente",
+    "distractors": [
+      "Da un error de sintaxis",
+      "Muestra todos los grupos que existen en el sistema",
+      "Muestra los grupos del usuario root"
+    ]
+  },
+  {
+    "supertopic": "Gestión de Usuarios y Grupos",
+    "topic": "Contraseñas",
+    "difficulty": 2,
+    "question": "¿Qué sucede si un usuario sin privilegios de administrador intenta ejecutar 'passwd otro_usuario'?",
+    "answer": "El sistema deniega la operación, solo root puede cambiar la contraseña de otros usuarios",
+    "distractors": [
+      "Se cambia la contraseña si el otro usuario está desconectado",
+      "Pide la contraseña actual del otro usuario y luego la cambia",
+      "Envía una solicitud al administrador"
+    ]
+  },
+  {
+    "supertopic": "Gestión de Usuarios y Grupos",
+    "topic": "Cambio de Usuario",
+    "difficulty": 1,
+    "question": "Si has usado 'su' para cambiar a otro usuario temporalmente, ¿cuál es la forma correcta de cerrar esa subsesión y volver a tu usuario original?",
+    "answer": "Escribiendo 'exit' o pulsando Ctrl+D",
+    "distractors": [
+      "Escribiendo 'su back'",
+      "Escribiendo 'return'",
+      "Cerrando la ventana de la terminal"
+    ]
+  },
+  {
+    "supertopic": "Comandos de Procesos",
+    "topic": "Planificación",
+    "difficulty": 3,
+    "question": "¿Qué parámetro extremadamente peligroso del comando 'crontab' elimina al instante todas tus tareas programadas sin pedir confirmación?",
+    "answer": "crontab -r",
+    "distractors": [
+      "crontab -d",
+      "crontab -c",
+      "crontab -clean"
+    ]
+  },
+  {
+    "supertopic": "Comandos de Procesos",
+    "topic": "Monitorización de Sistema",
+    "difficulty": 2,
+    "question": "Al usar 'free' para diagnosticar problemas de RAM, ¿qué parámetro fuerza la salida de los datos en Megabytes exactos?",
+    "answer": "free -m",
+    "distractors": [
+      "free -mb",
+      "free -M",
+      "free --mega"
+    ]
+  },
+  {
+    "supertopic": "Comandos de Procesos",
+    "topic": "Listado de Procesos",
+    "difficulty": 2,
+    "question": "¿Qué combinación de formato estándar de System V se utiliza a menudo en 'ps' para ver todos los procesos en un formato de listado completo?",
+    "answer": "ps -ef",
+    "distractors": [
+      "ps -all",
+      "ps -sys",
+      "ps -list"
+    ]
+  },
+  {
+    "supertopic": "Comandos de Procesos",
+    "topic": "Monitorización en Tiempo Real",
+    "difficulty": 1,
+    "question": "Una vez que has terminado de analizar el rendimiento con la herramienta interactiva 'top', ¿cómo se cierra el programa?",
+    "answer": "Pulsando la tecla 'q' (quit)",
+    "distractors": [
+      "Pulsando 'Esc'",
+      "Pulsando 'x' (exit)",
+      "Escribiendo ':wq'"
+    ]
+  },
+  {
+    "supertopic": "Comandos de Procesos",
+    "topic": "Ejecución Periódica",
+    "difficulty": 1,
+    "question": "¿Cómo detienes la ejecución infinita del comando 'watch' que está actualizando la pantalla en tiempo real?",
+    "answer": "Pulsando Ctrl+C",
+    "distractors": [
+      "Pulsando 'q'",
+      "Escribiendo 'stop'",
+      "Pulsando 'Esc'"
+    ]
+  }
+]

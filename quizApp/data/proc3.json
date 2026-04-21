@@ -1,0 +1,170 @@
+[
+  {
+    "supertopic": "Gestión de Procesos",
+    "topic": "Problemas de Concurrencia",
+    "difficulty": 2,
+    "question": "¿Qué es una 'Condición de Carrera' (Race Condition)?",
+    "answer": "Un fallo donde el resultado final de un proceso depende del orden impredecible en el que los hilos o procesos concurrentes acceden a variables compartidas.",
+    "distractors": [
+      "Un torneo de rendimiento entre dos procesos para ver cuál acaba antes.",
+      "Un error donde la CPU se ejecuta a demasiada velocidad sobrecalentando el sistema.",
+      "Un fallo de red por colisión de paquetes de datos."
+    ]
+  },
+  {
+    "supertopic": "Gestión de Procesos",
+    "topic": "Sincronización",
+    "difficulty": 2,
+    "question": "¿Cómo se llama la parte del código de un programa donde se lee o escribe en variables, memoria o archivos compartidos que pueden causar condiciones de carrera?",
+    "answer": "Sección Crítica.",
+    "distractors": [
+      "Zona Muerta.",
+      "Sector Cero.",
+      "Código Kernel."
+    ]
+  },
+  {
+    "supertopic": "Gestión de Procesos",
+    "topic": "Sincronización",
+    "difficulty": 3,
+    "question": "Para proteger una Sección Crítica, ¿qué mecanismo básico proporciona un 'cerrojo' (lock) garantizando que solo un hilo puede entrar a la vez?",
+    "answer": "Exclusión Mutua (Mutex).",
+    "distractors": [
+      "Tubería (Pipe).",
+      "Cambio de Contexto.",
+      "Spooler de E/S."
+    ]
+  },
+  {
+    "supertopic": "Gestión de Procesos",
+    "topic": "Sincronización",
+    "difficulty": 3,
+    "question": "¿Qué inventó Edsger Dijkstra como una variable entera (con operaciones atómicas wait/signal o P/V) que sirve para sincronizar procesos y controlar el acceso a múltiples recursos?",
+    "answer": "El Semáforo.",
+    "distractors": [
+      "El Mutex.",
+      "El Monitor.",
+      "El Socket."
+    ]
+  },
+  {
+    "supertopic": "Gestión de Procesos",
+    "topic": "Interbloqueos (Deadlocks)",
+    "difficulty": 2,
+    "question": "Imagina que el proceso A tiene la impresora y pide el escáner, y el proceso B tiene el escáner y pide la impresora. Ambos se quedan esperando infinitamente. ¿Cómo se llama esto?",
+    "answer": "Interbloqueo, Abrazo Mortal o Deadlock.",
+    "distractors": [
+      "Inanición (Starvation).",
+      "Livelock.",
+      "Condición de Carrera."
+    ]
+  },
+  {
+    "supertopic": "Gestión de Procesos",
+    "topic": "Interbloqueos (Deadlocks)",
+    "difficulty": 3,
+    "question": "Según Coffman, se deben dar 4 condiciones a la vez para que exista un Deadlock: Exclusión mutua, Retención y espera, No apropiación, y...",
+    "answer": "Espera circular (los procesos forman un ciclo cerrado de dependencias).",
+    "distractors": [
+      "Inanición prolongada.",
+      "Fallo de hardware.",
+      "Cambio de contexto excesivo."
+    ]
+  },
+  {
+    "supertopic": "Gestión de Procesos",
+    "topic": "Interbloqueos (Deadlocks)",
+    "difficulty": 3,
+    "question": "¿Qué diferencia conceptual clave hay entre el Deadlock (Interbloqueo) y la Inanición (Starvation)?",
+    "answer": "En el Deadlock nadie avanza jamás; en la Inanición el sistema sigue funcionando (otros avanzan), pero uno o varios procesos son ignorados sistemáticamente.",
+    "distractors": [
+      "El Deadlock afecta a la memoria y la Inanición a la CPU.",
+      "El Deadlock ocurre en Linux y la Inanición en Windows.",
+      "Son términos sinónimos en teoría de sistemas operativos."
+    ]
+  },
+  {
+    "supertopic": "Gestión de Procesos",
+    "topic": "Interbloqueos (Deadlocks)",
+    "difficulty": 3,
+    "question": "Si el Sistema Operativo mata forzosamente a uno de los procesos implicados en un abrazo mortal para romper el ciclo de dependencias, ¿qué estrategia frente a deadlocks está usando?",
+    "answer": "Recuperación (Recovery).",
+    "distractors": [
+      "Prevención (Prevention).",
+      "Evitación (Avoidance).",
+      "El algoritmo del Avestruz (Ignorar el problema)."
+    ]
+  },
+  {
+    "supertopic": "Gestión de Procesos",
+    "topic": "Interbloqueos (Deadlocks)",
+    "difficulty": 3,
+    "question": "La estrategia más común en SO modernos (Windows/Linux) frente a los interbloqueos se conoce cómicamente como 'El Algoritmo del Avestruz'. ¿En qué consiste?",
+    "answer": "En ignorar el problema por completo: es tan raro que ocurra, que es más barato reiniciar el sistema o matar el proceso a mano que programar código para evitarlo constantemente.",
+    "distractors": [
+      "Crear procesos que entierren sus dependencias.",
+      "Huir del problema apagando periféricos no esenciales.",
+      "Mandar todos los procesos al disco duro (swap) temporalmente."
+    ]
+  },
+  {
+    "supertopic": "Gestión de Procesos",
+    "topic": "Comunicación de Procesos (IPC)",
+    "difficulty": 2,
+    "question": "Dado que los procesos no pueden leer la memoria de los demás por seguridad, necesitan mecanismos del SO para hablar entre ellos. ¿Cómo se llama este conjunto de técnicas?",
+    "answer": "Comunicación entre Procesos (IPC - Inter-Process Communication).",
+    "distractors": [
+      "Redes de Área Local (LAN).",
+      "Llamadas a Procedimiento Remoto (RPC).",
+      "Control de Subprocesos (TCB)."
+    ]
+  },
+  {
+    "supertopic": "Gestión de Procesos",
+    "topic": "Comunicación de Procesos (IPC)",
+    "difficulty": 2,
+    "question": "En la consola de Linux, cuando escribes 'ls -l | grep txt', la salida del primer comando se inyecta directamente como entrada del segundo. ¿Qué mecanismo IPC clásico se está usando?",
+    "answer": "Tuberías (Pipes).",
+    "distractors": [
+      "Memoria Compartida (Shared Memory).",
+      "Paso de Mensajes (Message Passing).",
+      "Sockets TCP/IP."
+    ]
+  },
+  {
+    "supertopic": "Gestión de Procesos",
+    "topic": "Comunicación de Procesos (IPC)",
+    "difficulty": 3,
+    "question": "¿Cuál es considerado el mecanismo de IPC (Comunicación entre Procesos) más rápido posible, porque evita tener que copiar los datos por el núcleo del SO?",
+    "answer": "Memoria Compartida (Shared Memory).",
+    "distractors": [
+      "Tuberías con nombre (Named Pipes).",
+      "Buzones de paso de mensajes (Mailboxes).",
+      "Sockets de dominio UNIX."
+    ]
+  },
+  {
+    "supertopic": "Gestión de Procesos",
+    "topic": "Señales",
+    "difficulty": 2,
+    "question": "En sistemas POSIX, ¿qué mecanismo básico (similar a una interrupción por software) se usa para notificar a un proceso de un evento asíncrono, como pulsar Ctrl+C?",
+    "answer": "Señales (Signals).",
+    "distractors": [
+      "Interrupciones de hardware (IRQs).",
+      "Semáforos binarios.",
+      "Tuberías anónimas."
+    ]
+  },
+  {
+    "supertopic": "Gestión de Procesos",
+    "topic": "Problemas Clásicos",
+    "difficulty": 3,
+    "question": "¿Qué problema clásico de sincronización describe a varios procesos que compiten por datos leyendo y escribiendo, donde múltiples pueden leer a la vez, pero si uno escribe, nadie más puede leer ni escribir?",
+    "answer": "El problema de los Lectores y Escritores.",
+    "distractors": [
+      "El problema del Productor-Consumidor.",
+      "El problema de los Filósofos Comensales.",
+      "El problema del Barbero Durmiente."
+    ]
+  }
+]

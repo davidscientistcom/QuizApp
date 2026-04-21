@@ -1,0 +1,170 @@
+[
+  {
+    "supertopic": "Gestión de Procesos",
+    "topic": "Tipos de Schedulers",
+    "difficulty": 2,
+    "question": "¿Qué hace exactamente el Planificador a Corto Plazo (Short-term Scheduler o Dispatcher) del Sistema Operativo?",
+    "answer": "Decide cuál de los procesos que están en la cola de 'Listos' (Ready) va a pasar a ejecutarse en la CPU en el siguiente instante.",
+    "distractors": [
+      "Decide qué procesos nuevos se admiten en la memoria RAM.",
+      "Mueve procesos de la memoria RAM al disco duro (swap).",
+      "Detiene los procesos que consumen demasiada memoria."
+    ]
+  },
+  {
+    "supertopic": "Gestión de Procesos",
+    "topic": "Tipos de Schedulers",
+    "difficulty": 3,
+    "question": "¿Cuál es la función del Planificador a Medio Plazo (Medium-term Scheduler)?",
+    "answer": "Controlar el grado de multiprogramación sacando procesos total o parcialmente de la RAM al disco (Swapping) cuando la memoria está saturada.",
+    "distractors": [
+      "Elegir el siguiente proceso que usará la CPU.",
+      "Admitir nuevos procesos desde el disco al sistema.",
+      "Liberar la memoria caché de la CPU."
+    ]
+  },
+  {
+    "supertopic": "Gestión de Procesos",
+    "topic": "Conceptos de Planificación",
+    "difficulty": 3,
+    "question": "Un algoritmo de planificación es 'Apropiativo' (Preemptive) si...",
+    "answer": "El Sistema Operativo puede interrumpir forzosamente a un proceso que se está ejecutando para quitarle la CPU y dársela a otro.",
+    "distractors": [
+      "El proceso retiene la CPU hasta que él mismo decide liberarla voluntariamente.",
+      "El algoritmo asigna CPU a los procesos en orden alfabético.",
+      "Se apropia de la memoria RAM de otros procesos sin permiso."
+    ]
+  },
+  {
+    "supertopic": "Gestión de Procesos",
+    "topic": "Algoritmos Clásicos",
+    "difficulty": 1,
+    "question": "En el algoritmo FCFS (First-Come, First-Served), ¿cuál es el criterio para asignar la CPU?",
+    "answer": "El primer proceso que llega a la cola de Listos es el primero en recibir la CPU, sin interrupciones (no apropiativo).",
+    "distractors": [
+      "El proceso más corto se ejecuta primero.",
+      "Se asigna un tiempo máximo a cada proceso rotativamente.",
+      "Los procesos del usuario root siempre van primero."
+    ]
+  },
+  {
+    "supertopic": "Gestión de Procesos",
+    "topic": "Algoritmos Clásicos",
+    "difficulty": 2,
+    "question": "¿Qué problema grave tiene el algoritmo FCFS si un proceso que requiere 10 horas de CPU llega un milisegundo antes que uno que requiere 1 segundo?",
+    "answer": "El Efecto Convoy: procesos cortos quedan atascados esperando a que termine un proceso enorme y lento.",
+    "distractors": [
+      "Interbloqueo (Deadlock).",
+      "Condición de carrera.",
+      "Inanición (Starvation) del proceso largo."
+    ]
+  },
+  {
+    "supertopic": "Gestión de Procesos",
+    "topic": "Algoritmos Clásicos",
+    "difficulty": 2,
+    "question": "¿Qué parámetro clave define el funcionamiento del algoritmo Round Robin (RR)?",
+    "answer": "El Quantum (o Cuanto de tiempo): una porción fija de tiempo máximo de CPU que se da a cada proceso por turno.",
+    "distractors": [
+      "La Prioridad estática asignada por el usuario.",
+      "El tiempo estimado que tardará el proceso en terminar.",
+      "La cantidad de memoria RAM que pide el proceso."
+    ]
+  },
+  {
+    "supertopic": "Gestión de Procesos",
+    "topic": "Algoritmos Clásicos",
+    "difficulty": 3,
+    "question": "En el algoritmo Round Robin, ¿qué ocurre si el valor del Quantum es extremadamente grande (ej. infinito)?",
+    "answer": "El algoritmo degenera y se comporta exactamente igual que el algoritmo FCFS (First-Come, First-Served).",
+    "distractors": [
+      "El sistema colapsa por exceso de cambios de contexto.",
+      "Los procesos cortos sufren inanición permanente.",
+      "El procesador se apaga por seguridad térmica."
+    ]
+  },
+  {
+    "supertopic": "Gestión de Procesos",
+    "topic": "Algoritmos Clásicos",
+    "difficulty": 2,
+    "question": "El algoritmo SJF (Shortest Job First) es óptimo teóricamente para minimizar el tiempo de espera promedio, pero ¿cuál es su mayor problema en la práctica?",
+    "answer": "Es imposible conocer con total certeza cuánto tiempo de CPU va a requerir un proceso antes de que se ejecute.",
+    "distractors": [
+      "Gasta demasiada memoria RAM.",
+      "Requiere que todos los procesos tengan la misma prioridad.",
+      "Solo funciona en procesadores de un solo núcleo."
+    ]
+  },
+  {
+    "supertopic": "Gestión de Procesos",
+    "topic": "Problemas de Planificación",
+    "difficulty": 2,
+    "question": "En la planificación por Prioridades, un proceso de prioridad baja puede quedarse esperando infinitamente si siguen llegando procesos de prioridad alta. ¿Cómo se llama este problema?",
+    "answer": "Inanición (Starvation).",
+    "distractors": [
+      "Interbloqueo (Deadlock).",
+      "Thrashing.",
+      "Efecto Convoy."
+    ]
+  },
+  {
+    "supertopic": "Gestión de Procesos",
+    "topic": "Problemas de Planificación",
+    "difficulty": 3,
+    "question": "¿Qué técnica usan los Sistemas Operativos para solucionar la Inanición en la planificación por prioridades?",
+    "answer": "Envejecimiento (Aging): aumentar gradualmente la prioridad de un proceso a medida que pasa tiempo esperando en la cola.",
+    "distractors": [
+      "Aplicar Round Robin a todos los procesos.",
+      "Reducir la memoria RAM del proceso estancado.",
+      "Eliminar el proceso y volverlo a crear."
+    ]
+  },
+  {
+    "supertopic": "Gestión de Procesos",
+    "topic": "Planificación Avanzada",
+    "difficulty": 3,
+    "question": "En los sistemas operativos modernos (como Windows o Linux), no se usa un solo algoritmo. ¿Qué estructura compleja se usa para separar procesos interactivos de procesos en segundo plano?",
+    "answer": "Colas Multinivel con Retroalimentación (Multilevel Feedback Queues).",
+    "distractors": [
+      "Planificación de Plazo Fijo (Deadline Scheduling).",
+      "SJF Apropiativo (SRTF).",
+      "Planificación Aleatoria Ponderada (Lottery Scheduling)."
+    ]
+  },
+  {
+    "supertopic": "Gestión de Procesos",
+    "topic": "Planificación Avanzada",
+    "difficulty": 3,
+    "question": "En las Colas Multinivel con Retroalimentación, si un proceso gasta todo su quantum de CPU entero continuamente, ¿qué hace el planificador con él?",
+    "answer": "Lo penaliza bajándolo a una cola de menor prioridad (asumiendo que es un proceso intensivo de CPU o 'CPU-bound').",
+    "distractors": [
+      "Lo sube a una cola de mayor prioridad para que acabe antes.",
+      "Lo expulsa de la memoria y lo borra.",
+      "Le asigna un núcleo de la CPU en exclusiva."
+    ]
+  },
+  {
+    "supertopic": "Gestión de Procesos",
+    "topic": "Planificación de Tiempo Real",
+    "difficulty": 2,
+    "question": "A diferencia de un SO de propósito general que busca 'equidad' (fairness), ¿qué busca un scheduler de un Sistema Operativo de Tiempo Real (RTOS)?",
+    "answer": "Garantizar el determinismo: cumplir estrictamente con los plazos de tiempo (deadlines) de los procesos críticos.",
+    "distractors": [
+      "Repartir la CPU exactamente a partes iguales.",
+      "Mantener el sistema lo más frío posible.",
+      "Maximizar el uso de los núcleos gráficos (GPU)."
+    ]
+  },
+  {
+    "supertopic": "Gestión de Procesos",
+    "topic": "Conceptos de Rendimiento",
+    "difficulty": 2,
+    "question": "En la evaluación de algoritmos de planificación, ¿qué significa la métrica 'Throughput' (Productividad)?",
+    "answer": "El número de procesos completos que el sistema es capaz de terminar por unidad de tiempo.",
+    "distractors": [
+      "El tiempo que tarda un proceso desde que se crea hasta que termina.",
+      "El porcentaje de tiempo que la CPU no está ociosa.",
+      "La latencia desde que se envía un evento hasta que el proceso responde."
+    ]
+  }
+]

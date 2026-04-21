@@ -1,0 +1,242 @@
+[
+  {
+    "supertopic": "Sistemas de Archivos",
+    "topic": "Conceptos Básicos",
+    "difficulty": 1,
+    "question": "¿Qué es la extensión de un archivo (por ejemplo, .txt o .exe)?",
+    "answer": "Una convención en el nombre del archivo que ayuda al Sistema Operativo a saber qué tipo de datos contiene y con qué programa abrirlo.",
+    "distractors": ["Un bloque de seguridad que impide la modificación del archivo.", "La ubicación física exacta del archivo en el disco duro.", "Un código cifrado que determina el tamaño máximo del archivo."]
+  },
+  {
+    "supertopic": "Sistemas de Archivos",
+    "topic": "Conceptos Básicos",
+    "difficulty": 1,
+    "question": "En sistemas UNIX/Linux, ¿cómo se indica al sistema operativo que un archivo o directorio debe estar oculto para las vistas normales?",
+    "answer": "Poniendo un punto (.) al principio de su nombre.",
+    "distractors": ["Cambiando su extensión a .hidden.", "Marcando la casilla 'Oculto' en el panel de control.", "Asignándole permisos octales 000."]
+  },
+  {
+    "supertopic": "Sistemas de Archivos",
+    "topic": "Organización",
+    "difficulty": 1,
+    "question": "¿Cómo se representa el directorio raíz (el nivel más alto de la jerarquía) en sistemas UNIX/Linux?",
+    "answer": "Con una barra inclinada ( / )",
+    "distractors": ["Con C:\\", "Con el símbolo (~)", "Con el nombre 'root'"]
+  },
+  {
+    "supertopic": "Sistemas de Archivos",
+    "topic": "Organización",
+    "difficulty": 2,
+    "question": "En la navegación por línea de comandos, ¿qué significan los símbolos '.' (un punto) y '..' (dos puntos)?",
+    "answer": "'.' representa el directorio actual y '..' representa el directorio padre.",
+    "distractors": ["'.' es un archivo oculto y '..' es un directorio oculto.", "'.' representa el usuario actual y '..' el superusuario.", "'.' es el directorio raíz y '..' es el directorio personal (home)."]
+  },
+  {
+    "supertopic": "Sistemas de Archivos",
+    "topic": "Rutas",
+    "difficulty": 2,
+    "question": "¿Cuál es la diferencia entre una ruta absoluta y una ruta relativa?",
+    "answer": "La ruta absoluta se describe siempre desde el directorio raíz, mientras que la relativa se describe desde el directorio en el que estás actualmente.",
+    "distractors": ["La ruta absoluta no se puede borrar, la relativa sí.", "La ruta absoluta solo usa letras (C:), la relativa usa barras (/).", "No hay diferencia, son dos formas de llamar a los accesos directos."]
+  },
+  {
+    "supertopic": "Sistemas de Archivos",
+    "topic": "Estructura Física",
+    "difficulty": 2,
+    "question": "A nivel físico en un disco duro tradicional (HDD), ¿cómo se llama la unidad mínima de lectura/escritura (tradicionalmente de 512 bytes)?",
+    "answer": "Sector",
+    "distractors": ["Clúster", "Pista", "Cilindro"]
+  },
+  {
+    "supertopic": "Sistemas de Archivos",
+    "topic": "Estructura Lógica",
+    "difficulty": 2,
+    "question": "¿Qué es un 'clúster' o 'unidad de asignación' desde el punto de vista del Sistema de Archivos?",
+    "answer": "La agrupación lógica de varios sectores físicos que conforma el tamaño mínimo que puede ocupar un archivo en el disco.",
+    "distractors": ["Una agrupación de discos duros trabajando juntos.", "El sector cero donde se guarda el cargador de arranque.", "La memoria caché que lleva integrada el disco duro."]
+  },
+  {
+    "supertopic": "Sistemas de Archivos",
+    "topic": "Fragmentación",
+    "difficulty": 3,
+    "question": "Si tienes un disco con clústeres de 4 KB y guardas un archivo de texto que solo pesa 1 KB, ¿qué ocurre con los 3 KB restantes del clúster?",
+    "answer": "Se desperdician debido a la fragmentación interna, ya que un clúster no puede ser compartido por dos archivos distintos.",
+    "distractors": ["Se guardan para el siguiente archivo que crees.", "El archivo crece automáticamente llenándolos de ceros.", "El sistema de archivos divide el clúster a la mitad para aprovecharlo."]
+  },
+  {
+    "supertopic": "Sistemas de Archivos",
+    "topic": "Tabla de Particiones",
+    "difficulty": 1,
+    "question": "El MBR (Master Boot Record) es un estándar clásico de particionado. ¿Cuántas particiones primarias permite como máximo?",
+    "answer": "4",
+    "distractors": ["3", "128", "No tiene límite"]
+  },
+  {
+    "supertopic": "Sistemas de Archivos",
+    "topic": "Tabla de Particiones",
+    "difficulty": 2,
+    "question": "Para superar el límite de las particiones primarias en MBR, se inventó un tipo de partición especial que a su vez puede contener múltiples 'particiones lógicas'. ¿Cómo se llama?",
+    "answer": "Partición Extendida",
+    "distractors": ["Partición GPT", "Partición Virtual", "Volumen Dinámico"]
+  },
+  {
+    "supertopic": "Sistemas de Archivos",
+    "topic": "Tabla de Particiones",
+    "difficulty": 2,
+    "question": "¿Qué estándar moderno de tabla de particiones, obligatorio en placas base UEFI, permite discos de más de 2 TB y soporta hasta 128 particiones primarias (en Windows)?",
+    "answer": "GPT (GUID Partition Table)",
+    "distractors": ["MBR2", "NTFS", "LVM"]
+  },
+  {
+    "supertopic": "Sistemas de Archivos",
+    "topic": "Formateo",
+    "difficulty": 2,
+    "question": "¿Cuál es la diferencia entre un 'formateo de bajo nivel' y un 'formateo de alto nivel'?",
+    "answer": "El de bajo nivel marca las pistas y sectores físicos en fábrica; el de alto nivel crea el sistema de archivos (NTFS, ext4) lógico para el SO.",
+    "distractors": ["El de bajo nivel es para pendrives y el de alto nivel para discos duros.", "El de bajo nivel borra datos rápidamente y el de alto nivel los borra de forma segura.", "El de bajo nivel lo hace Windows y el de alto nivel lo hace Linux."]
+  },
+  {
+    "supertopic": "Sistemas de Archivos",
+    "topic": "Tipos de Formato",
+    "difficulty": 1,
+    "question": "¿Cuál es el sistema de archivos estándar, nativo y predeterminado que utiliza Microsoft Windows desde la época de Windows NT / XP?",
+    "answer": "NTFS (New Technology File System)",
+    "distractors": ["FAT32", "exFAT", "ext4"]
+  },
+  {
+    "supertopic": "Sistemas de Archivos",
+    "topic": "Tipos de Formato",
+    "difficulty": 1,
+    "question": "Un pendrive formateado en FAT32 tiene una compatibilidad altísima (TVs, coches, consolas), pero sufre de una limitación crítica muy conocida. ¿Cuál es?",
+    "answer": "No admite archivos individuales que pesen más de 4 GB.",
+    "distractors": ["No se puede usar en sistemas operativos Linux o Mac.", "Tiene un límite de velocidad de lectura de 10 MB/s.", "Se corrompe al expulsarlo sin usar la extracción segura."]
+  },
+  {
+    "supertopic": "Sistemas de Archivos",
+    "topic": "Tipos de Formato",
+    "difficulty": 2,
+    "question": "¿Qué sistema de archivos, diseñado por Microsoft, es la evolución del FAT32 pensada específicamente para memorias flash, eliminando el límite de los 4 GB por archivo?",
+    "answer": "exFAT",
+    "distractors": ["NTFS", "ReFS", "FAT64"]
+  },
+  {
+    "supertopic": "Sistemas de Archivos",
+    "topic": "Tipos de Formato",
+    "difficulty": 2,
+    "question": "¿Cuál es el sistema de archivos más utilizado por defecto en las distribuciones Linux modernas (como Ubuntu o Debian)?",
+    "answer": "ext4",
+    "distractors": ["ext2", "ZFS", "NTFS"]
+  },
+  {
+    "supertopic": "Sistemas de Archivos",
+    "topic": "Confiabilidad",
+    "difficulty": 2,
+    "question": "¿Qué tecnología incluyen los sistemas de archivos como NTFS y ext4 que anota los cambios inminentes en un registro antes de hacerlos, evitando que el disco se corrompa si se va la luz de golpe?",
+    "answer": "Journaling (Transacciones)",
+    "distractors": ["Spooling", "S.M.A.R.T.", "Wear Leveling"]
+  },
+  {
+    "supertopic": "Sistemas de Archivos",
+    "topic": "Metadatos e Inodos",
+    "difficulty": 3,
+    "question": "En Linux, cada archivo tiene asociado un bloque de información que guarda sus permisos, propietario, fechas de modificación y tamaño, pero NO el nombre del archivo ni su contenido. ¿Cómo se llama esta estructura?",
+    "answer": "El inodo (index-node)",
+    "distractors": ["El superbloque", "El bloque de datos", "El VFS (Virtual File System)"]
+  },
+  {
+    "supertopic": "Sistemas de Archivos",
+    "topic": "Enlaces",
+    "difficulty": 3,
+    "question": "En Linux puedes crear dos tipos de enlaces a archivos. Si creas un enlace que apunta directamente al inodo físico y los datos no se borran hasta que se elimina el último de estos enlaces, estás hablando de un...",
+    "answer": "Enlace duro (Hard link)",
+    "distractors": ["Enlace simbólico (Soft link)", "Acceso directo", "Alias"]
+  },
+  {
+    "supertopic": "Sistemas de Archivos",
+    "topic": "Enlaces",
+    "difficulty": 2,
+    "question": "¿Qué es un enlace simbólico (symlink) en UNIX/Linux?",
+    "answer": "Un archivo especial que contiene únicamente una ruta de texto apuntando hacia otro archivo o directorio (como un acceso directo en Windows).",
+    "distractors": ["Una copia física y exacta del archivo original.", "Un enlace que sobrevive aunque borres el archivo original.", "Una conexión de red entre dos carpetas compartidas."]
+  },
+  {
+    "supertopic": "Sistemas de Archivos",
+    "topic": "Integración",
+    "difficulty": 2,
+    "question": "A diferencia de Windows, que usa letras (C:, D:), Linux integra todos los discos duros o pendrives bajo un único árbol de directorios a partir de la raíz (/). ¿Cómo se llama esta acción de 'enganchar' el disco al sistema de archivos?",
+    "answer": "Montaje (Mount)",
+    "distractors": ["Mapeo (Map)", "Enlace (Link)", "Formateo lógico"]
+  },
+  {
+    "supertopic": "Sistemas de Archivos",
+    "topic": "Configuración",
+    "difficulty": 3,
+    "question": "En un sistema Linux, ¿qué fichero de texto contiene la lista estática de discos, particiones y sistemas de archivos que el SO debe montar automáticamente al arrancar?",
+    "answer": "/etc/fstab (File System Table)",
+    "distractors": ["/etc/mount.conf", "/var/partitions", "/boot/grub.cfg"]
+  },
+  {
+    "supertopic": "Sistemas de Archivos",
+    "topic": "Recuperación de Datos",
+    "difficulty": 2,
+    "question": "Cuando borras un archivo vaciando la papelera de reciclaje, ¿por qué normalmente un programa de recuperación (como Recuva o TestDisk) puede restaurarlo si actúas rápido?",
+    "answer": "Porque el SO no borra los unos y ceros del archivo físicamente, solo elimina la referencia en la tabla de archivos y marca ese espacio como 'libre' para ser sobrescrito.",
+    "distractors": ["Porque el SO siempre guarda una copia secreta de seguridad durante 30 días.", "Porque los programas de recuperación se descargan los archivos desde la nube de Microsoft.", "Porque el disco duro tiene una memoria ROM que nunca se borra."]
+  },
+  {
+    "supertopic": "Sistemas de Archivos",
+    "topic": "Permisos Básicos",
+    "difficulty": 2,
+    "question": "En un listado de Linux ('ls -l'), los permisos de un archivo se ven como 'rwxr-xr--'. ¿Qué significan las tres letras 'rwx' del primer bloque?",
+    "answer": "Que el Propietario (User) del archivo tiene permisos de Lectura (Read), Escritura (Write) y Ejecución (eXecute).",
+    "distractors": ["Que todo el mundo (Others) tiene todos los permisos.", "Que el archivo es de solo lectura y no puede borrarse.", "Que es un directorio protegido por el superusuario."]
+  },
+  {
+    "supertopic": "Sistemas de Archivos",
+    "topic": "Permisos y Octales",
+    "difficulty": 3,
+    "question": "Usando la notación octal para cambiar permisos, si ejecutas el comando 'chmod 755 script.sh', ¿qué permisos exactos le estás dando al archivo?",
+    "answer": "Lectura, escritura y ejecución (7) para el propietario; lectura y ejecución (5) para el grupo y otros.",
+    "distractors": ["Todos los permisos (7) para todo el mundo.", "Lectura y escritura para el propietario, y nada para el resto.", "Solo ejecución (7) para el propietario y lectura (5) para los demás."]
+  },
+  {
+    "supertopic": "Sistemas de Archivos",
+    "topic": "Administración Avanzada",
+    "difficulty": 2,
+    "question": "¿Qué es la tecnología LVM (Logical Volume Manager) utilizada a menudo en servidores Linux?",
+    "answer": "Una capa de abstracción que permite agrupar varios discos físicos y crear volúmenes lógicos redimensionables sin depender de las particiones estáticas tradicionales.",
+    "distractors": ["Un antivirus integrado en el núcleo del sistema de archivos.", "Un protocolo de red para compartir discos por internet.", "Un sistema de archivos diseñado exclusivamente para discos SSD."]
+  },
+  {
+    "supertopic": "Sistemas de Archivos",
+    "topic": "Almacenamiento Redundante",
+    "difficulty": 2,
+    "question": "¿Qué configuración de almacenamiento (RAID) escribe los mismos datos simultáneamente en dos discos duros distintos (espejo) para garantizar que si uno se rompe, no se pierda información?",
+    "answer": "RAID 1",
+    "distractors": ["RAID 0", "RAID 5", "JBOD"]
+  },
+  {
+    "supertopic": "Sistemas de Archivos",
+    "topic": "Almacenamiento Redundante",
+    "difficulty": 2,
+    "question": "Si utilizas un RAID 0 (Striping) para unir dos discos duros de 1 TB, ganas mucha velocidad de lectura y escritura. ¿Cuál es el principal inconveniente de esta configuración?",
+    "answer": "No hay redundancia: si falla uno solo de los discos, pierdes absolutamente todos los datos del conjunto completo.",
+    "distractors": ["El sistema pierde la mitad de la capacidad y solo tienes 1 TB utilizable.", "Requiere un controlador de hardware extremadamente caro.", "Solo funciona con sistemas operativos de Apple."]
+  },
+  {
+    "supertopic": "Sistemas de Archivos",
+    "topic": "Cuotas de Disco",
+    "difficulty": 2,
+    "question": "¿Qué herramienta o función del SO permite al administrador establecer límites máximos de gigabytes que puede utilizar cada usuario de forma individual en el disco duro?",
+    "answer": "Cuotas de disco (Disk Quotas)",
+    "distractors": ["Permisos NTFS", "Control de cuentas de usuario (UAC)", "Particionamiento dinámico"]
+  },
+  {
+    "supertopic": "Sistemas de Archivos",
+    "topic": "Optimización",
+    "difficulty": 2,
+    "question": "En los discos de estado sólido (SSD), no se debe desfragmentar como en los HDD mecánicos. En su lugar, ¿qué comando envía el SO al controlador del SSD para indicarle qué bloques ya están libres y listos para ser limpiados internamente?",
+    "answer": "Comando TRIM",
+    "distractors": ["Comando CHKDSK", "Comando FSCK", "Comando WIPE"]
+  }
+]
