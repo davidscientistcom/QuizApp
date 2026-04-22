@@ -18,7 +18,7 @@ export async function loginUser(username: string) {
     throw new Error('Usuario desactivado');
   }
 
-  cookies().set('userId', user.id.toString(), { path: '/' });
+  cookies().set({ name: 'userId', value: user.id.toString(), path: '/' });
   return user;
 }
 
